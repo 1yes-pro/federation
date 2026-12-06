@@ -1,0 +1,80 @@
+v: 1
+id: 1yes/1c-executor-setup
+title: Подключение исполнителя кода 1С
+summary: Настраивает универсальный коннектор исполнителя кода 1С (локальный stdio
+  MCP, удалённый HTTP MCP или CLI), проверяет версию, возможности и Git SHA и сохраняет
+  манифест .1c-project.json для рабочих навыков.
+author: 1yes
+kind: skill
+distribution:
+  code: open
+  obtain: free
+  execution:
+  - avatar
+  pay:
+  - none
+license:
+  unit: BUSL-1.1 AND LicenseRef-OAF-AC-1.0
+  change:
+    date: '2029-11-27'
+    license: Apache-2.0
+  components:
+  - name: 1yes-engine
+    license: BUSL-1.1
+    note: необязателен; https://github.com/norouting/1yes-engine
+rights:
+  takes:
+  - путь к git-репо выгрузки конфигурации
+  - параметры локального бинарника или удалённого коннектора
+  calls:
+  - https://tools.1yes.pro/federation/engine-executor/mcp (облачный MCP-исполнитель)
+  - https://cloud.1yes.pro (при выборе облачного шлюза 1Yes)
+  - удалённый HTTP MCP-сервер пользователя (при выборе remote-mcp)
+  models: []
+  keeps: манифест .1c-project.json без секретов в корне проекта (добавляется в .git/info/exclude);
+    реестр доверенных манифестов ~/.config/1yes/trusted-manifests.json (0600); токен
+    удалённого шлюза в окружении или указанном пользователем файле из ~/.config/.
+    Подключённый исполнитель может кэшировать факты объекта.
+  requires:
+  - чтение git-репо конфигурации
+  - запись .1c-project.json и .git/info/exclude
+  - запуск python3
+  - запуск локального engine (local-mcp/local-cli, опционально)
+  - отправка файлов --code-file/--feature-file удалённому исполнителю (при использовании
+    remote-mcp/cloud-mcp)
+classes:
+  func:
+  - '20812'
+  work:
+  - develop
+  - test
+  sys:
+  - 1c
+  role:
+  - '2512'
+  - '2514'
+price:
+  currency: RUB
+  tax: included
+  units:
+  - unit: once
+    retail: '0.00'
+connections: []
+jurisdictions:
+- RU
+regulated: none
+complaints: crew@1yes.pro
+versions:
+- version: 0.4.6
+  date: '2026-12-03'
+  changes: Уточнены формулировки об авансе. Проверка доверия охватывает выбор каталогов
+    и профиля локального исполнителя.
+  rights_wider: false
+- version: 0.4.3
+  date: '2026-12-01'
+  changes: Подпись автора; защита .1c-project.json, команда init для cloud-mcp в SKILL.md;
+    уточнены адреса вызовов, шире описаны права и указан компонент 1yes-engine.
+  rights_wider: false
+package:
+  url: https://github.com/norouting/1c-skills/releases/download/v0.4.6/1c-executor-setup-0.4.6.tar.gz
+  sha256: sha256:d74e1c88ba677d42f7a2d3bcda558459df0a0f6aba989683cb24effdd3a64c06

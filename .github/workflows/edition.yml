@@ -1,0 +1,35 @@
+# Закон 3.6: заявка, которая меняет в записи участника только отпечаток редакции оферты, сливается без решения
+# оператора. Код проверки – из main (pull_request_target), заявка читается только как данные git: её код не исполняется.
+name: edition
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - run: pip install pyyaml jsonschema
+      - name: Заявка – только смена редакции?
+        id: check
+        run: |
+          git fetch -q origin "+refs/pull/${{ github.event.pull_request.number }}/head:refs/oaf/pr"
+          BASE=$(git merge-base HEAD refs/oaf/pr)
+          if python3 tools/check_registry.py --auto-edition "$BASE..refs/oaf/pr" --fetch; then
+            echo ok=1 >> "$GITHUB_OUTPUT"
+          fi
+      - name: Слить ключом смены редакции
+        if: steps.check.outputs.ok == '1'
+        env:
+          KEY: ${{ secrets.OAF_EDITION_KEY }}
+        run: |
+          K=$RUNNER_TEMP/edition_key; install -m 600 /dev/null "$K"; printf '%s\n' "$KEY" > "$K"
+          git config user.name "1yes registry"; git config user.email "registry@1yes.pro"
+          git config gpg.format ssh; git config user.signingkey "$K"
+          git merge --no-ff -S refs/oaf/pr -m "Смена редакции в записи участника – слито проверкой (закон 3.6), #${{ github.event.pull_request.number }}"
+          rm -f "$K"
+          python3 tools/check_registry.py --history
+          git push origin HEAD:main

@@ -1,0 +1,1065 @@
+# Ось «Тема» – IPTC Media Topics (выпуск 2026-09-30), без снятых тем; ru – перевод федерации.
+# Код – восьмизначный номер темы IPTC. Собрано tools/classifier_import.py iptc; не править руками – только новым
+# импортом или заявкой. Лицензия источника – CC BY 4.0, атрибуция – classifier/README.md.
+axis: topic
+source: IPTC Media Topics (IPTC, CC BY 4.0), перевод федерации
+items:
+  - {code: "01000000", en: "Arts, culture, entertainment and media", ru: "Искусство, культура, развлечения и СМИ"}
+  - {code: "02000000", en: "Crime, law and justice", ru: "Преступность, право и правосудие"}
+  - {code: "03000000", en: "Disaster, accident and emergency incident", ru: "Катастрофы, аварии и чрезвычайные происшествия"}
+  - {code: "04000000", en: "Economy, business and finance", ru: "Экономика, бизнес и финансы"}
+  - {code: "05000000", en: "Education", ru: "Образование"}
+  - {code: "06000000", en: "Environment", ru: "Окружающая среда"}
+  - {code: "07000000", en: "Health", ru: "Здоровье"}
+  - {code: "08000000", en: "Human interest", ru: "Истории людей"}
+  - {code: "09000000", en: "Labour", ru: "Труд"}
+  - {code: "10000000", en: "Lifestyle and leisure", ru: "Образ жизни и досуг"}
+  - {code: "11000000", en: "Politics and government", ru: "Политика и государственное управление"}
+  - {code: "12000000", en: "Religion", ru: "Религия"}
+  - {code: "13000000", en: "Science and technology", ru: "Наука и технологии"}
+  - {code: "14000000", en: "Society", ru: "Общество"}
+  - {code: "15000000", en: "Sport", ru: "Спорт"}
+  - {code: "16000000", en: "Conflict, war and peace", ru: "Конфликты, война и мир"}
+  - {code: "17000000", en: "Weather", ru: "Погода"}
+  - {code: "20000002", parent: "01000000", en: "Arts and entertainment", ru: "Искусство и развлечения"}
+  - {code: "20000003", parent: "20000002", en: "Animation", ru: "Анимация"}
+  - {code: "20000004", parent: "20000002", en: "Cartoon", ru: "Карикатура и комиксы"}
+  - {code: "20000005", parent: "20000002", en: "Cinema", ru: "Кино"}
+  - {code: "20000006", parent: "20001181", en: "Film festival", ru: "Кинофестиваль"}
+  - {code: "20000007", parent: "20000002", en: "Dance", ru: "Танец"}
+  - {code: "20000008", parent: "20000007", en: "Ballet", ru: "Балет"}
+  - {code: "20000009", parent: "20000007", en: "Modern dance", ru: "Современный танец"}
+  - {code: "20000010", parent: "20000007", en: "Traditional dance", ru: "Народный танец"}
+  - {code: "20000011", parent: "20000002", en: "Fashion", ru: "Мода"}
+  - {code: "20000012", parent: "20000011", en: "Jewellery", ru: "Ювелирные украшения"}
+  - {code: "20000013", parent: "20000002", en: "Literature", ru: "Литература"}
+  - {code: "20000014", parent: "20000013", en: "Drama (literature)", ru: "Драматургия"}
+  - {code: "20000015", parent: "20000013", en: "Fiction", ru: "Художественная литература"}
+  - {code: "20000016", parent: "20000013", en: "Non-fiction", ru: "Нехудожественная литература"}
+  - {code: "20000017", parent: "20000013", en: "Poetry", ru: "Поэзия"}
+  - {code: "20000018", parent: "20000002", en: "Music", ru: "Музыка"}
+  - {code: "20000019", parent: "20000018", en: "Musical instrument", ru: "Музыкальные инструменты"}
+  - {code: "20000020", parent: "20000018", en: "Musical performance", ru: "Музыкальное исполнение"}
+  - {code: "20000021", parent: "20000018", en: "Musical genre", ru: "Музыкальный жанр"}
+  - {code: "20000022", parent: "20000021", en: "Classical music", ru: "Классическая музыка"}
+  - {code: "20000023", parent: "20000021", en: "Country music", ru: "Кантри"}
+  - {code: "20000024", parent: "20000021", en: "Folk music", ru: "Фолк"}
+  - {code: "20000025", parent: "20000021", en: "Jazz music", ru: "Джаз"}
+  - {code: "20000026", parent: "20000021", en: "Popular music", ru: "Популярная музыка"}
+  - {code: "20000027", parent: "20000021", en: "Rock and roll music", ru: "Рок-н-ролл"}
+  - {code: "20000028", parent: "20000029", en: "Opera", ru: "Опера"}
+  - {code: "20000029", parent: "20000002", en: "Theatre", ru: "Театр"}
+  - {code: "20000031", parent: "20000002", en: "Visual arts", ru: "Изобразительное искусство"}
+  - {code: "20000032", parent: "20000031", en: "Architecture", ru: "Архитектура"}
+  - {code: "20000033", parent: "20000031", en: "Design (visual arts)", ru: "Дизайн"}
+  - {code: "20000034", parent: "20000031", en: "Drawing", ru: "Рисунок"}
+  - {code: "20000035", parent: "20000031", en: "Painting", ru: "Живопись"}
+  - {code: "20000036", parent: "20000031", en: "Photography", ru: "Фотография"}
+  - {code: "20000037", parent: "20000031", en: "Sculpture", ru: "Скульптура"}
+  - {code: "20000038", parent: "01000000", en: "Culture", ru: "Культура"}
+  - {code: "20000039", parent: "20000038", en: "Cultural development", ru: "Развитие культуры"}
+  - {code: "20000040", parent: "20000038", en: "Customs and tradition", ru: "Обычаи и традиции"}
+  - {code: "20000041", parent: "20000038", en: "Festive event (culture)", ru: "Праздники и народные гуляния"}
+  - {code: "20000042", parent: "20000038", en: "Language", ru: "Язык"}
+  - {code: "20000043", parent: "20000038", en: "Library and museum", ru: "Библиотеки и музеи"}
+  - {code: "20000044", parent: "20000038", en: "Monument and heritage site", ru: "Памятники и объекты наследия"}
+  - {code: "20000045", parent: "01000000", en: "Mass media", ru: "Средства массовой информации"}
+  - {code: "20000046", parent: "20000045", en: "News media", ru: "Новостные СМИ"}
+  - {code: "20000047", parent: "20000045", en: "Newspaper", ru: "Газеты"}
+  - {code: "20000048", parent: "20000045", en: "Online media outlet", ru: "Интернет-издания"}
+  - {code: "20000049", parent: "20000045", en: "Periodical", ru: "Периодические издания"}
+  - {code: "20000050", parent: "20000045", en: "Radio", ru: "Радио"}
+  - {code: "20000051", parent: "20000045", en: "Television", ru: "Телевидение"}
+  - {code: "20000053", parent: "16000000", en: "Act of terror", ru: "Теракт"}
+  - {code: "20000054", parent: "20000053", en: "Act of bioterrorism", ru: "Биотерроризм"}
+  - {code: "20000055", parent: "20000053", en: "Terrorist bombings", ru: "Террористические взрывы"}
+  - {code: "20000056", parent: "16000000", en: "Armed conflict", ru: "Вооружённый конфликт"}
+  - {code: "20000057", parent: "20000056", en: "Guerrilla activity", ru: "Партизанская деятельность"}
+  - {code: "20000058", parent: "20000056", en: "International military intervention", ru: "Международное военное вмешательство"}
+  - {code: "20000059", parent: "20000073", en: "Peacekeeping force", ru: "Миротворческие силы"}
+  - {code: "20000060", parent: "20000056", en: "Military occupation", ru: "Военная оккупация"}
+  - {code: "20000061", parent: "20001377", en: "Missing in action", ru: "Пропавшие без вести"}
+  - {code: "20000062", parent: "20000056", en: "War", ru: "Война"}
+  - {code: "20000063", parent: "20000062", en: "Civil war", ru: "Гражданская война"}
+  - {code: "20000065", parent: "16000000", en: "Civil unrest", ru: "Гражданские беспорядки"}
+  - {code: "20000066", parent: "20000065", en: "Protests and demonstrations", ru: "Протесты и демонстрации"}
+  - {code: "20000067", parent: "20000065", en: "Rebellion", ru: "Восстание"}
+  - {code: "20000068", parent: "20000065", en: "Revolution", ru: "Революция"}
+  - {code: "20000069", parent: "20000065", en: "Riot", ru: "Массовые беспорядки"}
+  - {code: "20000070", parent: "16000000", en: "Coup d'etat", ru: "Государственный переворот"}
+  - {code: "20000071", parent: "16000000", en: "Massacre", ru: "Массовое убийство"}
+  - {code: "20000072", parent: "20000082", en: "Genocide", ru: "Геноцид"}
+  - {code: "20000073", parent: "16000000", en: "Peace process", ru: "Мирный процесс"}
+  - {code: "20000074", parent: "20000073", en: "Peace envoy", ru: "Посредник в мирном процессе"}
+  - {code: "20000075", parent: "20000073", en: "Peace plan", ru: "Мирный план"}
+  - {code: "20000076", parent: "20000073", en: "Peace talks", ru: "Мирные переговоры"}
+  - {code: "20000077", parent: "16000000", en: "Post-war reconstruction", ru: "Послевоенное восстановление"}
+  - {code: "20000078", parent: "20000073", en: "Disarmament", ru: "Разоружение"}
+  - {code: "20000079", parent: "20000077", en: "Ordnance clearance", ru: "Разминирование"}
+  - {code: "20000080", parent: "20001377", en: "Prisoners of war", ru: "Военнопленные"}
+  - {code: "20000082", parent: "02000000", en: "Crime", ru: "Преступность"}
+  - {code: "20000083", parent: "20000082", en: "Arson", ru: "Поджог"}
+  - {code: "20000084", parent: "20000082", en: "Assault", ru: "Нападение"}
+  - {code: "20000085", parent: "20000084", en: "Sex crime", ru: "Преступления против половой неприкосновенности"}
+  - {code: "20000086", parent: "20000082", en: "Cyber crime", ru: "Киберпреступность"}
+  - {code: "20000087", parent: "20000082", en: "Corporate crime", ru: "Корпоративные преступления"}
+  - {code: "20000088", parent: "20000087", en: "Anti-trust crime", ru: "Нарушение антимонопольного законодательства"}
+  - {code: "20000089", parent: "20000087", en: "Breach of contract", ru: "Нарушение договора"}
+  - {code: "20000090", parent: "20000087", en: "Embezzlement", ru: "Растрата"}
+  - {code: "20000091", parent: "20000087", en: "Insider trading", ru: "Инсайдерская торговля"}
+  - {code: "20000092", parent: "20000087", en: "Restraint of trade", ru: "Ограничение конкуренции"}
+  - {code: "20000093", parent: "20000082", en: "Corruption", ru: "Коррупция"}
+  - {code: "20000094", parent: "20000093", en: "Bribery", ru: "Взяточничество"}
+  - {code: "20000095", parent: "20000082", en: "Drug related crimes", ru: "Преступления, связанные с наркотиками"}
+  - {code: "20000096", parent: "20000095", en: "Drug trafficking", ru: "Наркоторговля"}
+  - {code: "20000097", parent: "20000082", en: "Fraud", ru: "Мошенничество"}
+  - {code: "20000098", parent: "20000082", en: "Hijacking", ru: "Угон транспортных средств"}
+  - {code: "20000099", parent: "20000082", en: "Homicide", ru: "Убийство"}
+  - {code: "20000100", parent: "20000082", en: "Kidnapping", ru: "Похищение людей"}
+  - {code: "20000101", parent: "20000082", en: "Organised crime", ru: "Организованная преступность"}
+  - {code: "20000102", parent: "20000101", en: "Gang activity", ru: "Деятельность преступных группировок"}
+  - {code: "20000103", parent: "20000082", en: "Terrorism", ru: "Терроризм"}
+  - {code: "20000104", parent: "20000082", en: "Robbery and theft", ru: "Грабежи и кражи"}
+  - {code: "20000105", parent: "20000082", en: "War crime", ru: "Военные преступления"}
+  - {code: "20000106", parent: "02000000", en: "Judiciary", ru: "Судебная система"}
+  - {code: "20000107", parent: "20000106", en: "Court", ru: "Суд"}
+  - {code: "20000108", parent: "20000107", en: "Appeal (court)", ru: "Апелляция"}
+  - {code: "20000110", parent: "20000107", en: "Judge", ru: "Судья"}
+  - {code: "20000111", parent: "20000107", en: "Trial (court)", ru: "Судебный процесс"}
+  - {code: "20000112", parent: "20000111", en: "Pre-trial", ru: "Досудебное производство"}
+  - {code: "20000114", parent: "20000111", en: "Litigation", ru: "Судебные тяжбы"}
+  - {code: "20000116", parent: "20000106", en: "Out of court procedures", ru: "Внесудебное урегулирование"}
+  - {code: "20000117", parent: "20000116", en: "Arbitration and mediation", ru: "Арбитраж и медиация"}
+  - {code: "20000118", parent: "20000106", en: "Prosecution and prosecutors", ru: "Прокуратура и уголовное преследование"}
+  - {code: "20000120", parent: "20000587", en: "Civil rights", ru: "Гражданские права"}
+  - {code: "20000121", parent: "02000000", en: "Law", ru: "Право"}
+  - {code: "20000122", parent: "20000121", en: "Civil law", ru: "Гражданское право"}
+  - {code: "20000123", parent: "20000124", en: "Antitrust regulations", ru: "Антимонопольное регулирование"}
+  - {code: "20000124", parent: "20000122", en: "Regulations", ru: "Нормативное регулирование"}
+  - {code: "20000125", parent: "20000121", en: "Criminal law", ru: "Уголовное право"}
+  - {code: "20000126", parent: "20000121", en: "International law", ru: "Международное право"}
+  - {code: "20000127", parent: "20000126", en: "Extradition", ru: "Экстрадиция"}
+  - {code: "20000128", parent: "20000126", en: "International court and tribunal", ru: "Международные суды и трибуналы"}
+  - {code: "20000129", parent: "02000000", en: "Law enforcement", ru: "Правоохранительная деятельность"}
+  - {code: "20000130", parent: "20000129", en: "Arrest", ru: "Арест"}
+  - {code: "20000131", parent: "20000129", en: "Investigation (criminal)", ru: "Уголовное расследование"}
+  - {code: "20000132", parent: "20000131", en: "Missing person", ru: "Пропавшие люди"}
+  - {code: "20000133", parent: "20000129", en: "Police", ru: "Полиция"}
+  - {code: "20000134", parent: "20000111", en: "Sentencing (criminal)", ru: "Вынесение приговора"}
+  - {code: "20000135", parent: "20000134", en: "Capital punishment", ru: "Смертная казнь"}
+  - {code: "20000136", parent: "20000134", en: "Fine (penalty)", ru: "Штраф"}
+  - {code: "20000137", parent: "20000134", en: "Prison", ru: "Тюрьма"}
+  - {code: "20000139", parent: "03000000", en: "Accident and emergency incident", ru: "Аварии и чрезвычайные происшествия"}
+  - {code: "20000140", parent: "20000139", en: "Explosion accident and incident", ru: "Взрывы"}
+  - {code: "20000141", parent: "20000139", en: "Industrial accident and incident", ru: "Промышленные аварии"}
+  - {code: "20000142", parent: "20000141", en: "Nuclear accident and incident", ru: "Ядерные аварии"}
+  - {code: "20000143", parent: "20000139", en: "Transportation accident and incident", ru: "Транспортные происшествия"}
+  - {code: "20000144", parent: "20000143", en: "Air and space accident and incident", ru: "Авиационные и космические происшествия"}
+  - {code: "20000145", parent: "20000143", en: "Maritime accident and incident", ru: "Морские происшествия"}
+  - {code: "20000146", parent: "20000143", en: "Railway accident and incident", ru: "Железнодорожные происшествия"}
+  - {code: "20000147", parent: "20000143", en: "Road accident and incident", ru: "Дорожно-транспортные происшествия"}
+  - {code: "20000148", parent: "03000000", en: "Disaster", ru: "Катастрофы"}
+  - {code: "20000149", parent: "20000148", en: "Famine", ru: "Голод"}
+  - {code: "20000150", parent: "20000148", en: "Fire", ru: "Пожары"}
+  - {code: "20000151", parent: "20000148", en: "Natural disaster", ru: "Стихийные бедствия"}
+  - {code: "20000152", parent: "20000151", en: "Drought", ru: "Засуха"}
+  - {code: "20000153", parent: "20000151", en: "Earthquake", ru: "Землетрясение"}
+  - {code: "20000154", parent: "20000151", en: "Flood", ru: "Наводнение"}
+  - {code: "20000155", parent: "20000151", en: "Landslide", ru: "Оползни"}
+  - {code: "20000156", parent: "20000155", en: "Avalanche", ru: "Лавина"}
+  - {code: "20000157", parent: "20000151", en: "Meteorological disaster", ru: "Метеорологические бедствия"}
+  - {code: "20000158", parent: "20000157", en: "Windstorms", ru: "Ураганы и бури"}
+  - {code: "20000159", parent: "20000151", en: "Volcanic eruption", ru: "Извержение вулкана"}
+  - {code: "20000161", parent: "20000139", en: "Structural failure", ru: "Обрушение конструкций"}
+  - {code: "20000168", parent: "03000000", en: "Emergency response", ru: "Ликвидация чрезвычайных ситуаций"}
+  - {code: "20000170", parent: "04000000", en: "Business information", ru: "Деловая информация"}
+  - {code: "20000174", parent: "20000183", en: "Bankruptcy", ru: "Банкротство"}
+  - {code: "20000175", parent: "20000396", en: "Stock buyback", ru: "Обратный выкуп акций"}
+  - {code: "20000176", parent: "20001365", en: "Credit rating", ru: "Кредитный рейтинг"}
+  - {code: "20000177", parent: "20000396", en: "Corporate dividends", ru: "Дивиденды"}
+  - {code: "20000178", parent: "20001365", en: "Corporate earnings", ru: "Прибыль компаний"}
+  - {code: "20000180", parent: "20001365", en: "Financial statement", ru: "Финансовая отчётность"}
+  - {code: "20000181", parent: "20000199", en: "Proxy filing", ru: "Материалы для голосования акционеров"}
+  - {code: "20000182", parent: "20000183", en: "Financially distressed company", ru: "Компании в финансовом кризисе"}
+  - {code: "20000183", parent: "20000170", en: "Business financing", ru: "Корпоративное финансирование"}
+  - {code: "20000185", parent: "20000199", en: "Shareholder activity", ru: "Деятельность акционеров"}
+  - {code: "20000186", parent: "20000396", en: "Stock activity", ru: "События с акциями"}
+  - {code: "20000187", parent: "20000396", en: "Stock flotation", ru: "Размещение акций"}
+  - {code: "20000188", parent: "20000170", en: "Human resources", ru: "Управление персоналом"}
+  - {code: "20000189", parent: "20000188", en: "Layoffs and downsizing", ru: "Сокращения персонала"}
+  - {code: "20000190", parent: "20000188", en: "Executive officer", ru: "Руководители компаний"}
+  - {code: "20000192", parent: "20000170", en: "Business strategy and marketing", ru: "Бизнес-стратегия и маркетинг"}
+  - {code: "20000193", parent: "20000199", en: "Annual and special corporate meeting", ru: "Годовые и внеочередные собрания акционеров"}
+  - {code: "20000194", parent: "20000199", en: "Annual report", ru: "Годовой отчёт"}
+  - {code: "20000195", parent: "20000199", en: "Board of directors", ru: "Совет директоров"}
+  - {code: "20000196", parent: "20000192", en: "Commercial contract", ru: "Коммерческие договоры"}
+  - {code: "20000197", parent: "20001366", en: "Company spin-off", ru: "Выделение компании"}
+  - {code: "20000198", parent: "20000192", en: "Economic globalisation", ru: "Экономическая глобализация"}
+  - {code: "20000199", parent: "20000170", en: "Business governance", ru: "Корпоративное управление"}
+  - {code: "20000200", parent: "20001366", en: "Joint venture", ru: "Совместное предприятие"}
+  - {code: "20000201", parent: "20001366", en: "Leveraged buyout", ru: "Выкуп с использованием заёмных средств"}
+  - {code: "20000203", parent: "20001366", en: "Management buyout", ru: "Выкуп компании менеджментом"}
+  - {code: "20000204", parent: "20001366", en: "Merger or acquisition", ru: "Слияния и поглощения"}
+  - {code: "20000205", parent: "20000192", en: "New product or service", ru: "Новые продукты и услуги"}
+  - {code: "20000206", parent: "20000192", en: "Patent, copyright and trademark", ru: "Патенты, авторское право и товарные знаки"}
+  - {code: "20000207", parent: "20000192", en: "Product recall", ru: "Отзыв продукции"}
+  - {code: "20000208", parent: "20000192", en: "Research and development", ru: "Исследования и разработки"}
+  - {code: "20000209", parent: "04000000", en: "Products and services", ru: "Товары и услуги"}
+  - {code: "20000210", parent: "20000209", en: "Agriculture", ru: "Сельское хозяйство"}
+  - {code: "20000213", parent: "20000209", en: "Commercial fishing", ru: "Промышленное рыболовство"}
+  - {code: "20000214", parent: "20000209", en: "Forestry and timber", ru: "Лесное хозяйство и лесоматериалы"}
+  - {code: "20000217", parent: "20000209", en: "Chemicals", ru: "Химическая промышленность"}
+  - {code: "20000218", parent: "20001354", en: "Biotechnology business", ru: "Биотехнологии"}
+  - {code: "20000223", parent: "20001354", en: "Pharmaceutical", ru: "Фармацевтика"}
+  - {code: "20000224", parent: "20000209", en: "Plastic", ru: "Пластмассы"}
+  - {code: "20000225", parent: "20000209", en: "Computing and information technology", ru: "Компьютеры и информационные технологии"}
+  - {code: "20000226", parent: "20000225", en: "Computer and telecommunications hardware", ru: "Компьютерное и телекоммуникационное оборудование"}
+  - {code: "20000228", parent: "20000225", en: "Satellite technology", ru: "Спутниковые технологии"}
+  - {code: "20000230", parent: "20000225", en: "Semiconductor and electronic component", ru: "Полупроводники и электронные компоненты"}
+  - {code: "20000231", parent: "20000225", en: "Software and applications", ru: "Программное обеспечение и приложения"}
+  - {code: "20000233", parent: "20000225", en: "Telecommunication service", ru: "Телекоммуникационные услуги"}
+  - {code: "20000234", parent: "20000225", en: "Wireless technology", ru: "Беспроводные технологии"}
+  - {code: "20000235", parent: "20000209", en: "Construction and property", ru: "Строительство и недвижимость"}
+  - {code: "20000242", parent: "20000044", en: "Restoration", ru: "Реставрация"}
+  - {code: "20000243", parent: "20000209", en: "Consumer goods", ru: "Потребительские товары"}
+  - {code: "20000245", parent: "20000243", en: "Clothing", ru: "Одежда"}
+  - {code: "20000246", parent: "20000252", en: "Department store", ru: "Универмаги"}
+  - {code: "20000247", parent: "20000252", en: "Online shopping", ru: "Интернет-торговля"}
+  - {code: "20000249", parent: "20000243", en: "Luxury good", ru: "Предметы роскоши"}
+  - {code: "20000252", parent: "20001289", en: "Retail", ru: "Розничная торговля"}
+  - {code: "20000253", parent: "20000252", en: "Specialty store", ru: "Специализированные магазины"}
+  - {code: "20000254", parent: "20000243", en: "Toy and game", ru: "Игрушки и игры"}
+  - {code: "20000255", parent: "20001289", en: "Wholesale", ru: "Оптовая торговля"}
+  - {code: "20000256", parent: "20000209", en: "Energy and resource", ru: "Энергетика и ресурсы"}
+  - {code: "20000257", parent: "20000256", en: "Renewable energy", ru: "Возобновляемая энергетика"}
+  - {code: "20000258", parent: "20000256", en: "Coal", ru: "Уголь"}
+  - {code: "20000259", parent: "20001243", en: "Diesel fuel", ru: "Дизельное топливо"}
+  - {code: "20000260", parent: "20001244", en: "Electricity", ru: "Электроэнергия"}
+  - {code: "20000263", parent: "20001243", en: "Natural gas", ru: "Природный газ"}
+  - {code: "20000265", parent: "20000256", en: "Nuclear power", ru: "Атомная энергетика"}
+  - {code: "20000268", parent: "20001243", en: "Petrol", ru: "Бензин"}
+  - {code: "20000269", parent: "20001244", en: "Waste management", ru: "Обращение с отходами"}
+  - {code: "20000270", parent: "20001244", en: "Water supply", ru: "Водоснабжение"}
+  - {code: "20000272", parent: "20001370", en: "Accountancy and auditing", ru: "Бухгалтерский учёт и аудит"}
+  - {code: "20000273", parent: "20001289", en: "Auction", ru: "Аукционы"}
+  - {code: "20000274", parent: "20001370", en: "Banking", ru: "Банковское дело"}
+  - {code: "20000275", parent: "20001371", en: "Consultancy", ru: "Консалтинг"}
+  - {code: "20000276", parent: "20001371", en: "Employment agency", ru: "Кадровые агентства"}
+  - {code: "20000278", parent: "20001354", en: "Health care provider", ru: "Медицинские организации"}
+  - {code: "20000279", parent: "20001370", en: "Insurance", ru: "Страхование"}
+  - {code: "20000280", parent: "20001370", en: "Financial advisory service", ru: "Финансовое консультирование"}
+  - {code: "20000282", parent: "20001371", en: "Legal service", ru: "Юридические услуги"}
+  - {code: "20000283", parent: "20000192", en: "Market research", ru: "Маркетинговые исследования"}
+  - {code: "20000284", parent: "20000192", en: "Market trend", ru: "Рыночные тенденции"}
+  - {code: "20000287", parent: "20001370", en: "Personal finance and investment", ru: "Личные финансы и инвестиции"}
+  - {code: "20000290", parent: "20001371", en: "Rental service", ru: "Прокат и аренда"}
+  - {code: "20000291", parent: "20001371", en: "Shipping and postal service", ru: "Доставка и почтовые услуги"}
+  - {code: "20000292", parent: "20001370", en: "Stock broking", ru: "Брокерские услуги"}
+  - {code: "20000294", parent: "20000209", en: "Manufacturing and engineering", ru: "Производство и машиностроение"}
+  - {code: "20000295", parent: "20000294", en: "Aerospace", ru: "Аэрокосмическая промышленность"}
+  - {code: "20000296", parent: "20000294", en: "Automotive", ru: "Автомобильная промышленность"}
+  - {code: "20000297", parent: "20000294", en: "Defence equipment", ru: "Оборонная промышленность"}
+  - {code: "20000298", parent: "20000294", en: "Electrical appliance", ru: "Бытовая техника"}
+  - {code: "20000299", parent: "20000294", en: "Heavy engineering", ru: "Тяжёлое машиностроение"}
+  - {code: "20000302", parent: "20000294", en: "Machine manufacturing", ru: "Производство машин и оборудования"}
+  - {code: "20000303", parent: "20000294", en: "Shipbuilding", ru: "Судостроение"}
+  - {code: "20000304", parent: "20000209", en: "Media and entertainment industry", ru: "Медиа и индустрия развлечений"}
+  - {code: "20000305", parent: "20000304", en: "Advertising", ru: "Реклама"}
+  - {code: "20000306", parent: "20000304", en: "Books and publishing", ru: "Книгоиздание"}
+  - {code: "20000307", parent: "20000304", en: "Film industry", ru: "Киноиндустрия"}
+  - {code: "20000308", parent: "20000304", en: "Music industry", ru: "Музыкальная индустрия"}
+  - {code: "20000312", parent: "20000304", en: "Public relations", ru: "Связи с общественностью"}
+  - {code: "20000313", parent: "20000304", en: "Radio industry", ru: "Радиовещание"}
+  - {code: "20000314", parent: "20000304", en: "Satellite and cable service", ru: "Спутниковое и кабельное телевидение"}
+  - {code: "20000315", parent: "20000304", en: "Television industry", ru: "Телевизионная индустрия"}
+  - {code: "20000316", parent: "20000209", en: "Metal and mineral mining and refining", ru: "Добыча и переработка металлов и минералов"}
+  - {code: "20000317", parent: "20000235", en: "Building material", ru: "Строительные материалы"}
+  - {code: "20000318", parent: "20000316", en: "Precious material", ru: "Драгоценные металлы и камни"}
+  - {code: "20000324", parent: "20000243", en: "Beverage and grocery", ru: "Продукты питания и напитки"}
+  - {code: "20000325", parent: "20000243", en: "Furnishings and furniture", ru: "Мебель и предметы интерьера"}
+  - {code: "20000330", parent: "20000243", en: "Tobacco and nicotine", ru: "Табак и никотинсодержащая продукция"}
+  - {code: "20000331", parent: "20000209", en: "Tourism and leisure industry", ru: "Туризм и индустрия досуга"}
+  - {code: "20000332", parent: "20000331", en: "Casinos and gambling", ru: "Казино и азартные игры"}
+  - {code: "20000333", parent: "20000331", en: "Hotel and accommodation", ru: "Гостиницы и размещение"}
+  - {code: "20000334", parent: "20000331", en: "Recreational and sporting goods", ru: "Товары для спорта и отдыха"}
+  - {code: "20000335", parent: "20000331", en: "Restaurant and catering", ru: "Рестораны и общественное питание"}
+  - {code: "20000336", parent: "20000331", en: "Tour operator", ru: "Туроператоры"}
+  - {code: "20000337", parent: "20000209", en: "Transport", ru: "Транспорт"}
+  - {code: "20000338", parent: "20000337", en: "Air transport", ru: "Воздушный транспорт"}
+  - {code: "20000339", parent: "20000509", en: "Commuting", ru: "Поездки на работу"}
+  - {code: "20000340", parent: "20000337", en: "Railway transport", ru: "Железнодорожный транспорт"}
+  - {code: "20000341", parent: "20000337", en: "Road transport", ru: "Автомобильный транспорт"}
+  - {code: "20000343", parent: "20000337", en: "Waterway and maritime transport", ru: "Водный и морской транспорт"}
+  - {code: "20000344", parent: "04000000", en: "Economy", ru: "Экономика"}
+  - {code: "20000345", parent: "20000621", en: "Economic policy", ru: "Экономическая политика"}
+  - {code: "20000346", parent: "20000344", en: "Economic trends and indicators", ru: "Экономические тенденции и показатели"}
+  - {code: "20000349", parent: "04000000", en: "Business enterprise", ru: "Предприятия"}
+  - {code: "20000350", parent: "20000344", en: "Central bank", ru: "Центральный банк"}
+  - {code: "20000352", parent: "20000346", en: "Consumer confidence", ru: "Потребительское доверие"}
+  - {code: "20000355", parent: "20000344", en: "Currency", ru: "Валюта"}
+  - {code: "20000356", parent: "20000346", en: "Deflation", ru: "Дефляция"}
+  - {code: "20000357", parent: "20000346", en: "Economic growth", ru: "Экономический рост"}
+  - {code: "20000359", parent: "20000346", en: "Gross domestic product", ru: "Валовой внутренний продукт"}
+  - {code: "20000360", parent: "20000346", en: "Industrial production", ru: "Промышленное производство"}
+  - {code: "20000361", parent: "20000346", en: "Inventories", ru: "Товарные запасы"}
+  - {code: "20000362", parent: "20000346", en: "Productivity", ru: "Производительность"}
+  - {code: "20000363", parent: "20000344", en: "Economic organisation", ru: "Экономические объединения"}
+  - {code: "20000364", parent: "20000344", en: "Emerging market", ru: "Развивающиеся рынки"}
+  - {code: "20000365", parent: "20000346", en: "Employment statistics", ru: "Статистика занятости"}
+  - {code: "20000366", parent: "20000346", en: "Exporting", ru: "Экспорт"}
+  - {code: "20000368", parent: "20000346", en: "Government debt", ru: "Государственный долг"}
+  - {code: "20000369", parent: "20000346", en: "Importing", ru: "Импорт"}
+  - {code: "20000370", parent: "20000346", en: "Inflation", ru: "Инфляция"}
+  - {code: "20000371", parent: "20000379", en: "Interest rates", ru: "Процентные ставки"}
+  - {code: "20000372", parent: "20000344", en: "International economic institution", ru: "Международные экономические организации"}
+  - {code: "20000373", parent: "20000344", en: "International trade", ru: "Международная торговля"}
+  - {code: "20000374", parent: "20000373", en: "Trade agreements", ru: "Торговые соглашения"}
+  - {code: "20000375", parent: "20000373", en: "Balance of trade", ru: "Торговый баланс"}
+  - {code: "20000376", parent: "20000373", en: "Trade dispute", ru: "Торговые споры"}
+  - {code: "20000377", parent: "20000373", en: "Trade policy", ru: "Торговая политика"}
+  - {code: "20000379", parent: "20000344", en: "Monetary policy", ru: "Денежно-кредитная политика"}
+  - {code: "20000380", parent: "20000346", en: "Mortgages", ru: "Ипотека"}
+  - {code: "20000381", parent: "20000344", en: "Mutual funds", ru: "Паевые инвестиционные фонды"}
+  - {code: "20000383", parent: "20000346", en: "Recession", ru: "Рецессия"}
+  - {code: "20000384", parent: "20000373", en: "Tariff", ru: "Таможенные пошлины"}
+  - {code: "20000385", parent: "04000000", en: "Market and exchange", ru: "Рынки и биржи"}
+  - {code: "20000386", parent: "20000385", en: "Commodities market", ru: "Товарный рынок"}
+  - {code: "20000387", parent: "20000386", en: "Energy market", ru: "Энергетический рынок"}
+  - {code: "20000388", parent: "20000386", en: "Metal", ru: "Рынок металлов"}
+  - {code: "20000390", parent: "20000385", en: "Debt market", ru: "Долговой рынок"}
+  - {code: "20000391", parent: "20000385", en: "Foreign exchange market", ru: "Валютный рынок"}
+  - {code: "20000392", parent: "20000385", en: "Loan market", ru: "Кредитный рынок"}
+  - {code: "20000393", parent: "20001370", en: "Loans and lending", ru: "Кредитование"}
+  - {code: "20000395", parent: "20000396", en: "Derivatives", ru: "Деривативы"}
+  - {code: "20000396", parent: "20000183", en: "Stocks and securities", ru: "Акции и ценные бумаги"}
+  - {code: "20000398", parent: "05000000", en: "Parents group", ru: "Родительские сообщества"}
+  - {code: "20000399", parent: "05000000", en: "Religious education", ru: "Религиозное образование"}
+  - {code: "20000400", parent: "05000000", en: "School", ru: "Школа"}
+  - {code: "20000401", parent: "20000400", en: "Primary education", ru: "Начальное образование"}
+  - {code: "20000403", parent: "20000400", en: "Adult and continuing education", ru: "Образование взрослых"}
+  - {code: "20000404", parent: "20000400", en: "Upper secondary education", ru: "Среднее общее образование"}
+  - {code: "20000405", parent: "20000400", en: "College and university", ru: "Колледжи и университеты"}
+  - {code: "20000408", parent: "20000400", en: "Lower secondary education", ru: "Основное общее образование"}
+  - {code: "20000409", parent: "20000400", en: "Early childhood education", ru: "Дошкольное образование"}
+  - {code: "20000410", parent: "05000000", en: "Social learning", ru: "Социальное обучение"}
+  - {code: "20000412", parent: "05000000", en: "Curriculum", ru: "Учебная программа"}
+  - {code: "20000413", parent: "05000000", en: "Educational testing and examinations", ru: "Тестирование и экзамены"}
+  - {code: "20000414", parent: "05000000", en: "Entrance examination", ru: "Вступительные экзамены"}
+  - {code: "20000415", parent: "05000000", en: "Students", ru: "Студенты и учащиеся"}
+  - {code: "20000416", parent: "05000000", en: "Teachers", ru: "Учителя"}
+  - {code: "20000418", parent: "06000000", en: "Climate change", ru: "Изменение климата"}
+  - {code: "20000420", parent: "06000000", en: "Conservation", ru: "Охрана природы"}
+  - {code: "20000422", parent: "20000420", en: "Nature preserve", ru: "Заповедники"}
+  - {code: "20000423", parent: "20000621", en: "Environmental policy", ru: "Экологическая политика"}
+  - {code: "20000424", parent: "06000000", en: "Environmental pollution", ru: "Загрязнение окружающей среды"}
+  - {code: "20000425", parent: "20000424", en: "Air pollution", ru: "Загрязнение воздуха"}
+  - {code: "20000426", parent: "20000424", en: "Environmental clean-up", ru: "Очистка окружающей среды"}
+  - {code: "20000427", parent: "20000424", en: "Hazardous material", ru: "Опасные вещества"}
+  - {code: "20000428", parent: "20000424", en: "Waste material", ru: "Отходы"}
+  - {code: "20000429", parent: "20000424", en: "Water pollution", ru: "Загрязнение воды"}
+  - {code: "20000430", parent: "06000000", en: "Natural resource", ru: "Природные ресурсы"}
+  - {code: "20000433", parent: "20000441", en: "Forest", ru: "Леса"}
+  - {code: "20000434", parent: "20000441", en: "Mountain", ru: "Горы"}
+  - {code: "20000438", parent: "20000441", en: "Ocean", ru: "Океаны"}
+  - {code: "20000439", parent: "20000441", en: "River", ru: "Реки"}
+  - {code: "20000440", parent: "20000441", en: "Wetland", ru: "Водно-болотные угодья"}
+  - {code: "20000441", parent: "06000000", en: "Nature", ru: "Природа"}
+  - {code: "20000442", parent: "20000441", en: "Ecosystem", ru: "Экосистемы"}
+  - {code: "20000443", parent: "20000441", en: "Endangered species", ru: "Исчезающие виды"}
+  - {code: "20000444", parent: "20000441", en: "Invasive species", ru: "Инвазивные виды"}
+  - {code: "20000446", parent: "07000000", en: "Disease and condition", ru: "Болезни и состояния"}
+  - {code: "20000447", parent: "20000446", en: "Cancer", ru: "Онкологические заболевания"}
+  - {code: "20000448", parent: "20000446", en: "Communicable disease", ru: "Инфекционные заболевания"}
+  - {code: "20000449", parent: "20000448", en: "Epidemic and pandemic", ru: "Эпидемии и пандемии"}
+  - {code: "20000451", parent: "20000448", en: "Viral disease", ru: "Вирусные заболевания"}
+  - {code: "20000452", parent: "20000451", en: "HIV and AIDS", ru: "ВИЧ и СПИД"}
+  - {code: "20000454", parent: "20000446", en: "Heart disease", ru: "Сердечные заболевания"}
+  - {code: "20000456", parent: "20000446", en: "Injury", ru: "Травмы"}
+  - {code: "20000457", parent: "20000446", en: "Medical condition", ru: "Медицинские состояния"}
+  - {code: "20000458", parent: "20000446", en: "Mental health and disorder", ru: "Психическое здоровье и расстройства"}
+  - {code: "20000459", parent: "20000458", en: "Eating disorder", ru: "Расстройства пищевого поведения"}
+  - {code: "20000460", parent: "20000457", en: "Obesity", ru: "Ожирение"}
+  - {code: "20000461", parent: "07000000", en: "Health facility", ru: "Медицинские учреждения"}
+  - {code: "20000462", parent: "20000461", en: "Hospital", ru: "Больницы"}
+  - {code: "20000463", parent: "07000000", en: "Health organisation", ru: "Организации здравоохранения"}
+  - {code: "20000464", parent: "07000000", en: "Health treatment and procedure", ru: "Лечение и медицинские процедуры"}
+  - {code: "20000465", parent: "20000464", en: "Diet", ru: "Диета"}
+  - {code: "20000466", parent: "20000465", en: "Dietary supplement", ru: "Биологически активные добавки"}
+  - {code: "20000467", parent: "20000464", en: "Non-prescription drug", ru: "Безрецептурные препараты"}
+  - {code: "20000468", parent: "20000464", en: "Prescription drug", ru: "Рецептурные препараты"}
+  - {code: "20000469", parent: "20000464", en: "Medical test", ru: "Медицинские анализы"}
+  - {code: "20000470", parent: "20000464", en: "Health care approach", ru: "Подходы к лечению"}
+  - {code: "20000471", parent: "20000470", en: "Herbal medicine", ru: "Фитотерапия"}
+  - {code: "20000472", parent: "20000470", en: "Holistic medicine", ru: "Холистическая медицина"}
+  - {code: "20000473", parent: "20000470", en: "Traditional Chinese medicine", ru: "Традиционная китайская медицина"}
+  - {code: "20000474", parent: "20000470", en: "Conventional medicine", ru: "Официальная медицина"}
+  - {code: "20000477", parent: "20000464", en: "Vaccine", ru: "Вакцины"}
+  - {code: "20000478", parent: "20000464", en: "Therapy", ru: "Терапия"}
+  - {code: "20000479", parent: "20000621", en: "Healthcare policy", ru: "Политика в сфере здравоохранения"}
+  - {code: "20000480", parent: "07000000", en: "Government health care", ru: "Государственное здравоохранение"}
+  - {code: "20000483", parent: "07000000", en: "Health insurance", ru: "Медицинское страхование"}
+  - {code: "20000484", parent: "07000000", en: "Private health care", ru: "Частная медицина"}
+  - {code: "20000485", parent: "07000000", en: "Medical profession", ru: "Медицинская профессия"}
+  - {code: "20000486", parent: "20000485", en: "Medical service", ru: "Медицинские услуги"}
+  - {code: "20000487", parent: "20000485", en: "Medical specialisation", ru: "Медицинские специальности"}
+  - {code: "20000490", parent: "20000487", en: "Paediatrics", ru: "Педиатрия"}
+  - {code: "20000492", parent: "20000485", en: "Medical staff", ru: "Медицинский персонал"}
+  - {code: "20000494", parent: "20000500", en: "Animal disease", ru: "Болезни животных"}
+  - {code: "20000495", parent: "20000507", en: "Plant disease", ru: "Болезни растений"}
+  - {code: "20000498", parent: "08000000", en: "Award and prize", ru: "Награды и премии"}
+  - {code: "20000499", parent: "08000000", en: "Record and achievement", ru: "Рекорды и достижения"}
+  - {code: "20000500", parent: "20000441", en: "Animal", ru: "Животные"}
+  - {code: "20000501", parent: "08000000", en: "Ceremony", ru: "Церемонии"}
+  - {code: "20000503", parent: "08000000", en: "Human mishap", ru: "Нелепые случаи"}
+  - {code: "20000504", parent: "08000000", en: "High society", ru: "Светская жизнь"}
+  - {code: "20000505", parent: "08000000", en: "Celebrity", ru: "Знаменитости"}
+  - {code: "20000506", parent: "20000504", en: "Royalty", ru: "Королевские семьи"}
+  - {code: "20000507", parent: "20000441", en: "Flowers and plants", ru: "Цветы и растения"}
+  - {code: "20000509", parent: "09000000", en: "Employment", ru: "Занятость"}
+  - {code: "20000510", parent: "20000509", en: "Apprenticeship", ru: "Ученичество"}
+  - {code: "20000511", parent: "20000509", en: "Child labour", ru: "Детский труд"}
+  - {code: "20000512", parent: "20000509", en: "Employee", ru: "Работники"}
+  - {code: "20000513", parent: "20000509", en: "Employer", ru: "Работодатели"}
+  - {code: "20000514", parent: "20000509", en: "Employment training", ru: "Профессиональное обучение"}
+  - {code: "20000518", parent: "20000509", en: "Wages and benefits", ru: "Заработная плата и льготы"}
+  - {code: "20000520", parent: "20000518", en: "Social security", ru: "Социальное обеспечение"}
+  - {code: "20000521", parent: "09000000", en: "Employment legislation", ru: "Трудовое законодательство"}
+  - {code: "20000522", parent: "20000521", en: "Workplace health and safety", ru: "Охрана труда"}
+  - {code: "20000523", parent: "09000000", en: "Labour market", ru: "Рынок труда"}
+  - {code: "20000524", parent: "09000000", en: "Labour relations", ru: "Трудовые отношения"}
+  - {code: "20000525", parent: "20000524", en: "Collective agreements", ru: "Коллективные договоры"}
+  - {code: "20000529", parent: "20000524", en: "Labour dispute", ru: "Трудовые споры"}
+  - {code: "20000530", parent: "20000529", en: "Labour strike", ru: "Забастовки"}
+  - {code: "20000531", parent: "09000000", en: "Retirement", ru: "Выход на пенсию"}
+  - {code: "20000532", parent: "20000531", en: "Pension", ru: "Пенсии"}
+  - {code: "20000533", parent: "09000000", en: "Unemployment", ru: "Безработица"}
+  - {code: "20000535", parent: "20000533", en: "Unemployment benefits", ru: "Пособия по безработице"}
+  - {code: "20000536", parent: "09000000", en: "Unions", ru: "Профсоюзы"}
+  - {code: "20000538", parent: "10000000", en: "Leisure", ru: "Досуг"}
+  - {code: "20000539", parent: "20000538", en: "Club and association", ru: "Клубы и объединения"}
+  - {code: "20000540", parent: "20000538", en: "Game", ru: "Игры"}
+  - {code: "20000541", parent: "20000540", en: "Board game", ru: "Настольные игры"}
+  - {code: "20000542", parent: "20000540", en: "Card game", ru: "Карточные игры"}
+  - {code: "20000543", parent: "20000540", en: "Children's game", ru: "Детские игры"}
+  - {code: "20000544", parent: "20000540", en: "Dice game", ru: "Игры в кости"}
+  - {code: "20000545", parent: "20000540", en: "Outdoor game", ru: "Подвижные игры"}
+  - {code: "20000546", parent: "20000540", en: "Puzzle", ru: "Головоломки"}
+  - {code: "20000547", parent: "20000540", en: "Tile game", ru: "Игры с фишками"}
+  - {code: "20000548", parent: "20000540", en: "Video game", ru: "Видеоигры"}
+  - {code: "20000549", parent: "20000538", en: "Gaming and lottery", ru: "Азартные игры и лотереи"}
+  - {code: "20000550", parent: "20000538", en: "Hobby", ru: "Хобби"}
+  - {code: "20000551", parent: "20000538", en: "Holiday", ru: "Отпуск и каникулы"}
+  - {code: "20000552", parent: "20000551", en: "Public holiday", ru: "Государственные праздники"}
+  - {code: "20000553", parent: "20000538", en: "Leisure venue", ru: "Места отдыха и развлечений"}
+  - {code: "20000554", parent: "20000553", en: "Amusement park", ru: "Парки развлечений"}
+  - {code: "20000555", parent: "20000553", en: "Bar", ru: "Бары"}
+  - {code: "20000556", parent: "20000553", en: "Cafe", ru: "Кафе"}
+  - {code: "20000557", parent: "20000553", en: "Nightclub", ru: "Ночные клубы"}
+  - {code: "20000558", parent: "20000553", en: "Restaurant", ru: "Рестораны"}
+  - {code: "20000560", parent: "20000538", en: "Outdoor recreational activities", ru: "Активный отдых на природе"}
+  - {code: "20000561", parent: "20000560", en: "Fishing", ru: "Рыбалка"}
+  - {code: "20000562", parent: "20000560", en: "Hunting", ru: "Охота"}
+  - {code: "20000563", parent: "20000538", en: "Travel and tourism", ru: "Путешествия и туризм"}
+  - {code: "20000565", parent: "10000000", en: "Lifestyle", ru: "Образ жизни"}
+  - {code: "20000566", parent: "20000550", en: "Automobile enthusiasm", ru: "Автомобили как хобби"}
+  - {code: "20000567", parent: "20000550", en: "Bicycle enthusiasm", ru: "Велосипеды как хобби"}
+  - {code: "20000568", parent: "20000550", en: "Food and drink enthusiasm", ru: "Еда и напитки"}
+  - {code: "20000569", parent: "20000565", en: "Organic food", ru: "Органические продукты"}
+  - {code: "20000570", parent: "20000565", en: "House and home", ru: "Дом и быт"}
+  - {code: "20000571", parent: "20000550", en: "Motorcycle enthusiasm", ru: "Мотоциклы как хобби"}
+  - {code: "20000572", parent: "20000565", en: "Trend", ru: "Тренды"}
+  - {code: "20000574", parent: "11000000", en: "Election", ru: "Выборы"}
+  - {code: "20000575", parent: "20000574", en: "Citizens' initiative and recall", ru: "Гражданские инициативы и отзыв выборных лиц"}
+  - {code: "20000576", parent: "20000574", en: "Voting system", ru: "Избирательная система"}
+  - {code: "20000577", parent: "20000574", en: "Intergovernmental elections", ru: "Выборы в международные организации"}
+  - {code: "20000578", parent: "20000574", en: "Local elections", ru: "Муниципальные выборы"}
+  - {code: "20000579", parent: "20000574", en: "National elections", ru: "Общенациональные выборы"}
+  - {code: "20000581", parent: "20000574", en: "Campaign finance", ru: "Финансирование избирательных кампаний"}
+  - {code: "20000582", parent: "20000574", en: "Political candidates", ru: "Кандидаты"}
+  - {code: "20000583", parent: "20000574", en: "Primary elections", ru: "Праймериз"}
+  - {code: "20000584", parent: "20000574", en: "Referendum", ru: "Референдум"}
+  - {code: "20000585", parent: "20000574", en: "Regional elections", ru: "Региональные выборы"}
+  - {code: "20000586", parent: "20000574", en: "Voting", ru: "Голосование"}
+  - {code: "20000587", parent: "14000000", en: "Fundamental rights", ru: "Основные права"}
+  - {code: "20000588", parent: "20000587", en: "Censorship and freedom of speech", ru: "Цензура и свобода слова"}
+  - {code: "20000590", parent: "20000587", en: "Freedom of religion", ru: "Свобода вероисповедания"}
+  - {code: "20000591", parent: "20000587", en: "Freedom of the press", ru: "Свобода прессы"}
+  - {code: "20000592", parent: "20000587", en: "Human rights", ru: "Права человека"}
+  - {code: "20000593", parent: "11000000", en: "Government", ru: "Государственное управление"}
+  - {code: "20000595", parent: "20000593", en: "Government employee", ru: "Государственные служащие"}
+  - {code: "20000596", parent: "20000593", en: "Public officials", ru: "Должностные лица"}
+  - {code: "20000597", parent: "20000593", en: "Constitution (law)", ru: "Конституция"}
+  - {code: "20000598", parent: "20000593", en: "National security", ru: "Национальная безопасность"}
+  - {code: "20000599", parent: "20000598", en: "Armed forces", ru: "Вооружённые силы"}
+  - {code: "20000600", parent: "20000599", en: "Veterans' affairs", ru: "Ветераны"}
+  - {code: "20000602", parent: "20000598", en: "Military weaponry and equipment", ru: "Вооружение и военная техника"}
+  - {code: "20000605", parent: "20000598", en: "Espionage and intelligence", ru: "Шпионаж и разведка"}
+  - {code: "20000606", parent: "20000593", en: "Executive (government)", ru: "Исполнительная власть"}
+  - {code: "20000607", parent: "20000593", en: "Government budget", ru: "Государственный бюджет"}
+  - {code: "20000610", parent: "20000593", en: "Head of state", ru: "Глава государства"}
+  - {code: "20000611", parent: "20000593", en: "Impeachment", ru: "Импичмент"}
+  - {code: "20000612", parent: "20000593", en: "Local authority", ru: "Местное самоуправление"}
+  - {code: "20000613", parent: "20000593", en: "Minister or secretary (government)", ru: "Министры"}
+  - {code: "20000614", parent: "20000593", en: "National government", ru: "Национальное правительство"}
+  - {code: "20000615", parent: "20000593", en: "Legislative body", ru: "Законодательная власть"}
+  - {code: "20000616", parent: "20000615", en: "Lower house (legislature)", ru: "Нижняя палата парламента"}
+  - {code: "20000617", parent: "20000615", en: "Upper house (legislature)", ru: "Верхняя палата парламента"}
+  - {code: "20000618", parent: "20000593", en: "Regional authority", ru: "Региональные власти"}
+  - {code: "20000620", parent: "20000621", en: "Taxation policy", ru: "Налоговая политика"}
+  - {code: "20000621", parent: "11000000", en: "Government policy", ru: "Государственная политика"}
+  - {code: "20000623", parent: "20000345", en: "Nationalisation", ru: "Национализация"}
+  - {code: "20000624", parent: "20000345", en: "Privatisation", ru: "Приватизация"}
+  - {code: "20000625", parent: "20000345", en: "State-owned enterprise", ru: "Государственные предприятия"}
+  - {code: "20000627", parent: "20000621", en: "Data protection policy", ru: "Защита персональных данных"}
+  - {code: "20000628", parent: "20000621", en: "Housing and urban planning policy", ru: "Жилищная политика и градостроительство"}
+  - {code: "20000629", parent: "20000621", en: "Policy towards indigenous people", ru: "Политика в отношении коренных народов"}
+  - {code: "20000630", parent: "20000621", en: "Pension and welfare policy", ru: "Пенсионная и социальная политика"}
+  - {code: "20000632", parent: "20000621", en: "Personal weapon control policy", ru: "Регулирование оборота оружия"}
+  - {code: "20000634", parent: "20000621", en: "Immigration policy", ru: "Иммиграционная политика"}
+  - {code: "20000635", parent: "20000621", en: "Nuclear policy", ru: "Ядерная политика"}
+  - {code: "20000636", parent: "20000621", en: "Regulation of industry", ru: "Регулирование отраслей"}
+  - {code: "20000637", parent: "20000636", en: "Food and drink regulations", ru: "Регулирование продуктов питания и напитков"}
+  - {code: "20000638", parent: "11000000", en: "International relations", ru: "Международные отношения"}
+  - {code: "20000639", parent: "20000638", en: "Diplomacy", ru: "Дипломатия"}
+  - {code: "20000640", parent: "20000639", en: "Summit meeting", ru: "Саммиты"}
+  - {code: "20000641", parent: "20000639", en: "Treaty", ru: "Международные договоры"}
+  - {code: "20000642", parent: "20000638", en: "Economic sanction", ru: "Экономические санкции"}
+  - {code: "20000643", parent: "20000638", en: "Foreign aid", ru: "Иностранная помощь"}
+  - {code: "20000644", parent: "20000638", en: "International organisation", ru: "Международные организации"}
+  - {code: "20000645", parent: "20000638", en: "Refugees and internally displaced people", ru: "Беженцы и вынужденные переселенцы"}
+  - {code: "20000646", parent: "11000000", en: "Non-governmental organisation (NGO)", ru: "Некоммерческие организации (НКО)"}
+  - {code: "20000648", parent: "11000000", en: "Political prisoners and dissenters", ru: "Политзаключённые и инакомыслящие"}
+  - {code: "20000650", parent: "20000593", en: "Lobbying", ru: "Лоббирование"}
+  - {code: "20000653", parent: "20000593", en: "Political system", ru: "Политический строй"}
+  - {code: "20000654", parent: "20000653", en: "Democracy", ru: "Демократия"}
+  - {code: "20000655", parent: "20000653", en: "Dictatorship", ru: "Диктатура"}
+  - {code: "20000657", parent: "12000000", en: "Belief systems", ru: "Вероучения"}
+  - {code: "20000658", parent: "20000657", en: "Buddhism", ru: "Буддизм"}
+  - {code: "20000659", parent: "20000657", en: "Christianity", ru: "Христианство"}
+  - {code: "20000661", parent: "20000659", en: "Mormonism", ru: "Мормонизм"}
+  - {code: "20000663", parent: "20000659", en: "Christian Orthodoxy", ru: "Православие"}
+  - {code: "20000664", parent: "20000659", en: "Protestantism", ru: "Протестантизм"}
+  - {code: "20000673", parent: "20000657", en: "Confucianism", ru: "Конфуцианство"}
+  - {code: "20000674", parent: "20000657", en: "Cult", ru: "Секты"}
+  - {code: "20000676", parent: "20000657", en: "Hinduism", ru: "Индуизм"}
+  - {code: "20000677", parent: "20000657", en: "Islam", ru: "Ислам"}
+  - {code: "20000678", parent: "20000657", en: "Jainism", ru: "Джайнизм"}
+  - {code: "20000679", parent: "20000657", en: "Judaism", ru: "Иудаизм"}
+  - {code: "20000680", parent: "20000657", en: "Nature religion", ru: "Природные религии"}
+  - {code: "20000681", parent: "20000657", en: "Zoroastrianism", ru: "Зороастризм"}
+  - {code: "20000682", parent: "20000657", en: "Scientology", ru: "Саентология"}
+  - {code: "20000683", parent: "20000657", en: "Shintoism", ru: "Синтоизм"}
+  - {code: "20000684", parent: "20000657", en: "Sikhism", ru: "Сикхизм"}
+  - {code: "20000685", parent: "20000657", en: "Taoism", ru: "Даосизм"}
+  - {code: "20000686", parent: "20000657", en: "Unificationism", ru: "Церковь объединения"}
+  - {code: "20000688", parent: "12000000", en: "Religious conflict", ru: "Религиозные конфликты"}
+  - {code: "20000690", parent: "12000000", en: "Religious festival and holiday", ru: "Религиозные праздники"}
+  - {code: "20000691", parent: "20000690", en: "Christmas", ru: "Рождество"}
+  - {code: "20000692", parent: "20000690", en: "Easter", ru: "Пасха"}
+  - {code: "20000693", parent: "20000690", en: "Pentecost", ru: "Пятидесятница"}
+  - {code: "20000694", parent: "20000690", en: "Ramadan", ru: "Рамадан"}
+  - {code: "20000695", parent: "20000690", en: "Yom Kippur", ru: "Йом-Кипур"}
+  - {code: "20000696", parent: "12000000", en: "Religious ritual", ru: "Религиозные обряды"}
+  - {code: "20000697", parent: "12000000", en: "Religious facility", ru: "Культовые сооружения"}
+  - {code: "20000698", parent: "20000697", en: "Church", ru: "Церкви"}
+  - {code: "20000699", parent: "20000697", en: "Mosque", ru: "Мечети"}
+  - {code: "20000700", parent: "20000697", en: "Synagogue", ru: "Синагоги"}
+  - {code: "20000702", parent: "12000000", en: "Relations between religion and government", ru: "Религия и государство"}
+  - {code: "20000703", parent: "12000000", en: "Religious leader", ru: "Религиозные лидеры"}
+  - {code: "20000704", parent: "20000703", en: "Pope", ru: "Папа римский"}
+  - {code: "20000705", parent: "12000000", en: "Religious text", ru: "Священные тексты"}
+  - {code: "20000706", parent: "20000705", en: "Bible", ru: "Библия"}
+  - {code: "20000707", parent: "20000705", en: "Qur'an", ru: "Коран"}
+  - {code: "20000708", parent: "20000705", en: "Torah", ru: "Тора"}
+  - {code: "20000710", parent: "13000000", en: "Biomedical science", ru: "Биомедицина"}
+  - {code: "20000711", parent: "20000710", en: "Biotechnology", ru: "Биотехнология"}
+  - {code: "20000712", parent: "20000487", en: "Dentistry", ru: "Стоматология"}
+  - {code: "20000714", parent: "20000487", en: "Veterinary medicine", ru: "Ветеринария"}
+  - {code: "20000715", parent: "13000000", en: "Mathematics", ru: "Математика"}
+  - {code: "20000716", parent: "20000756", en: "Mechanical engineering", ru: "Машиностроение"}
+  - {code: "20000717", parent: "13000000", en: "Natural science", ru: "Естественные науки"}
+  - {code: "20000718", parent: "20000717", en: "Astronomy", ru: "Астрономия"}
+  - {code: "20000719", parent: "20000717", en: "Biology", ru: "Биология"}
+  - {code: "20000720", parent: "20000719", en: "Botany", ru: "Ботаника"}
+  - {code: "20000721", parent: "20000719", en: "Genetics", ru: "Генетика"}
+  - {code: "20000722", parent: "20000719", en: "Palaeontology", ru: "Палеонтология"}
+  - {code: "20000723", parent: "20000719", en: "Physiology", ru: "Физиология"}
+  - {code: "20000724", parent: "20000719", en: "Zoology", ru: "Зоология"}
+  - {code: "20000725", parent: "20000717", en: "Chemistry", ru: "Химия"}
+  - {code: "20000726", parent: "20000717", en: "Cosmology", ru: "Космология"}
+  - {code: "20000727", parent: "20000717", en: "Geology", ru: "Геология"}
+  - {code: "20000728", parent: "20000717", en: "Horticulture", ru: "Садоводство"}
+  - {code: "20000729", parent: "20000717", en: "Marine science", ru: "Морские науки"}
+  - {code: "20000730", parent: "20000717", en: "Meteorology", ru: "Метеорология"}
+  - {code: "20000731", parent: "20000717", en: "Physics", ru: "Физика"}
+  - {code: "20000732", parent: "20000731", en: "Electromagnetism", ru: "Электромагнетизм"}
+  - {code: "20000733", parent: "20000731", en: "Nuclear physics", ru: "Ядерная физика"}
+  - {code: "20000734", parent: "20000733", en: "Particle physics", ru: "Физика элементарных частиц"}
+  - {code: "20000735", parent: "13000000", en: "Scientific research", ru: "Научные исследования"}
+  - {code: "20000736", parent: "20000735", en: "Scientific innovation", ru: "Научные инновации"}
+  - {code: "20000737", parent: "20000735", en: "Medical research", ru: "Медицинские исследования"}
+  - {code: "20000738", parent: "20000735", en: "Scientific exploration", ru: "Научные экспедиции"}
+  - {code: "20000739", parent: "20000738", en: "Space exploration", ru: "Освоение космоса"}
+  - {code: "20000740", parent: "20000735", en: "Scientific publication", ru: "Научные публикации"}
+  - {code: "20000741", parent: "13000000", en: "Scientific institution", ru: "Научные учреждения"}
+  - {code: "20000742", parent: "13000000", en: "Social sciences", ru: "Общественные науки"}
+  - {code: "20000743", parent: "20000742", en: "Anthropology", ru: "Антропология"}
+  - {code: "20000744", parent: "20000742", en: "Archaeology", ru: "Археология"}
+  - {code: "20000745", parent: "20000742", en: "Economics", ru: "Экономическая наука"}
+  - {code: "20000746", parent: "20000742", en: "Geography", ru: "География"}
+  - {code: "20000747", parent: "20000742", en: "History", ru: "История"}
+  - {code: "20000748", parent: "20000742", en: "Information science", ru: "Информатика и библиотековедение"}
+  - {code: "20000749", parent: "20000742", en: "Study of law", ru: "Юриспруденция"}
+  - {code: "20000750", parent: "20000742", en: "Linguistics", ru: "Лингвистика"}
+  - {code: "20000751", parent: "20000742", en: "Philosophy", ru: "Философия"}
+  - {code: "20000752", parent: "20000742", en: "Political science", ru: "Политология"}
+  - {code: "20000753", parent: "20000742", en: "Psychology", ru: "Психология"}
+  - {code: "20000754", parent: "20000742", en: "Sociology", ru: "Социология"}
+  - {code: "20000755", parent: "13000000", en: "Scientific standards", ru: "Научные стандарты"}
+  - {code: "20000756", parent: "13000000", en: "Technology and engineering", ru: "Технологии и инженерия"}
+  - {code: "20000757", parent: "20000756", en: "Aerospace engineering", ru: "Авиационная и ракетно-космическая техника"}
+  - {code: "20000758", parent: "20000757", en: "Rocketry", ru: "Ракетостроение"}
+  - {code: "20000759", parent: "20000756", en: "Agricultural technology", ru: "Сельскохозяйственные технологии"}
+  - {code: "20000760", parent: "20000756", en: "Civil engineering", ru: "Гражданское строительство"}
+  - {code: "20000761", parent: "20000756", en: "Electronic engineering", ru: "Электроника"}
+  - {code: "20000762", parent: "20000756", en: "Identification technology", ru: "Технологии идентификации"}
+  - {code: "20000763", parent: "20000756", en: "Information technology and computer science", ru: "Информационные технологии и информатика"}
+  - {code: "20000764", parent: "20000756", en: "Materials science", ru: "Материаловедение"}
+  - {code: "20000765", parent: "20000756", en: "Micro science", ru: "Микротехнологии"}
+  - {code: "20000766", parent: "20000765", en: "Nanotechnology", ru: "Нанотехнологии"}
+  - {code: "20000768", parent: "14000000", en: "Communities", ru: "Сообщества"}
+  - {code: "20000769", parent: "20000768", en: "Social networking", ru: "Социальные сети"}
+  - {code: "20000770", parent: "14000000", en: "Demographics", ru: "Демография"}
+  - {code: "20000771", parent: "14000000", en: "Immigration", ru: "Иммиграция"}
+  - {code: "20000772", parent: "14000000", en: "Emigration", ru: "Эмиграция"}
+  - {code: "20000773", parent: "20000771", en: "Illegal immigration", ru: "Нелегальная иммиграция"}
+  - {code: "20000774", parent: "20000770", en: "Population and census", ru: "Население и перепись"}
+  - {code: "20000775", parent: "14000000", en: "Discrimination", ru: "Дискриминация"}
+  - {code: "20000776", parent: "20000775", en: "Ageism", ru: "Эйджизм"}
+  - {code: "20000777", parent: "20000775", en: "Racism", ru: "Расизм"}
+  - {code: "20000778", parent: "20000775", en: "Religious discrimination", ru: "Религиозная дискриминация"}
+  - {code: "20000779", parent: "20000775", en: "Sexism", ru: "Сексизм"}
+  - {code: "20000780", parent: "14000000", en: "Family", ru: "Семья"}
+  - {code: "20000781", parent: "20000780", en: "Adoption", ru: "Усыновление"}
+  - {code: "20000782", parent: "20000780", en: "Dating and Relationships", ru: "Знакомства и отношения"}
+  - {code: "20000783", parent: "20000780", en: "Divorce", ru: "Развод"}
+  - {code: "20000784", parent: "20000780", en: "Family planning", ru: "Планирование семьи"}
+  - {code: "20000785", parent: "20000784", en: "Abortion", ru: "Аборты"}
+  - {code: "20000786", parent: "20000780", en: "Marriage", ru: "Брак"}
+  - {code: "20000787", parent: "20000780", en: "Parenting", ru: "Воспитание детей"}
+  - {code: "20000788", parent: "14000000", en: "Demographic group", ru: "Социальные группы"}
+  - {code: "20000789", parent: "20000788", en: "Adults", ru: "Взрослые"}
+  - {code: "20000790", parent: "20000788", en: "Children", ru: "Дети"}
+  - {code: "20000791", parent: "20000788", en: "Disabilities", ru: "Люди с инвалидностью"}
+  - {code: "20000792", parent: "20000788", en: "LGBTQ", ru: "ЛГБТК"}
+  - {code: "20000793", parent: "20000788", en: "Gender", ru: "Гендер"}
+  - {code: "20000794", parent: "20000788", en: "Infants", ru: "Младенцы"}
+  - {code: "20000795", parent: "20000788", en: "National or ethnic minority", ru: "Национальные и этнические меньшинства"}
+  - {code: "20000797", parent: "20000788", en: "Senior citizens", ru: "Пожилые люди"}
+  - {code: "20000798", parent: "20000788", en: "Teenagers", ru: "Подростки"}
+  - {code: "20000799", parent: "14000000", en: "Social condition", ru: "Социальное положение"}
+  - {code: "20000800", parent: "20000799", en: "Homelessness", ru: "Бездомность"}
+  - {code: "20000801", parent: "20000799", en: "Poverty", ru: "Бедность"}
+  - {code: "20000802", parent: "14000000", en: "Social problem", ru: "Социальные проблемы"}
+  - {code: "20000803", parent: "20000802", en: "Abusive behaviour", ru: "Насилие и жестокое обращение"}
+  - {code: "20000804", parent: "20000802", en: "Addiction", ru: "Зависимости"}
+  - {code: "20000805", parent: "20000802", en: "Juvenile delinquency", ru: "Подростковая преступность"}
+  - {code: "20000806", parent: "20000802", en: "Prostitution", ru: "Проституция"}
+  - {code: "20000807", parent: "20000802", en: "Slavery", ru: "Рабство"}
+  - {code: "20000808", parent: "14000000", en: "Values", ru: "Ценности"}
+  - {code: "20000810", parent: "20000808", en: "Death and dying", ru: "Смерть и умирание"}
+  - {code: "20000811", parent: "20000810", en: "Euthanasia", ru: "Эвтаназия"}
+  - {code: "20000812", parent: "20000811", en: "Assisted suicide", ru: "Ассистированное самоубийство"}
+  - {code: "20000813", parent: "20000810", en: "Suicide", ru: "Самоубийство"}
+  - {code: "20000814", parent: "20000808", en: "Ethics", ru: "Этика"}
+  - {code: "20000815", parent: "20000808", en: "Pornography", ru: "Порнография"}
+  - {code: "20000816", parent: "20000808", en: "Sexual behaviour", ru: "Сексуальное поведение"}
+  - {code: "20000817", parent: "14000000", en: "Welfare", ru: "Социальная помощь"}
+  - {code: "20000818", parent: "20000817", en: "Charity", ru: "Благотворительность"}
+  - {code: "20000819", parent: "20000817", en: "Long-term care", ru: "Долговременный уход"}
+  - {code: "20000820", parent: "20000817", en: "Social services", ru: "Социальные службы"}
+  - {code: "20000822", parent: "15000000", en: "Competitive sport", ru: "Спортивные соревнования"}
+  - {code: "20000823", parent: "20000822", en: "American football", ru: "Американский футбол"}
+  - {code: "20000824", parent: "20000822", en: "Archery", ru: "Стрельба из лука"}
+  - {code: "20000827", parent: "20000822", en: "Athletics", ru: "Лёгкая атлетика"}
+  - {code: "20000828", parent: "20000827", en: "Cross-country running", ru: "Кросс"}
+  - {code: "20000829", parent: "20000827", en: "Decathlon", ru: "Десятиборье"}
+  - {code: "20000830", parent: "20000827", en: "Discus throw", ru: "Метание диска"}
+  - {code: "20000831", parent: "20000827", en: "Hammer throw", ru: "Метание молота"}
+  - {code: "20000832", parent: "20000827", en: "Heptathlon", ru: "Семиборье"}
+  - {code: "20000833", parent: "20000827", en: "High jump", ru: "Прыжки в высоту"}
+  - {code: "20000834", parent: "20000827", en: "Hurdles", ru: "Барьерный бег"}
+  - {code: "20000835", parent: "20000827", en: "Javelin throw", ru: "Метание копья"}
+  - {code: "20000836", parent: "20000827", en: "Long distance running", ru: "Бег на длинные дистанции"}
+  - {code: "20000837", parent: "20000827", en: "Long jump", ru: "Прыжки в длину"}
+  - {code: "20000838", parent: "20000827", en: "Middle distance running", ru: "Бег на средние дистанции"}
+  - {code: "20000840", parent: "20000827", en: "Pole vault", ru: "Прыжки с шестом"}
+  - {code: "20000841", parent: "20000827", en: "Race walking", ru: "Спортивная ходьба"}
+  - {code: "20000842", parent: "20000827", en: "Relay running", ru: "Эстафетный бег"}
+  - {code: "20000843", parent: "20000827", en: "Shot put", ru: "Толкание ядра"}
+  - {code: "20000844", parent: "20000827", en: "Sprinting", ru: "Спринт"}
+  - {code: "20000845", parent: "20000827", en: "Triple jump", ru: "Тройной прыжок"}
+  - {code: "20000846", parent: "20000822", en: "Australian rules football", ru: "Австралийский футбол"}
+  - {code: "20000847", parent: "20000822", en: "Badminton", ru: "Бадминтон"}
+  - {code: "20000848", parent: "20000822", en: "Bandy", ru: "Хоккей с мячом"}
+  - {code: "20000849", parent: "20000822", en: "Baseball", ru: "Бейсбол"}
+  - {code: "20000851", parent: "20000822", en: "Basketball", ru: "Баскетбол"}
+  - {code: "20000852", parent: "20000822", en: "Biathlon", ru: "Биатлон"}
+  - {code: "20000853", parent: "20000822", en: "Billiards", ru: "Бильярд"}
+  - {code: "20000854", parent: "20000822", en: "Bobsleigh", ru: "Бобслей"}
+  - {code: "20000855", parent: "20000822", en: "Boules", ru: "Буль"}
+  - {code: "20000856", parent: "20000822", en: "Boxing", ru: "Бокс"}
+  - {code: "20000875", parent: "20000822", en: "Bullfighting", ru: "Коррида"}
+  - {code: "20000876", parent: "20000822", en: "Canadian football", ru: "Канадский футбол"}
+  - {code: "20000877", parent: "20000822", en: "Canoeing", ru: "Гребля на каноэ"}
+  - {code: "20000883", parent: "20000822", en: "Casting (fishing)", ru: "Кастинг"}
+  - {code: "20000886", parent: "20000822", en: "Mountaineering", ru: "Альпинизм"}
+  - {code: "20000887", parent: "20000822", en: "Sport climbing", ru: "Скалолазание"}
+  - {code: "20000888", parent: "20000822", en: "Cricket", ru: "Крикет"}
+  - {code: "20000889", parent: "20000822", en: "Croquet", ru: "Крокет"}
+  - {code: "20000890", parent: "20000822", en: "Curling", ru: "Кёрлинг"}
+  - {code: "20000891", parent: "20000890", en: "Icestock sport", ru: "Айсшток"}
+  - {code: "20000892", parent: "20000822", en: "Cycling", ru: "Велоспорт"}
+  - {code: "20000893", parent: "20000892", en: "Artistic cycling", ru: "Велофигурное катание"}
+  - {code: "20000895", parent: "20000892", en: "Bmx racing", ru: "BMX"}
+  - {code: "20000896", parent: "20000892", en: "Cycle ball", ru: "Велобол"}
+  - {code: "20000903", parent: "20000892", en: "Mountain biking", ru: "Маунтинбайк"}
+  - {code: "20000911", parent: "20000822", en: "Competitive dancing", ru: "Спортивные танцы"}
+  - {code: "20000912", parent: "20000822", en: "Darts", ru: "Дартс"}
+  - {code: "20000913", parent: "20000822", en: "Diving", ru: "Прыжки в воду"}
+  - {code: "20000914", parent: "20000913", en: "Platform diving", ru: "Прыжки с вышки"}
+  - {code: "20000915", parent: "20000913", en: "Springboard diving", ru: "Прыжки с трамплина (в воду)"}
+  - {code: "20000916", parent: "20000913", en: "Synchronised diving", ru: "Синхронные прыжки в воду"}
+  - {code: "20000917", parent: "20000560", en: "Scuba diving", ru: "Дайвинг"}
+  - {code: "20000919", parent: "20000822", en: "Dog racing", ru: "Собачьи бега"}
+  - {code: "20000922", parent: "20000822", en: "Duathlon", ru: "Дуатлон"}
+  - {code: "20000923", parent: "20000822", en: "Equestrian", ru: "Конный спорт"}
+  - {code: "20000929", parent: "20000822", en: "Fencing", ru: "Фехтование"}
+  - {code: "20000933", parent: "20000822", en: "Hockey", ru: "Хоккей на траве"}
+  - {code: "20000934", parent: "20000822", en: "Figure skating", ru: "Фигурное катание"}
+  - {code: "20000936", parent: "20000822", en: "Fistball", ru: "Фаустбол"}
+  - {code: "20000937", parent: "20000822", en: "Floorball", ru: "Флорбол"}
+  - {code: "20000938", parent: "20000822", en: "Flying disc sport", ru: "Спорт с летающим диском"}
+  - {code: "20000939", parent: "20000822", en: "Gaelic football", ru: "Гэльский футбол"}
+  - {code: "20000940", parent: "20000822", en: "Golf", ru: "Гольф"}
+  - {code: "20000941", parent: "20000940", en: "Mini golf", ru: "Мини-гольф"}
+  - {code: "20000942", parent: "20000822", en: "Gymnastics", ru: "Гимнастика"}
+  - {code: "20000951", parent: "20000942", en: "Rhythmic gymnastics", ru: "Художественная гимнастика"}
+  - {code: "20000955", parent: "20000942", en: "Trampoline", ru: "Прыжки на батуте"}
+  - {code: "20000958", parent: "20000822", en: "Handball", ru: "Гандбол"}
+  - {code: "20000960", parent: "20000822", en: "Horse racing", ru: "Скачки"}
+  - {code: "20000965", parent: "20000822", en: "Ice hockey", ru: "Хоккей с шайбой"}
+  - {code: "20000968", parent: "20000822", en: "Jai Alai (Pelota)", ru: "Баскская пелота"}
+  - {code: "20000969", parent: "20001157", en: "Judo", ru: "Дзюдо"}
+  - {code: "20000977", parent: "20001157", en: "Jukendo", ru: "Дзюкэндо"}
+  - {code: "20000978", parent: "20000822", en: "Kabaddi", ru: "Кабадди"}
+  - {code: "20000979", parent: "20000822", en: "Kayaking", ru: "Гребля на байдарках"}
+  - {code: "20000983", parent: "20001157", en: "Karate", ru: "Карате"}
+  - {code: "20000984", parent: "20001157", en: "Kendo", ru: "Кендо"}
+  - {code: "20000985", parent: "20001157", en: "Kyudo", ru: "Кюдо"}
+  - {code: "20000986", parent: "20000822", en: "Lacrosse", ru: "Лакросс"}
+  - {code: "20000987", parent: "20000822", en: "Luge", ru: "Санный спорт"}
+  - {code: "20000988", parent: "20000822", en: "Marathon", ru: "Марафон"}
+  - {code: "20000989", parent: "20000822", en: "Modern pentathlon", ru: "Современное пятиборье"}
+  - {code: "20000990", parent: "20000822", en: "Motorboat racing", ru: "Водно-моторный спорт"}
+  - {code: "20000991", parent: "20000822", en: "Motor racing", ru: "Автоспорт"}
+  - {code: "20000998", parent: "20000822", en: "Motorcycle racing", ru: "Мотоспорт"}
+  - {code: "20001009", parent: "20001157", en: "Naginata", ru: "Нагината"}
+  - {code: "20001010", parent: "20000822", en: "Netball", ru: "Нетбол"}
+  - {code: "20001011", parent: "20000822", en: "Orienteering", ru: "Спортивное ориентирование"}
+  - {code: "20001012", parent: "20001011", en: "Ski orienteering", ru: "Ориентирование на лыжах"}
+  - {code: "20001013", parent: "20000822", en: "Parachuting and skydiving", ru: "Парашютный спорт"}
+  - {code: "20001014", parent: "20000822", en: "Polo", ru: "Поло"}
+  - {code: "20001015", parent: "20000822", en: "Pool", ru: "Пул"}
+  - {code: "20001017", parent: "20000822", en: "Rodeo", ru: "Родео"}
+  - {code: "20001025", parent: "20001155", en: "Roller hockey", ru: "Хоккей на роликах"}
+  - {code: "20001026", parent: "20000822", en: "Rowing", ru: "Академическая гребля"}
+  - {code: "20001035", parent: "20001176", en: "Rugby league", ru: "Регбилиг"}
+  - {code: "20001036", parent: "20001176", en: "Rugby union", ru: "Регби-15"}
+  - {code: "20001037", parent: "20001176", en: "Rugby sevens", ru: "Регби-7"}
+  - {code: "20001038", parent: "20000822", en: "Sailing", ru: "Парусный спорт"}
+  - {code: "20001047", parent: "20000822", en: "Sepak takraw", ru: "Сепактакрау"}
+  - {code: "20001048", parent: "20000822", en: "Shinty", ru: "Шинти"}
+  - {code: "20001049", parent: "20000822", en: "Sport shooting", ru: "Стрелковый спорт"}
+  - {code: "20001055", parent: "20000822", en: "Skeleton", ru: "Скелетон"}
+  - {code: "20001056", parent: "20000822", en: "Skiing", ru: "Лыжный спорт"}
+  - {code: "20001057", parent: "20001056", en: "Alpine skiing", ru: "Горнолыжный спорт"}
+  - {code: "20001058", parent: "20001056", en: "Freestyle skiing", ru: "Фристайл"}
+  - {code: "20001061", parent: "20001056", en: "Ski jumping", ru: "Прыжки на лыжах с трамплина"}
+  - {code: "20001063", parent: "20000822", en: "Snooker", ru: "Снукер"}
+  - {code: "20001064", parent: "20000822", en: "Snowboarding", ru: "Сноуборд"}
+  - {code: "20001065", parent: "20000822", en: "Football", ru: "Футбол"}
+  - {code: "20001066", parent: "20000822", en: "Softball", ru: "Софтбол"}
+  - {code: "20001067", parent: "20000822", en: "Speed skating", ru: "Конькобежный спорт"}
+  - {code: "20001068", parent: "20000822", en: "Squash and racquetball", ru: "Сквош и ракетбол"}
+  - {code: "20001069", parent: "20000822", en: "Sumo wrestling", ru: "Сумо"}
+  - {code: "20001070", parent: "20000822", en: "Surfing", ru: "Сёрфинг"}
+  - {code: "20001071", parent: "20000822", en: "Swimming", ru: "Плавание"}
+  - {code: "20001077", parent: "20001071", en: "Marathon swimming", ru: "Плавание на открытой воде"}
+  - {code: "20001083", parent: "20000822", en: "Table tennis", ru: "Настольный теннис"}
+  - {code: "20001084", parent: "20001157", en: "Taekwon-Do", ru: "Тхэквондо"}
+  - {code: "20001085", parent: "20000822", en: "Tennis", ru: "Теннис"}
+  - {code: "20001086", parent: "20000822", en: "Tenpin bowling", ru: "Боулинг"}
+  - {code: "20001087", parent: "20000822", en: "Triathlon", ru: "Триатлон"}
+  - {code: "20001089", parent: "20000822", en: "Volleyball", ru: "Волейбол"}
+  - {code: "20001090", parent: "20001089", en: "Beach volleyball", ru: "Пляжный волейбол"}
+  - {code: "20001091", parent: "20000822", en: "Water polo", ru: "Водное поло"}
+  - {code: "20001092", parent: "20000822", en: "Water skiing", ru: "Водные лыжи"}
+  - {code: "20001093", parent: "20000822", en: "Weightlifting and powerlifting", ru: "Тяжёлая атлетика и пауэрлифтинг"}
+  - {code: "20001097", parent: "20000822", en: "Windsurfing", ru: "Виндсёрфинг"}
+  - {code: "20001098", parent: "20000822", en: "Wrestling", ru: "Борьба"}
+  - {code: "20001102", parent: "20001157", en: "Wushu", ru: "Ушу"}
+  - {code: "20001103", parent: "15000000", en: "Disciplinary action in sport", ru: "Дисциплинарные санкции в спорте"}
+  - {code: "20001104", parent: "15000000", en: "Drug use in sport", ru: "Допинг в спорте"}
+  - {code: "20001108", parent: "15000000", en: "Sport event", ru: "Спортивные мероприятия"}
+  - {code: "20001124", parent: "15000000", en: "Sport industry", ru: "Спортивная индустрия"}
+  - {code: "20001125", parent: "15000000", en: "Sport organisation", ru: "Спортивные организации"}
+  - {code: "20001126", parent: "15000000", en: "Sport venue", ru: "Спортивные сооружения"}
+  - {code: "20001128", parent: "17000000", en: "Weather forecast", ru: "Прогноз погоды"}
+  - {code: "20001129", parent: "17000000", en: "Weather phenomena", ru: "Погодные явления"}
+  - {code: "20001130", parent: "17000000", en: "Weather statistic", ru: "Метеорологическая статистика"}
+  - {code: "20001131", parent: "17000000", en: "Weather warning", ru: "Штормовые предупреждения"}
+  - {code: "20001132", parent: "20000621", en: "Cultural policy", ru: "Культурная политика"}
+  - {code: "20001133", parent: "20000029", en: "Musical", ru: "Мюзикл"}
+  - {code: "20001134", parent: "20000029", en: "Operetta", ru: "Оперетта"}
+  - {code: "20001135", parent: "20000038", en: "Art exhibition", ru: "Художественные выставки"}
+  - {code: "20001136", parent: "20001371", en: "Trade show or expo", ru: "Выставки и ярмарки"}
+  - {code: "20001142", parent: "20000560", en: "Recreational hiking and climbing", ru: "Пешие походы и восхождения"}
+  - {code: "20001143", parent: "20000565", en: "Party", ru: "Вечеринки"}
+  - {code: "20001145", parent: "20000599", en: "Military service", ru: "Военная служба"}
+  - {code: "20001147", parent: "20000621", en: "Sports policies", ru: "Спортивная политика"}
+  - {code: "20001148", parent: "15000000", en: "Sports transaction", ru: "Трансферы"}
+  - {code: "20001149", parent: "20001056", en: "Cross-country skiing", ru: "Лыжные гонки"}
+  - {code: "20001150", parent: "20001056", en: "Nordic combined", ru: "Лыжное двоеборье"}
+  - {code: "20001151", parent: "20000822", en: "Short track speed skating", ru: "Шорт-трек"}
+  - {code: "20001152", parent: "20000942", en: "Artistic gymnastics", ru: "Спортивная гимнастика"}
+  - {code: "20001153", parent: "20001056", en: "Telemark skiing", ru: "Телемарк"}
+  - {code: "20001154", parent: "20000822", en: "Chess", ru: "Шахматы"}
+  - {code: "20001155", parent: "20000822", en: "Roller sports", ru: "Роликовые виды спорта"}
+  - {code: "20001156", parent: "20001155", en: "Skateboarding", ru: "Скейтбординг"}
+  - {code: "20001157", parent: "20000822", en: "Martial arts", ru: "Боевые искусства"}
+  - {code: "20001158", parent: "20000349", en: "Start-up and entrepreneurial business", ru: "Стартапы и предпринимательство"}
+  - {code: "20001159", parent: "20000192", en: "Public contract", ru: "Государственные контракты"}
+  - {code: "20001160", parent: "20000243", en: "Handicrafts", ru: "Ремёсла"}
+  - {code: "20001162", parent: "20001370", en: "Asset management", ru: "Управление активами"}
+  - {code: "20001163", parent: "20000192", en: "Client relationship management", ru: "Управление отношениями с клиентами"}
+  - {code: "20001164", parent: "20001371", en: "Payment service", ru: "Платёжные услуги"}
+  - {code: "20001166", parent: "20000294", en: "Railway manufacturing", ru: "Железнодорожное машиностроение"}
+  - {code: "20001167", parent: "20001354", en: "Medical equipment", ru: "Медицинское оборудование"}
+  - {code: "20001168", parent: "20000243", en: "Pet product and service", ru: "Товары и услуги для домашних животных"}
+  - {code: "20001170", parent: "20000337", en: "Logistics", ru: "Логистика"}
+  - {code: "20001171", parent: "20000344", en: "Sharing economy", ru: "Экономика совместного потребления"}
+  - {code: "20001172", parent: "20000349", en: "Small and medium enterprise", ru: "Малый и средний бизнес"}
+  - {code: "20001174", parent: "20000621", en: "Regional development policy", ru: "Политика регионального развития"}
+  - {code: "20001175", parent: "20000822", en: "Artistic swimming", ru: "Синхронное плавание"}
+  - {code: "20001176", parent: "20000822", en: "Rugby", ru: "Регби"}
+  - {code: "20001177", parent: "20001108", en: "Olympic Games", ru: "Олимпийские игры"}
+  - {code: "20001178", parent: "20001108", en: "Paralympic Games", ru: "Паралимпийские игры"}
+  - {code: "20001179", parent: "20000002", en: "Series", ru: "Сериалы"}
+  - {code: "20001180", parent: "20000029", en: "Drama (theatre)", ru: "Драматический театр"}
+  - {code: "20001181", parent: "20000002", en: "Festival", ru: "Фестивали"}
+  - {code: "20001182", parent: "20000045", en: "Social media", ru: "Социальные медиа"}
+  - {code: "20001183", parent: "20000822", en: "Esports", ru: "Киберспорт"}
+  - {code: "20001184", parent: "20000021", en: "Hip hop", ru: "Хип-хоп"}
+  - {code: "20001185", parent: "20000021", en: "R&b", ru: "Ритм-н-блюз"}
+  - {code: "20001186", parent: "20000021", en: "Heavy metal", ru: "Хеви-метал"}
+  - {code: "20001187", parent: "20000021", en: "Dance band music", ru: "Дансбанд"}
+  - {code: "20001188", parent: "20000021", en: "Electronic dance music", ru: "Электронная танцевальная музыка"}
+  - {code: "20001189", parent: "20000021", en: "Children's music", ru: "Детская музыка"}
+  - {code: "20001190", parent: "20000029", en: "Stand-up comedy", ru: "Стендап"}
+  - {code: "20001191", parent: "20000029", en: "Cabaret", ru: "Кабаре"}
+  - {code: "20001192", parent: "20001182", en: "Influencers", ru: "Блогеры и инфлюенсеры"}
+  - {code: "20001193", parent: "20000802", en: "Sexual misconduct", ru: "Сексуальные домогательства"}
+  - {code: "20001194", parent: "20000087", en: "Accounting crime", ru: "Бухгалтерские преступления"}
+  - {code: "20001195", parent: "20000097", en: "Tax evasion", ru: "Уклонение от уплаты налогов"}
+  - {code: "20001196", parent: "20000082", en: "Reckless driving", ru: "Опасное вождение"}
+  - {code: "20001197", parent: "20000121", en: "Administrative law", ru: "Административное право"}
+  - {code: "20001198", parent: "20000134", en: "Court-ordered psychiatric treatment", ru: "Принудительное психиатрическое лечение"}
+  - {code: "20001199", parent: "20000134", en: "Suspended sentence", ru: "Условное наказание"}
+  - {code: "20001200", parent: "20000131", en: "Dropped criminal investigation", ru: "Прекращение уголовного дела"}
+  - {code: "20001201", parent: "20000147", en: "Wildlife traffic accident", ru: "Столкновения с дикими животными на дорогах"}
+  - {code: "20001202", parent: "20000150", en: "Wildfire", ru: "Лесные пожары"}
+  - {code: "20001203", parent: "20000031", en: "Textile arts", ru: "Текстильное искусство"}
+  - {code: "20001204", parent: "20000031", en: "Woodworking", ru: "Резьба и столярное дело"}
+  - {code: "20001205", parent: "20000031", en: "Forging", ru: "Художественная ковка"}
+  - {code: "20001206", parent: "20000509", en: "Self-employment", ru: "Самозанятость"}
+  - {code: "20001207", parent: "20000256", en: "Biofuel", ru: "Биотопливо"}
+  - {code: "20001208", parent: "20000257", en: "Geothermal power", ru: "Геотермальная энергетика"}
+  - {code: "20001209", parent: "20000257", en: "Solar power", ru: "Солнечная энергетика"}
+  - {code: "20001210", parent: "20000257", en: "Hydroelectric power", ru: "Гидроэнергетика"}
+  - {code: "20001211", parent: "20000257", en: "Wind power", ru: "Ветроэнергетика"}
+  - {code: "20001212", parent: "20000400", en: "Religious school", ru: "Религиозные школы"}
+  - {code: "20001213", parent: "20000400", en: "State school", ru: "Государственные школы"}
+  - {code: "20001214", parent: "20000400", en: "Private school", ru: "Частные школы"}
+  - {code: "20001215", parent: "20000400", en: "Independent school", ru: "Независимые школы"}
+  - {code: "20001216", parent: "05000000", en: "Vocational education", ru: "Профессиональное образование"}
+  - {code: "20001217", parent: "05000000", en: "Educational grading", ru: "Оценка успеваемости"}
+  - {code: "20001219", parent: "20000464", en: "Drug rehabilitation", ru: "Лечение зависимостей"}
+  - {code: "20001221", parent: "20000464", en: "Emergency care", ru: "Неотложная помощь"}
+  - {code: "20001225", parent: "20000487", en: "Eye care", ru: "Офтальмология"}
+  - {code: "20001228", parent: "20000464", en: "Surgery", ru: "Хирургия"}
+  - {code: "20001229", parent: "20000461", en: "Healthcare clinic", ru: "Поликлиники"}
+  - {code: "20001230", parent: "20000199", en: "Environmental, social and governance policy (ESG)", ru: "ESG"}
+  - {code: "20001231", parent: "20001157", en: "Mixed martial arts", ru: "Смешанные единоборства"}
+  - {code: "20001232", parent: "20000817", en: "Elderly care", ru: "Уход за пожилыми"}
+  - {code: "20001233", parent: "20000501", en: "Name ceremony", ru: "Имянаречение"}
+  - {code: "20001234", parent: "20000501", en: "Graduation", ru: "Выпускной"}
+  - {code: "20001235", parent: "20000501", en: "Funeral and memorial service", ru: "Похороны и поминальные службы"}
+  - {code: "20001236", parent: "20000501", en: "Wedding", ru: "Свадьба"}
+  - {code: "20001237", parent: "08000000", en: "Anniversary", ru: "Юбилеи и годовщины"}
+  - {code: "20001238", parent: "08000000", en: "Birthday", ru: "День рождения"}
+  - {code: "20001239", parent: "20001339", en: "Exercise and fitness", ru: "Физические упражнения и фитнес"}
+  - {code: "20001240", parent: "20000822", en: "Bodybuilding", ru: "Бодибилдинг"}
+  - {code: "20001241", parent: "20000560", en: "Horseback riding", ru: "Верховая езда"}
+  - {code: "20001242", parent: "20000827", en: "Steeplechase (athletics)", ru: "Бег с препятствиями"}
+  - {code: "20001243", parent: "20000256", en: "Oil and gas", ru: "Нефть и газ"}
+  - {code: "20001244", parent: "20000209", en: "Utilities", ru: "Коммунальные услуги"}
+  - {code: "20001245", parent: "20000235", en: "Infrastructure projects", ru: "Инфраструктурные проекты"}
+  - {code: "20001247", parent: "20000550", en: "Collecting", ru: "Коллекционирование"}
+  - {code: "20001248", parent: "20000011", en: "Cosmetics", ru: "Косметика"}
+  - {code: "20001249", parent: "20000011", en: "Hairstyles", ru: "Причёски"}
+  - {code: "20001250", parent: "20000572", en: "Body modification", ru: "Модификации тела"}
+  - {code: "20001251", parent: "20001250", en: "Tattooing", ru: "Татуировки"}
+  - {code: "20001252", parent: "20001250", en: "Piercing", ru: "Пирсинг"}
+  - {code: "20001253", parent: "20000568", en: "Cooking and baking", ru: "Кулинария и выпечка"}
+  - {code: "20001254", parent: "20000568", en: "Beer, wine and spirits", ru: "Пиво, вино и крепкие напитки"}
+  - {code: "20001255", parent: "20000570", en: "Home renovation", ru: "Ремонт дома"}
+  - {code: "20001256", parent: "20000570", en: "Interior decoration", ru: "Дизайн интерьера"}
+  - {code: "20001257", parent: "20000570", en: "Gardening", ru: "Садоводство и огородничество"}
+  - {code: "20001258", parent: "20000243", en: "Consumer electronics", ru: "Бытовая электроника"}
+  - {code: "20001259", parent: "20000593", en: "Political party convention", ru: "Партийные съезды"}
+  - {code: "20001260", parent: "20000593", en: "Political committee", ru: "Комитеты и комиссии"}
+  - {code: "20001261", parent: "20000593", en: "Head of government", ru: "Глава правительства"}
+  - {code: "20001262", parent: "20000593", en: "Public inquiry", ru: "Публичное расследование"}
+  - {code: "20001264", parent: "20000621", en: "Infrastructure policy", ru: "Инфраструктурная политика"}
+  - {code: "20001265", parent: "20000621", en: "Local government policy", ru: "Политика местного самоуправления"}
+  - {code: "20001266", parent: "20000574", en: "Political debates", ru: "Предвыборные дебаты"}
+  - {code: "20001267", parent: "20000552", en: "Midsummer", ru: "Праздник середины лета"}
+  - {code: "20001268", parent: "20000552", en: "National day", ru: "Национальный праздник"}
+  - {code: "20001269", parent: "20000552", en: "New year", ru: "Новый год"}
+  - {code: "20001270", parent: "20000551", en: "Halloween", ru: "Хеллоуин"}
+  - {code: "20001271", parent: "20000690", en: "All Saints Day", ru: "День всех святых"}
+  - {code: "20001272", parent: "20000690", en: "Walpurgis night", ru: "Вальпургиева ночь"}
+  - {code: "20001273", parent: "20000696", en: "Baptism", ru: "Крещение"}
+  - {code: "20001274", parent: "20000784", en: "Contraception", ru: "Контрацепция"}
+  - {code: "20001275", parent: "20000523", en: "Gig economy", ru: "Гиг-экономика"}
+  - {code: "20001276", parent: "20000509", en: "Parental leave", ru: "Отпуск по уходу за ребёнком"}
+  - {code: "20001277", parent: "20000509", en: "Volunteering", ru: "Волонтёрство"}
+  - {code: "20001278", parent: "20000349", en: "Cooperative", ru: "Кооперативы"}
+  - {code: "20001279", parent: "20000355", en: "Cryptocurrency", ru: "Криптовалюта"}
+  - {code: "20001280", parent: "20000157", en: "Hurricane", ru: "Ураган"}
+  - {code: "20001282", parent: "20000822", en: "Ringette", ru: "Ринкетт"}
+  - {code: "20001283", parent: "20000082", en: "Human smuggling and trafficking", ru: "Незаконный ввоз людей и торговля людьми"}
+  - {code: "20001284", parent: "20000802", en: "Bullying", ru: "Травля"}
+  - {code: "20001285", parent: "20000082", en: "Vandalism", ru: "Вандализм"}
+  - {code: "20001286", parent: "20000822", en: "Arm wrestling", ru: "Армрестлинг"}
+  - {code: "20001287", parent: "20000107", en: "Supreme and high court", ru: "Верховные и высшие суды"}
+  - {code: "20001288", parent: "20000788", en: "Indigenous people", ru: "Коренные народы"}
+  - {code: "20001289", parent: "20000209", en: "Sales channel", ru: "Каналы продаж"}
+  - {code: "20001290", parent: "20000817", en: "Public housing", ru: "Социальное жильё"}
+  - {code: "20001291", parent: "20001244", en: "Heating and cooling", ru: "Теплоснабжение и кондиционирование"}
+  - {code: "20001292", parent: "20000345", en: "Economic development incentive", ru: "Меры стимулирования экономического развития"}
+  - {code: "20001293", parent: "20000304", en: "Streaming service", ru: "Стриминговые сервисы"}
+  - {code: "20001294", parent: "20000183", en: "Crowdfunding", ru: "Краудфандинг"}
+  - {code: "20001295", parent: "20000192", en: "Outsourcing", ru: "Аутсорсинг"}
+  - {code: "20001296", parent: "20000252", en: "Shopping mall", ru: "Торговые центры"}
+  - {code: "20001297", parent: "20000252", en: "Shopping district and high street", ru: "Торговые улицы и районы"}
+  - {code: "20001298", parent: "20000763", en: "Artificial intelligence", ru: "Искусственный интеллект"}
+  - {code: "20001299", parent: "20000129", en: "Surveillance", ru: "Слежка"}
+  - {code: "20001300", parent: "20000587", en: "Privacy", ru: "Неприкосновенность частной жизни"}
+  - {code: "20001301", parent: "15000000", en: "Sport achievement", ru: "Спортивные достижения"}
+  - {code: "20001302", parent: "20001301", en: "Sports record", ru: "Спортивные рекорды"}
+  - {code: "20001303", parent: "20001301", en: "Sports medal and trophy", ru: "Медали и трофеи"}
+  - {code: "20001304", parent: "20001301", en: "Sports honour", ru: "Спортивные награды"}
+  - {code: "20001305", parent: "20000822", en: "Padel", ru: "Падел"}
+  - {code: "20001306", parent: "20000822", en: "Kiting", ru: "Кайтинг"}
+  - {code: "20001307", parent: "20000822", en: "Stand up paddleboarding (SUP)", ru: "Сапсёрфинг"}
+  - {code: "20001308", parent: "20001157", en: "Krav maga", ru: "Крав-мага"}
+  - {code: "20001309", parent: "20000822", en: "Cheerleading", ru: "Чирлидинг"}
+  - {code: "20001310", parent: "20001157", en: "Kickboxing", ru: "Кикбоксинг"}
+  - {code: "20001311", parent: "20001157", en: "Sambo (martial art)", ru: "Самбо"}
+  - {code: "20001312", parent: "20000593", en: "Political leadership", ru: "Политическое руководство"}
+  - {code: "20001313", parent: "20000082", en: "Shootings", ru: "Вооружённые нападения"}
+  - {code: "20001314", parent: "20000082", en: "Animal abuse", ru: "Жестокое обращение с животными"}
+  - {code: "20001315", parent: "20000553", en: "Zoo", ru: "Зоопарки"}
+  - {code: "20001316", parent: "20000638", en: "Border dispute", ru: "Пограничные споры"}
+  - {code: "20001317", parent: "20000817", en: "Child care", ru: "Уход за детьми"}
+  - {code: "20001318", parent: "20000500", en: "Pest and pest control", ru: "Вредители и борьба с ними"}
+  - {code: "20001319", parent: "20000045", en: "Disinformation and misinformation", ru: "Дезинформация"}
+  - {code: "20001320", parent: "20000082", en: "Torture", ru: "Пытки"}
+  - {code: "20001321", parent: "20000139", en: "Drowning", ru: "Утопление"}
+  - {code: "20001322", parent: "20000446", en: "Poisoning", ru: "Отравления"}
+  - {code: "20001323", parent: "15000000", en: "Sports coaching", ru: "Тренерская работа"}
+  - {code: "20001324", parent: "15000000", en: "Sports management and ownership", ru: "Управление и владение спортивными клубами"}
+  - {code: "20001325", parent: "15000000", en: "Sports officiating", ru: "Судейство"}
+  - {code: "20001326", parent: "20000587", en: "Women's rights", ru: "Права женщин"}
+  - {code: "20001327", parent: "20000788", en: "Women", ru: "Женщины"}
+  - {code: "20001328", parent: "20000788", en: "Men", ru: "Мужчины"}
+  - {code: "20001329", parent: "20000851", en: "3x3 basketball", ru: "Баскетбол 3×3"}
+  - {code: "20001330", parent: "20000877", en: "Canoe slalom", ru: "Гребной слалом"}
+  - {code: "20001331", parent: "20000877", en: "Canoe sprint", ru: "Гребля на байдарках и каноэ (спринт)"}
+  - {code: "20001332", parent: "20000892", en: "Bmx freestyle", ru: "BMX-фристайл"}
+  - {code: "20001333", parent: "20000892", en: "Road cycling", ru: "Шоссейный велоспорт"}
+  - {code: "20001334", parent: "20000822", en: "Track cycling", ru: "Трековый велоспорт"}
+  - {code: "20001335", parent: "20001065", en: "Football 5-a-side", ru: "Мини-футбол 5×5"}
+  - {code: "20001336", parent: "20000822", en: "Goalball", ru: "Голбол"}
+  - {code: "20001337", parent: "05000000", en: "Online and remote learning", ru: "Дистанционное обучение"}
+  - {code: "20001338", parent: "20000621", en: "Education policy", ru: "Образовательная политика"}
+  - {code: "20001339", parent: "10000000", en: "Wellness", ru: "Здоровый образ жизни"}
+  - {code: "20001340", parent: "20001339", en: "Mental wellbeing", ru: "Психологическое благополучие"}
+  - {code: "20001341", parent: "20001108", en: "Regular competition", ru: "Регулярный чемпионат"}
+  - {code: "20001342", parent: "20001108", en: "Playoff championship", ru: "Плей-офф"}
+  - {code: "20001343", parent: "20001108", en: "Final game", ru: "Финал"}
+  - {code: "20001344", parent: "20000659", en: "Catholicism", ru: "Католицизм"}
+  - {code: "20001345", parent: "20000696", en: "Bar and bat mitzvah", ru: "Бар-мицва и бат-мицва"}
+  - {code: "20001346", parent: "20000696", en: "Canonisation", ru: "Канонизация"}
+  - {code: "20001347", parent: "20000677", en: "Shia Islam", ru: "Шиизм"}
+  - {code: "20001348", parent: "20000677", en: "Sunni Islam", ru: "Суннизм"}
+  - {code: "20001349", parent: "20000657", en: "Atheism and agnosticism", ru: "Атеизм и агностицизм"}
+  - {code: "20001350", parent: "20000690", en: "Eid al-Adha", ru: "Курбан-байрам"}
+  - {code: "20001351", parent: "20000679", en: "Hasidism", ru: "Хасидизм"}
+  - {code: "20001352", parent: "20000690", en: "Hanukkah", ru: "Ханука"}
+  - {code: "20001353", parent: "20000151", en: "Tsunami", ru: "Цунами"}
+  - {code: "20001354", parent: "20000209", en: "Healthcare industry", ru: "Здравоохранение (отрасль)"}
+  - {code: "20001355", parent: "20000446", en: "Developmental disorder", ru: "Нарушения развития"}
+  - {code: "20001356", parent: "20000458", en: "Depression", ru: "Депрессия"}
+  - {code: "20001357", parent: "20000458", en: "Anxiety and stress", ru: "Тревожность и стресс"}
+  - {code: "20001358", parent: "07000000", en: "Public health", ru: "Общественное здоровье"}
+  - {code: "20001359", parent: "20000780", en: "Pregnancy and childbirth", ru: "Беременность и роды"}
+  - {code: "20001360", parent: "20000768", en: "Fraternal and community group", ru: "Общественные объединения и братства"}
+  - {code: "20001361", parent: "16000000", en: "Cyber warfare", ru: "Кибервойна"}
+  - {code: "20001362", parent: "20000337", en: "Public transport", ru: "Общественный транспорт"}
+  - {code: "20001363", parent: "20000337", en: "Taxi and ride-hailing", ru: "Такси и сервисы заказа поездок"}
+  - {code: "20001364", parent: "20000337", en: "Shared transport", ru: "Каршеринг и прокат транспорта"}
+  - {code: "20001365", parent: "20000170", en: "Business reporting and performance", ru: "Отчётность и результаты компаний"}
+  - {code: "20001366", parent: "20000170", en: "Business restructuring", ru: "Реструктуризация бизнеса"}
+  - {code: "20001367", parent: "20000235", en: "Commercial real estate", ru: "Коммерческая недвижимость"}
+  - {code: "20001368", parent: "20000235", en: "Residential real estate", ru: "Жилая недвижимость"}
+  - {code: "20001369", parent: "20000304", en: "Podcast", ru: "Подкасты"}
+  - {code: "20001370", parent: "20000209", en: "Financial service", ru: "Финансовые услуги"}
+  - {code: "20001371", parent: "20000209", en: "Business service", ru: "Услуги для бизнеса"}
+  - {code: "20001372", parent: "20000304", en: "News industry", ru: "Новостная индустрия"}
+  - {code: "20001373", parent: "14000000", en: "Diversity, equity and inclusion", ru: "Разнообразие, равенство и инклюзивность"}
+  - {code: "20001374", parent: "06000000", en: "Sustainability", ru: "Устойчивое развитие"}
+  - {code: "20001375", parent: "20000518", en: "Profit sharing", ru: "Участие в прибыли"}
+  - {code: "20001376", parent: "20000183", en: "Corporate bond", ru: "Корпоративные облигации"}
+  - {code: "20001377", parent: "16000000", en: "War victims", ru: "Жертвы войны"}
+  - {code: "20001379", parent: "20000911", en: "Breaking (breakdance)", ru: "Брейкинг"}
+  - {code: "20001380", parent: "20000574", en: "By-election", ru: "Довыборы"}
+  - {code: "20001381", parent: "20000574", en: "Recall election", ru: "Отзывные выборы"}
+  - {code: "20001382", parent: "20000574", en: "Coalition building", ru: "Формирование коалиций"}
+  - {code: "20001383", parent: "20000621", en: "Zoning policy", ru: "Зонирование территорий"}
+  - {code: "20001384", parent: "20000593", en: "Political party", ru: "Политические партии"}
+  - {code: "20001385", parent: "20000593", en: "Political movement and association", ru: "Политические движения и объединения"}
+  - {code: "20001386", parent: "20000653", en: "Communism", ru: "Коммунизм"}
+  - {code: "20001387", parent: "20000653", en: "Democratic socialism", ru: "Демократический социализм"}
+  - {code: "20001388", parent: "20000653", en: "Theocracy", ru: "Теократия"}
+  - {code: "20001389", parent: "20000653", en: "Absolute monarchy", ru: "Абсолютная монархия"}
+  - {code: "20001390", parent: "20001056", en: "Ski mountaineering", ru: "Ски-альпинизм"}
+  - {code: "20001391", parent: "20000565", en: "Vegetarianism and veganism", ru: "Вегетарианство и веганство"}
+  - {code: "20001392", parent: "20000553", en: "Park and playground", ru: "Парки и детские площадки"}
+  - {code: "20001393", parent: "20001065", en: "Futsal", ru: "Футзал"}
+  - {code: "20001394", parent: "20001065", en: "Beach soccer", ru: "Пляжный футбол"}
+  - {code: "20001395", parent: "20000217", en: "Pesticide and herbicide", ru: "Пестициды и гербициды"}
+  - {code: "20001396", parent: "20001371", en: "Physical security", ru: "Охрана и физическая безопасность"}
+  - {code: "20001397", parent: "20000822", en: "Para sport", ru: "Паралимпийский спорт"}

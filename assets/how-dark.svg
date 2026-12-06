@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5d6b72"/></marker></defs>
+<rect width="1200" height="590" rx="24" fill="#111516"/>
+<rect x="60" y="50" width="300" height="170" rx="18" fill="#1c2123" stroke="#353e43"/>
+<circle cx="96" cy="90" r="17" fill="#abee5e"/>
+<text x="96" y="96" text-anchor="middle" font-size="17" font-weight="700" fill="#111516">1</text>
+<text x="124" y="88" text-anchor="start" font-size="24" font-weight="700" fill="#e4eaed">Вендор</text>
+<text x="124" y="110" text-anchor="start" font-size="15" font-weight="400" fill="#aebbc2">компания-разработчик</text>
+<text x="88" y="156" text-anchor="start" font-size="16.5" font-weight="400" fill="#e4eaed">сделал тяжёлый инструмент</text>
+<text x="88" y="180" text-anchor="start" font-size="16.5" font-weight="400" fill="#e4eaed">«Поиск по судебной практике»</text>
+<rect x="450" y="50" width="300" height="170" rx="18" fill="#1c2123" stroke="#353e43"/>
+<circle cx="486" cy="90" r="17" fill="#abee5e"/>
+<text x="486" y="96" text-anchor="middle" font-size="17" font-weight="700" fill="#111516">2</text>
+<text x="514" y="88" text-anchor="start" font-size="24" font-weight="700" fill="#e4eaed">Эксперт</text>
+<text x="514" y="110" text-anchor="start" font-size="15" font-weight="400" fill="#aebbc2">юрист, автор навыка</text>
+<text x="478" y="156" text-anchor="start" font-size="16.5" font-weight="400" fill="#e4eaed">упаковал опыт в навык</text>
+<text x="478" y="180" text-anchor="start" font-size="16.5" font-weight="400" fill="#e4eaed">«Проверка договора аренды»</text>
+<rect x="840" y="50" width="300" height="170" rx="18" fill="#abee5e"/>
+<circle cx="876" cy="90" r="17" fill="#111516"/>
+<text x="876" y="96" text-anchor="middle" font-size="17" font-weight="700" fill="#e4eaed">3</text>
+<text x="904" y="88" text-anchor="start" font-size="24" font-weight="700" fill="#111516">Ваш аватар</text>
+<text x="904" y="110" text-anchor="start" font-size="15" font-weight="400" fill="#262d30">личный ИИ-агент</text>
+<text x="868" y="156" text-anchor="start" font-size="16.5" font-weight="400" fill="#111516">выполняет навык у вас</text>
+<text x="868" y="180" text-anchor="start" font-size="16.5" font-weight="400" fill="#111516">и проверяет ваш договор</text>
+<line x1="368" y1="135.0" x2="442" y2="135.0" stroke="#5d6b72" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="405" y="123.0" text-anchor="middle" font-size="14" font-weight="600" fill="#aebbc2">инструмент</text>
+<line x1="758" y1="135.0" x2="832" y2="135.0" stroke="#5d6b72" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="795" y="123.0" text-anchor="middle" font-size="14" font-weight="600" fill="#aebbc2">навык</text>
+<rect x="60" y="244" width="220" height="44" rx="22" fill="#1c2123" stroke="#353e43"/>
+<text x="170" y="272" text-anchor="middle" font-size="15" font-weight="600" fill="#e4eaed">работает в облаке</text>
+<rect x="850" y="244" width="280" height="44" rx="22" fill="#1c2123" stroke="#353e43"/>
+<text x="990" y="272" text-anchor="middle" font-size="15" font-weight="600" fill="#e4eaed">навык: бесплатно или цена автора</text>
+<line x1="219" y1="390" x2="170" y2="292" stroke="#5d6b72" stroke-width="1.5" stroke-dasharray="3 5"/>
+<line x1="651" y1="390" x2="330" y2="224" stroke="#5d6b72" stroke-width="1.5" stroke-dasharray="3 5"/>
+<line x1="1029" y1="390" x2="600" y2="224" stroke="#5d6b72" stroke-width="1.5" stroke-dasharray="3 5"/>
+<rect x="60" y="390" width="318" height="64" rx="14" fill="#2a3236" stroke="#abee5e" stroke-width="1.5"/>
+<text x="219.0" y="429.0" text-anchor="middle" font-size="20" font-weight="700" fill="#e4eaed">Облаку 3 ₽</text>
+<rect x="384" y="390" width="534" height="64" rx="14" fill="#abee5e"/>
+<text x="651.0" y="429.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111516">Вендору 5 ₽</text>
+<rect x="924" y="390" width="210" height="64" rx="14" fill="#6f9e3e"/>
+<text x="1029.0" y="429.0" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">Эксперту 2 ₽</text>
+<text x="60" y="494" text-anchor="start" font-size="20" font-weight="700" fill="#e4eaed">Каждый вызов инструмента – 10 ₽, и видно, кому сколько.</text>
+<text x="60" y="524" text-anchor="start" font-size="16" font-weight="400" fill="#aebbc2">Навык работает у вашего аватара – за облако по нему платить не нужно. Эксперт получает долю за то, что встроил инструмент.</text>
+<text x="60" y="550" text-anchor="start" font-size="14" font-weight="400" fill="#aebbc2">Цены назначают авторы, состав цены виден до оплаты, сделки записаны в общий журнал. Цифры – пример.</text>
+</svg>

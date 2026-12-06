@@ -1,0 +1,115 @@
+# Ось «Отрасль» – разделы и подразделы ISIC Rev.4 (ООН); ru – те же разделы и подразделы ОКВЭД 2 (ОК 029-2014,
+# КДЕС Ред. 2): коды совпадают один к одному. Код раздела – буква, подраздела – две цифры.
+# Собрано tools/classifier_import.py isic; не править руками – только новым импортом или заявкой.
+axis: ind
+source: ISIC Rev.4 (UN Statistics Division); ОКВЭД 2 ОК 029-2014 (Росстат)
+items:
+  - {code: "A", en: "Agriculture, forestry and fishing", ru: "Сельское, лесное хозяйство, охота, рыболовство и рыбоводство"}
+  - {code: "01", parent: "A", en: "Crop and animal production, hunting and related service activities", ru: "Растениеводство и животноводство, охота и предоставление соответствующих услуг в этих областях"}
+  - {code: "02", parent: "A", en: "Forestry and logging", ru: "Лесоводство и лесозаготовки"}
+  - {code: "03", parent: "A", en: "Fishing and aquaculture", ru: "Рыболовство и рыбоводство"}
+  - {code: "B", en: "Mining and quarrying", ru: "Добыча полезных ископаемых"}
+  - {code: "05", parent: "B", en: "Mining of coal and lignite", ru: "Добыча угля"}
+  - {code: "06", parent: "B", en: "Extraction of crude petroleum and natural gas", ru: "Добыча нефти и природного газа"}
+  - {code: "07", parent: "B", en: "Mining of metal ores", ru: "Добыча металлических руд"}
+  - {code: "08", parent: "B", en: "Other mining and quarrying", ru: "Добыча прочих полезных ископаемых"}
+  - {code: "09", parent: "B", en: "Mining support service activities", ru: "Предоставление услуг в области добычи полезных ископаемых"}
+  - {code: "C", en: "Manufacturing", ru: "Обрабатывающие производства"}
+  - {code: "10", parent: "C", en: "Manufacture of food products", ru: "Производство пищевых продуктов"}
+  - {code: "11", parent: "C", en: "Manufacture of beverages", ru: "Производство напитков"}
+  - {code: "12", parent: "C", en: "Manufacture of tobacco products", ru: "Производство табачных изделий"}
+  - {code: "13", parent: "C", en: "Manufacture of textiles", ru: "Производство текстильных изделий"}
+  - {code: "14", parent: "C", en: "Manufacture of wearing apparel", ru: "Производство одежды"}
+  - {code: "15", parent: "C", en: "Manufacture of leather and related products", ru: "Производство кожи и изделий из кожи"}
+  - {code: "16", parent: "C", en: "Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials", ru: "Обработка древесины и производство изделий из дерева и пробки, кроме мебели, производство изделий из соломки и материалов для плетения"}
+  - {code: "17", parent: "C", en: "Manufacture of paper and paper products", ru: "Производство бумаги и бумажных изделий"}
+  - {code: "18", parent: "C", en: "Printing and reproduction of recorded media", ru: "Деятельность полиграфическая и копирование носителей информации"}
+  - {code: "19", parent: "C", en: "Manufacture of coke and refined petroleum products", ru: "Производство кокса и нефтепродуктов"}
+  - {code: "20", parent: "C", en: "Manufacture of chemicals and chemical products", ru: "Производство химических веществ и химических продуктов"}
+  - {code: "21", parent: "C", en: "Manufacture of basic pharmaceutical products and pharmaceutical preparations", ru: "Производство лекарственных средств и материалов, применяемых в медицинских целях и ветеринарии"}
+  - {code: "22", parent: "C", en: "Manufacture of rubber and plastics products", ru: "Производство резиновых и пластмассовых изделий"}
+  - {code: "23", parent: "C", en: "Manufacture of other non-metallic mineral products", ru: "Производство прочей неметаллической минеральной продукции"}
+  - {code: "24", parent: "C", en: "Manufacture of basic metals", ru: "Производство металлургическое"}
+  - {code: "25", parent: "C", en: "Manufacture of fabricated metal products, except machinery and equipment", ru: "Производство готовых металлических изделий, кроме машин и оборудования"}
+  - {code: "26", parent: "C", en: "Manufacture of computer, electronic and optical products", ru: "Производство компьютеров, электронных и оптических изделий"}
+  - {code: "27", parent: "C", en: "Manufacture of electrical equipment", ru: "Производство электрического оборудования"}
+  - {code: "28", parent: "C", en: "Manufacture of machinery and equipment n.e.c.", ru: "Производство машин и оборудования, не включенных в другие группировки"}
+  - {code: "29", parent: "C", en: "Manufacture of motor vehicles, trailers and semi-trailers", ru: "Производство автотранспортных средств, прицепов и полуприцепов"}
+  - {code: "30", parent: "C", en: "Manufacture of other transport equipment", ru: "Производство прочих транспортных средств и оборудования"}
+  - {code: "31", parent: "C", en: "Manufacture of furniture", ru: "Производство мебели"}
+  - {code: "32", parent: "C", en: "Other manufacturing", ru: "Производство прочих готовых изделий"}
+  - {code: "33", parent: "C", en: "Repair and installation of machinery and equipment", ru: "Ремонт и монтаж машин и оборудования"}
+  - {code: "D", en: "Electricity, gas, steam and air conditioning supply", ru: "Обеспечение электрической энергией, газом и паром; кондиционирование воздуха"}
+  - {code: "35", parent: "D", en: "Electricity, gas, steam and air conditioning supply", ru: "Обеспечение электрической энергией, газом и паром; кондиционирование воздуха"}
+  - {code: "E", en: "Water supply; sewerage, waste management and remediation activities", ru: "Водоснабжение; водоотведение, организация сбора и утилизации отходов, деятельность по ликвидации загрязнений"}
+  - {code: "36", parent: "E", en: "Water collection, treatment and supply", ru: "Забор, очистка и распределение воды"}
+  - {code: "37", parent: "E", en: "Sewerage", ru: "Сбор и обработка сточных вод"}
+  - {code: "38", parent: "E", en: "Waste collection, treatment and disposal activities; materials recovery", ru: "Сбор, обработка и утилизация отходов; обработка вторичного сырья"}
+  - {code: "39", parent: "E", en: "Remediation activities and other waste management services", ru: "Предоставление услуг в области ликвидации последствий загрязнений и прочих услуг, связанных с удалением отходов"}
+  - {code: "F", en: "Construction", ru: "Строительство"}
+  - {code: "41", parent: "F", en: "Construction of buildings", ru: "Строительство зданий"}
+  - {code: "42", parent: "F", en: "Civil engineering", ru: "Строительство инженерных сооружений"}
+  - {code: "43", parent: "F", en: "Specialized construction activities", ru: "Работы строительные специализированные"}
+  - {code: "G", en: "Wholesale and retail trade; repair of motor vehicles and motorcycles", ru: "Торговля оптовая и розничная; ремонт автотранспортных средств и мотоциклов"}
+  - {code: "45", parent: "G", en: "Wholesale and retail trade and repair of motor vehicles and motorcycles", ru: "Торговля оптовая и розничная автотранспортными средствами и мотоциклами и их ремонт"}
+  - {code: "46", parent: "G", en: "Wholesale trade, except of motor vehicles and motorcycles", ru: "Торговля оптовая, кроме оптовой торговли автотранспортными средствами и мотоциклами"}
+  - {code: "47", parent: "G", en: "Retail trade, except of motor vehicles and motorcycles", ru: "Торговля розничная, кроме торговли автотранспортными средствами и мотоциклами"}
+  - {code: "H", en: "Transportation and storage", ru: "Транспортировка и хранение"}
+  - {code: "49", parent: "H", en: "Land transport and transport via pipelines", ru: "Деятельность сухопутного и трубопроводного транспорта"}
+  - {code: "50", parent: "H", en: "Water transport", ru: "Деятельность водного транспорта"}
+  - {code: "51", parent: "H", en: "Air transport", ru: "Деятельность воздушного и космического транспорта"}
+  - {code: "52", parent: "H", en: "Warehousing and support activities for transportation", ru: "Складское хозяйство и вспомогательная транспортная деятельность"}
+  - {code: "53", parent: "H", en: "Postal and courier activities", ru: "Деятельность почтовой связи и курьерская деятельность"}
+  - {code: "I", en: "Accommodation and food service activities", ru: "Деятельность гостиниц и предприятий общественного питания"}
+  - {code: "55", parent: "I", en: "Accommodation", ru: "Деятельность по предоставлению мест для временного проживания"}
+  - {code: "56", parent: "I", en: "Food and beverage service activities", ru: "Деятельность по предоставлению продуктов питания и напитков"}
+  - {code: "J", en: "Information and communication", ru: "Деятельность в области информации и связи"}
+  - {code: "58", parent: "J", en: "Publishing activities", ru: "Деятельность издательская"}
+  - {code: "59", parent: "J", en: "Motion picture, video and television programme production, sound recording and music publishing activities", ru: "Производство кинофильмов, видеофильмов и телевизионных программ, издание звукозаписей и нот"}
+  - {code: "60", parent: "J", en: "Programming and broadcasting activities", ru: "Деятельность в области телевизионного и радиовещания"}
+  - {code: "61", parent: "J", en: "Telecommunications", ru: "Деятельность в сфере телекоммуникаций"}
+  - {code: "62", parent: "J", en: "Computer programming, consultancy and related activities", ru: "Разработка компьютерного программного обеспечения, консультационные услуги в данной области и другие сопутствующие услуги"}
+  - {code: "63", parent: "J", en: "Information service activities", ru: "Деятельность в области информационных технологий"}
+  - {code: "K", en: "Financial and insurance activities", ru: "Деятельность финансовая и страховая"}
+  - {code: "64", parent: "K", en: "Financial service activities, except insurance and pension funding", ru: "Деятельность по предоставлению финансовых услуг, кроме услуг по страхованию и пенсионному обеспечению"}
+  - {code: "65", parent: "K", en: "Insurance, reinsurance and pension funding, except compulsory social security", ru: "Страхование, перестрахование, деятельность негосударственных пенсионных фондов, кроме обязательного социального обеспечения"}
+  - {code: "66", parent: "K", en: "Activities auxiliary to financial service and insurance activities", ru: "Деятельность вспомогательная в сфере финансовых услуг и страхования"}
+  - {code: "L", en: "Real estate activities", ru: "Деятельность по операциям с недвижимым имуществом"}
+  - {code: "68", parent: "L", en: "Real estate activities", ru: "Операции с недвижимым имуществом"}
+  - {code: "M", en: "Professional, scientific and technical activities", ru: "Деятельность профессиональная, научная и техническая"}
+  - {code: "69", parent: "M", en: "Legal and accounting activities", ru: "Деятельность в области права и бухгалтерского учета"}
+  - {code: "70", parent: "M", en: "Activities of head offices; management consultancy activities", ru: "Деятельность головных офисов; консультирование по вопросам управления"}
+  - {code: "71", parent: "M", en: "Architectural and engineering activities; technical testing and analysis", ru: "Деятельность в области архитектуры и инженерно-технического проектирования; технических испытаний, исследований и анализа"}
+  - {code: "72", parent: "M", en: "Scientific research and development", ru: "Научные исследования и разработки"}
+  - {code: "73", parent: "M", en: "Advertising and market research", ru: "Деятельность рекламная и исследование конъюнктуры рынка"}
+  - {code: "74", parent: "M", en: "Other professional, scientific and technical activities", ru: "Деятельность профессиональная научная и техническая прочая"}
+  - {code: "75", parent: "M", en: "Veterinary activities", ru: "Деятельность ветеринарная"}
+  - {code: "N", en: "Administrative and support service activities", ru: "Деятельность административная и сопутствующие дополнительные услуги"}
+  - {code: "77", parent: "N", en: "Rental and leasing activities", ru: "Аренда и лизинг"}
+  - {code: "78", parent: "N", en: "Employment activities", ru: "Деятельность по трудоустройству и подбору персонала"}
+  - {code: "79", parent: "N", en: "Travel agency, tour operator, reservation service and related activities", ru: "Деятельность туристических агентств и прочих организаций, предоставляющих услуги в сфере туризма"}
+  - {code: "80", parent: "N", en: "Security and investigation activities", ru: "Деятельность по обеспечению безопасности и проведению расследований"}
+  - {code: "81", parent: "N", en: "Services to buildings and landscape activities", ru: "Деятельность по обслуживанию зданий и территорий"}
+  - {code: "82", parent: "N", en: "Office administrative, office support and other business support activities", ru: "Деятельность административно-хозяйственная, вспомогательная деятельность по обеспечению функционирования организации, деятельность по предоставлению прочих вспомогательных услуг для бизнеса"}
+  - {code: "O", en: "Public administration and defence; compulsory social security", ru: "Государственное управление и обеспечение военной безопасности; социальное обеспечение"}
+  - {code: "84", parent: "O", en: "Public administration and defence; compulsory social security", ru: "Деятельность органов государственного управления по обеспечению военной безопасности, обязательному социальному обеспечению"}
+  - {code: "P", en: "Education", ru: "Образование"}
+  - {code: "85", parent: "P", en: "Education", ru: "Образование"}
+  - {code: "Q", en: "Human health and social work activities", ru: "Деятельность в области здравоохранения и социальных услуг"}
+  - {code: "86", parent: "Q", en: "Human health activities", ru: "Деятельность в области здравоохранения"}
+  - {code: "87", parent: "Q", en: "Residential care activities", ru: "Деятельность по уходу с обеспечением проживания"}
+  - {code: "88", parent: "Q", en: "Social work activities without accommodation", ru: "Предоставление социальных услуг без обеспечения проживания"}
+  - {code: "R", en: "Arts, entertainment and recreation", ru: "Деятельность в области культуры, спорта, организации досуга и развлечений"}
+  - {code: "90", parent: "R", en: "Creative, arts and entertainment activities", ru: "Деятельность творческая, деятельность в области искусства и организации развлечений"}
+  - {code: "91", parent: "R", en: "Libraries, archives, museums and other cultural activities", ru: "Деятельность библиотек, архивов, музеев и прочих объектов культуры"}
+  - {code: "92", parent: "R", en: "Gambling and betting activities", ru: "Деятельность по организации и проведению азартных игр и заключению пари, по организации и проведению лотерей"}
+  - {code: "93", parent: "R", en: "Sports activities and amusement and recreation activities", ru: "Деятельность в области спорта, отдыха и развлечений"}
+  - {code: "S", en: "Other service activities", ru: "Предоставление прочих видов услуг"}
+  - {code: "94", parent: "S", en: "Activities of membership organizations", ru: "Деятельность общественных и прочих некоммерческих организаций"}
+  - {code: "95", parent: "S", en: "Repair of computers and personal and household goods", ru: "Ремонт компьютеров, предметов личного потребления и хозяйственно-бытового назначения"}
+  - {code: "96", parent: "S", en: "Other personal service activities", ru: "Деятельность по предоставлению прочих персональных услуг"}
+  - {code: "T", en: "Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use", ru: "Деятельность домашних хозяйств как работодателей; недифференцированная деятельность частных домашних хозяйств по производству товаров и оказанию услуг для собственного потребления"}
+  - {code: "97", parent: "T", en: "Activities of households as employers of domestic personnel", ru: "Деятельность домашних хозяйств с наемными работниками"}
+  - {code: "98", parent: "T", en: "Undifferentiated goods- and services-producing activities of private households for own use", ru: "Деятельность недифференцированная частных домашних хозяйств по производству товаров и предоставлению услуг для собственного потребления"}
+  - {code: "U", en: "Activities of extraterritorial organizations and bodies", ru: "Деятельность экстерриториальных организаций и органов"}
+  - {code: "99", parent: "U", en: "Activities of extraterritorial organizations and bodies", ru: "Деятельность экстерриториальных организаций и органов"}

@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/1yes-pro/federation/protocols/cloud.schema.json",
+  "title": "Запись облака: цены вычислений, инструкция, аватар поддержки (закон 6.4, 8.6, 10; protocols/compute.md)",
+  "type": "object",
+  "required": [
+    "v",
+    "cloud",
+    "currency",
+    "tax",
+    "since",
+    "step",
+    "guide",
+    "support"
+  ],
+  "additionalProperties": false,
+  "anyOf": [
+    {
+      "required": [
+        "classes"
+      ]
+    },
+    {
+      "required": [
+        "serverless"
+      ]
+    }
+  ],
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "cloud": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,38}$"
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "tax": {
+      "enum": [
+        "included",
+        "excluded",
+        "exempt",
+        "unknown"
+      ]
+    },
+    "since": {
+      "type": "string",
+      "format": "date"
+    },
+    "step": {
+      "$ref": "#/$defs/duration",
+      "description": "Шаг облака: время исполнения округляется вверх до него"
+    },
+    "guide": {
+      "type": "object",
+      "required": [
+        "deploy",
+        "run"
+      ],
+      "additionalProperties": false,
+      "description": "Инструкция облака для людей: как разместить единицу и как запускать",
+      "properties": {
+        "deploy": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "run": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "support": {
+      "$ref": "#/$defs/address",
+      "description": "Адрес аватара поддержки (закон 8.6, protocols/avatar.md)"
+    },
+    "classes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "class",
+          "cores",
+          "ram_gb",
+          "minute"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "class": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "not": {
+              "const": "serverless"
+            }
+          },
+          "cores": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "ram_gb": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minute": {
+            "$ref": "#/$defs/rate"
+          }
+        }
+      }
+    },
+    "serverless": {
+      "type": "object",
+      "required": [
+        "core_minute",
+        "gb_minute",
+        "cores",
+        "ram_gb_per_core"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "core_minute": {
+          "$ref": "#/$defs/rate"
+        },
+        "gb_minute": {
+          "$ref": "#/$defs/rate"
+        },
+        "cores": {
+          "$ref": "#/$defs/range"
+        },
+        "ram_gb_per_core": {
+          "$ref": "#/$defs/range"
+        }
+      }
+    },
+    "external": {
+      "type": "object",
+      "required": [
+        "unit_page",
+        "join"
+      ],
+      "additionalProperties": false,
+      "description": "Внешние покупатели у облака по умолчанию: страницы запуска и присоединения (закон 10, protocols/external.md); надбавку задаёт закон 10.5",
+      "properties": {
+        "unit_page": {
+          "type": "string",
+          "pattern": "^https://.*\\{unit\\}",
+          "description": "Адрес страницы запуска единицы, {unit} – <участник>/<единица>"
+        },
+        "join": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Страница присоединения"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rate": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]{2,4}$"
+    },
+    "duration": {
+      "type": "string",
+      "pattern": "^[0-9]+(ms|s|m)$"
+    },
+    "range": {
+      "type": "object",
+      "required": [
+        "min",
+        "max"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "min": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "max": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "address": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*@[a-z0-9.-]+\\.[a-z]{2,}$"
+    }
+  }
+}

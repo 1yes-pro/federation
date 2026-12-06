@@ -1,0 +1,21 @@
+name: registry
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: pip install pyyaml jsonschema
+      - name: Реестр и подписи заявки
+        run: |
+          if [ "${{ github.event_name }}" = pull_request ]; then
+            python3 tools/check_registry.py --commits "${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}"
+          else
+            python3 tools/check_registry.py --history
+          fi
+      - name: Оператор сообществ и клиент аватара
+        run: python3 tools/test_community.py

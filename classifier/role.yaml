@@ -1,0 +1,625 @@
+# Ось «Роль человека» – группы занятий МСКЗ-08 (ISCO-08, МОТ); ru – ОКЗ ОК 010-2014 (МСКЗ-08) с изменением 1/2021,
+# коды те же. Где ОКЗ разошёлся с МСКЗ – перевод федерации и группы ОКЗ в okz.
+# Собрано tools/classifier_import.py isco; не править руками – только новым импортом или заявкой.
+axis: role
+source: ISCO-08 (ILO); ОКЗ ОК 010-2014 (Росстандарт)
+items:
+  - {code: "1", en: "Managers", ru: "Руководители"}
+  - {code: "11", parent: "1", en: "Chief Executives, Senior Officials and Legislators", ru: "Руководители высшего звена, высшие должностные лица и законодатели"}
+  - {code: "111", parent: "11", en: "Legislators and Senior Officials", ru: "Руководители (представители) федеральных и региональных органов законодательной, судебной и исполнительной власти, их аппаратов и иных органов"}
+  - {code: "1111", parent: "111", en: "Legislators", ru: "Руководители федеральных и региональных органов законодательной власти и их аппаратов, депутаты законодательных собраний"}
+  - {code: "1112", parent: "111", en: "Senior Government Officials", ru: "Руководители (представители) федеральных и региональных органов исполнительной и судебной власти и их аппаратов"}
+  - {code: "1113", parent: "111", en: "Traditional Chiefs and Heads of Villages", ru: "Руководители органов местного самоуправления"}
+  - {code: "1114", parent: "111", en: "Senior Officials of Special-interest Organizations", ru: "Высшие должностные лица политических и общественных организаций"}
+  - {code: "112", parent: "11", en: "Managing Directors and Chief Executives", ru: "Руководители учреждений, организаций и предприятий"}
+  - {code: "1120", parent: "112", en: "Managing Directors and Chief Executives", ru: "Руководители учреждений, организаций и предприятий"}
+  - {code: "12", parent: "1", en: "Administrative and Commercial Managers", ru: "Управляющие в корпоративном секторе и в других организациях"}
+  - {code: "121", parent: "12", en: "Business Services and Administration Managers", ru: "Управляющие финансово-экономической и административной деятельностью"}
+  - {code: "1211", parent: "121", en: "Finance Managers", ru: "Управляющие финансовой деятельностью"}
+  - {code: "1212", parent: "121", en: "Human Resource Managers", ru: "Управляющие трудовыми ресурсами"}
+  - {code: "1213", parent: "121", en: "Policy and Planning Managers", ru: "Руководители в области определения политики и планирования деятельности"}
+  - {code: "1219", parent: "121", en: "Business Services and Administration Managers Not Elsewhere Classified", ru: "Управляющие финансово-экономической и административной деятельностью, не входящие в другие группы"}
+  - {code: "122", parent: "12", en: "Sales, Marketing and Development Managers", ru: "Руководители служб по сбыту, маркетингу и развитию"}
+  - {code: "1221", parent: "122", en: "Sales and Marketing Managers", ru: "Руководители служб по сбыту и маркетингу"}
+  - {code: "1222", parent: "122", en: "Advertising and Public Relations Managers", ru: "Руководители служб по рекламе и связям с общественностью"}
+  - {code: "1223", parent: "122", en: "Research and Development Managers", ru: "Руководители подразделений по научным исследованиям и разработкам"}
+  - {code: "13", parent: "1", en: "Production and Specialized Services Managers", ru: "Руководители подразделений в сфере производства и специализированных сервисных услуг"}
+  - {code: "131", parent: "13", en: "Production Managers in Agriculture, Forestry and Fisheries", ru: "Руководители подразделений в сельском, лесном и рыбном хозяйстве"}
+  - {code: "1311", parent: "131", en: "Agricultural and Forestry Production Managers", ru: "Руководители подразделений в сельском и лесном хозяйстве"}
+  - {code: "1312", parent: "131", en: "Aquaculture and Fisheries Production Managers", ru: "Руководители подразделений в рыбоводстве и рыболовстве"}
+  - {code: "132", parent: "13", en: "Manufacturing, Mining, Construction and Distribution Managers", ru: "Руководители подразделений (управляющие) в промышленности, строительстве, на транспорте и в других сферах"}
+  - {code: "1321", parent: "132", en: "Manufacturing Managers", ru: "Руководители подразделений (управляющие) в обрабатывающей промышленности"}
+  - {code: "1322", parent: "132", en: "Mining Managers", ru: "Руководители подразделений (управляющие) в добывающей промышленности"}
+  - {code: "1323", parent: "132", en: "Construction Managers", ru: "Руководители подразделений (управляющие) в строительстве"}
+  - {code: "1324", parent: "132", en: "Supply, Distribution and Related Managers", ru: "Руководители служб по снабжению, распространению товаров и аналогичным видам деятельности"}
+  - {code: "133", parent: "13", en: "Information and Communications Technology Service managers", ru: "Руководители служб и подразделений в сфере информационно-коммуникационных технологий"}
+  - {code: "1330", parent: "133", en: "Information and Communications Technology Service Managers", ru: "Руководители служб и подразделений в сфере информационно-коммуникационных технологий"}
+  - {code: "134", parent: "13", en: "Professional Services Managers", ru: "Руководители служб в сфере социальных услуг"}
+  - {code: "1341", parent: "134", en: "Child Care Service Managers", ru: "Руководители служб и структурных подразделений по присмотру и уходу за детьми"}
+  - {code: "1342", parent: "134", en: "Health Service Managers", ru: "Руководители служб в сфере здравоохранения"}
+  - {code: "1343", parent: "134", en: "Aged Care Service Managers", ru: "Руководители служб по уходу за престарелыми"}
+  - {code: "1344", parent: "134", en: "Social Welfare Managers", ru: "Руководители служб в сфере социального обеспечения"}
+  - {code: "1345", parent: "134", en: "Education Managers", ru: "Руководители служб и подразделений в сфере образования"}
+  - {code: "1346", parent: "134", en: "Financial and Insurance Services Branch managers", ru: "Руководители служб и подразделений в сфере финансовой деятельности и страхования"}
+  - {code: "1349", parent: "134", en: "Professional Services Managers Not Elsewhere Classified", ru: "Руководители служб в сфере социальных услуг, не входящие в другие группы"}
+  - {code: "14", parent: "1", en: "Hospitality, Retail and Other Services Managers", ru: "Руководители в гостиничном и ресторанном бизнесе, розничной и оптовой торговле и родственных сферах обслуживания"}
+  - {code: "141", parent: "14", en: "Hotel and Restaurant Managers", ru: "Руководители отелей (гостиниц) и ресторанов"}
+  - {code: "1411", parent: "141", en: "Hotel Managers", ru: "Руководители отелей (гостиниц)"}
+  - {code: "1412", parent: "141", en: "Restaurant Managers", ru: "Руководители ресторанов (вагонов-ресторанов)"}
+  - {code: "142", parent: "14", en: "Retail and Wholesale Trade Managers", ru: "Руководители (управляющие) в розничной и оптовой торговле"}
+  - {code: "1420", parent: "142", en: "Retail and Wholesale Trade Managers", ru: "Руководители (управляющие) в розничной и оптовой торговле"}
+  - {code: "143", parent: "14", en: "Other Services Managers", ru: "Руководители в других сферах обслуживания"}
+  - {code: "1431", parent: "143", en: "Sports, Recreation and Cultural Centre Managers", ru: "Руководители культурных центров и других мест отдыха"}
+  - {code: "1439", parent: "143", en: "Services Managers Not Elsewhere Classified", ru: "Руководители иных сфер обслуживания, не входящие в другие группы"}
+  - {code: "2", en: "Professionals", ru: "Специалисты высшего уровня квалификации"}
+  - {code: "21", parent: "2", en: "Science and Engineering Professionals", ru: "Специалисты в области науки и техники"}
+  - {code: "211", parent: "21", en: "Physical and Earth Science Professionals", ru: "Физики, химики и специалисты родственных занятий"}
+  - {code: "2111", parent: "211", en: "Physicists and Astronomers", ru: "Физики и астрономы"}
+  - {code: "2112", parent: "211", en: "Meteorologists", ru: "Метеорологи"}
+  - {code: "2113", parent: "211", en: "Chemists", ru: "Химики"}
+  - {code: "2114", parent: "211", en: "Geologists and geophysicists", ru: "Геологи и геофизики"}
+  - {code: "212", parent: "21", en: "Mathematicians, Actuaries and Statisticians", ru: "Математики (включая актуариев) и статистики"}
+  - {code: "2120", parent: "212", okz: ["2121", "2122"], en: "Mathematicians, Actuaries and Statisticians", ru: "Математики, актуарии и статистики"}
+  - {code: "213", parent: "21", en: "Life Science Professionals", ru: "Специалисты в области наук о жизни"}
+  - {code: "2131", parent: "213", en: "Biologists, Botanists, Zoologists and Related Professionals", ru: "Биологи, ботаники, зоологи и специалисты родственных занятий"}
+  - {code: "2132", parent: "213", en: "Farming, Forestry and Fisheries Advisers", ru: "Специалисты в области сельского, лесного и рыбного хозяйства"}
+  - {code: "2133", parent: "213", en: "Environmental Protection Professionals", ru: "Специалисты в области защиты окружающей среды"}
+  - {code: "214", parent: "21", en: "Engineering Professionals (excluding Electrotechnology)", ru: "Специалисты в области техники, исключая электротехников"}
+  - {code: "2141", parent: "214", en: "Industrial and Production Engineers", ru: "Инженеры в промышленности и на производстве"}
+  - {code: "2142", parent: "214", en: "Civil Engineers", ru: "Инженеры по гражданскому строительству"}
+  - {code: "2143", parent: "214", en: "Environmental Engineers", ru: "Инженеры по охране окружающей среды"}
+  - {code: "2144", parent: "214", en: "Mechanical Engineers", ru: "Инженеры-механики"}
+  - {code: "2145", parent: "214", en: "Chemical Engineers", ru: "Инженеры-химики"}
+  - {code: "2146", parent: "214", en: "Mining Engineers, Metallurgists and Related Professionals", ru: "Горные инженеры, металлурги и специалисты родственных занятий"}
+  - {code: "2149", parent: "214", en: "Engineering Professionals Not Elsewhere Classified", ru: "Специалисты в области техники, не входящие в другие группы"}
+  - {code: "215", parent: "21", en: "Electrotechnology Engineers", ru: "Инженеры-электротехники"}
+  - {code: "2151", parent: "215", en: "Electrical Engineers", ru: "Инженеры-электрики"}
+  - {code: "2152", parent: "215", en: "Electronics Engineers", ru: "Инженеры-электроники"}
+  - {code: "2153", parent: "215", en: "Telecommunications Engineers", ru: "Инженеры по телекоммуникациям"}
+  - {code: "216", parent: "21", en: "Architects, Planners, Surveyors and Designers", ru: "Архитекторы, проектировщики, топографы и дизайнеры"}
+  - {code: "2161", parent: "216", en: "Building Architects", ru: "Архитекторы зданий и сооружений"}
+  - {code: "2162", parent: "216", en: "Landscape Architects", ru: "Ландшафтные архитекторы"}
+  - {code: "2163", parent: "216", en: "Product and Garment Designers", ru: "Дизайнеры товаров и одежды"}
+  - {code: "2164", parent: "216", en: "Town and Traffic Planners", ru: "Проектировщики-градостроители и проектировщики транспортных узлов"}
+  - {code: "2165", parent: "216", en: "Cartographers and Surveyors", ru: "Геодезисты, картографы и топографы"}
+  - {code: "2166", parent: "216", en: "Graphic and Multimedia Designers", ru: "Графические и мультимедийные дизайнеры"}
+  - {code: "22", parent: "2", en: "Health Professionals", ru: "Специалисты в области здравоохранения"}
+  - {code: "221", parent: "22", en: "Medical Doctors", ru: "Врачи"}
+  - {code: "2211", parent: "221", en: "Generalist Medical Practitioners", ru: "Врачи общей практики"}
+  - {code: "2212", parent: "221", en: "Specialist Medical Practitioners", ru: "Врачи-специалисты"}
+  - {code: "222", parent: "22", en: "Nursing and Midwifery Professionals", ru: "Специалисты по медицинскому уходу и акушерству"}
+  - {code: "2221", parent: "222", en: "Nursing Professionals", ru: "Специалисты по медицинскому уходу"}
+  - {code: "2222", parent: "222", en: "Midwifery Professionals", ru: "Специалисты по акушерству"}
+  - {code: "223", parent: "22", en: "Traditional and Complementary Medicine Professionals", ru: "Высококвалифицированные целители и практики альтернативной и народной медицины"}
+  - {code: "2230", parent: "223", en: "Traditional and Complementary Medicine Professionals", ru: "Высококвалифицированные целители и практики альтернативной и народной медицины"}
+  - {code: "224", parent: "22", en: "Paramedical Practitioners", ru: "Врачи скорой медицинской помощи и парамедики"}
+  - {code: "2240", parent: "224", en: "Paramedical Practitioners", ru: "Врачи скорой медицинской помощи и парамедики"}
+  - {code: "225", parent: "22", en: "Veterinarians", ru: "Ветеринарные врачи"}
+  - {code: "2250", parent: "225", en: "Veterinarians", ru: "Ветеринарные врачи"}
+  - {code: "226", parent: "22", en: "Other Health Professionals", ru: "Другие специалисты в области здравоохранения"}
+  - {code: "2261", parent: "226", en: "Dentists", ru: "Стоматологи"}
+  - {code: "2262", parent: "226", en: "Pharmacists", ru: "Провизоры"}
+  - {code: "2263", parent: "226", en: "Environmental and Occupational Health and Hygiene Professionals", ru: "Специалисты в области медицинских аспектов охраны труда и окружающей среды"}
+  - {code: "2264", parent: "226", en: "Physiotherapists", ru: "Физиотерапевты"}
+  - {code: "2265", parent: "226", en: "Dieticians and Nutritionists", ru: "Диетологи и специалисты по рациональному питанию"}
+  - {code: "2266", parent: "226", en: "Audiologists and Speech Therapists", ru: "Аудиологи и специалисты по развитию и восстановлению речи"}
+  - {code: "2267", parent: "226", en: "Optometrists and Ophthalmic Opticians", ru: "Офтальмологи-оптики и оптометристы (за исключением врачей-офтальмологов)"}
+  - {code: "2269", parent: "226", en: "Health Professionals Not Elsewhere Classified", ru: "Специалисты в области здравоохранения, не входящие в другие группы"}
+  - {code: "23", parent: "2", en: "Teaching Professionals", ru: "Специалисты в области образования"}
+  - {code: "231", parent: "23", en: "University and Higher Education Teachers", ru: "Профессорско-преподавательский персонал университетов и других организаций высшего образования"}
+  - {code: "2310", parent: "231", en: "University and Higher Education Teachers", ru: "Профессорско-преподавательский персонал университетов и других организаций высшего образования"}
+  - {code: "232", parent: "23", en: "Vocational education teachers", ru: "Преподаватели средних профессиональных образовательных организаций"}
+  - {code: "2320", parent: "232", en: "Vocational Education Teachers", ru: "Преподаватели средних профессиональных образовательных организаций"}
+  - {code: "233", parent: "23", en: "Secondary Education Teachers", ru: "Педагогические работники в средней школе"}
+  - {code: "2330", parent: "233", en: "Secondary Education Teachers", ru: "Педагогические работники в средней школе"}
+  - {code: "234", parent: "23", en: "Primary School and Early Childhood Teachers", ru: "Педагогические работники в начальном и дошкольном образовании"}
+  - {code: "2341", parent: "234", en: "Primary School Teachers", ru: "Педагогические работники в начальном образовании"}
+  - {code: "2342", parent: "234", en: "Early Childhood Educators", ru: "Педагогические работники в дошкольном образовании"}
+  - {code: "235", parent: "23", en: "Other Teaching Professionals", ru: "Другие специалисты в области образования"}
+  - {code: "2351", parent: "235", en: "Education Methods Specialists", ru: "Специалисты по методике обучения"}
+  - {code: "2352", parent: "235", en: "Special Needs Teachers", ru: "Преподаватели, работающие с инвалидами или лицами с особыми возможностями здоровья"}
+  - {code: "2353", parent: "235", en: "Other Language Teachers", ru: "Преподаватели иностранных языков на курсах и частные"}
+  - {code: "2354", parent: "235", en: "Other Music Teachers", ru: "Преподаватели музыки в музыкальных школах и частные"}
+  - {code: "2355", parent: "235", en: "Other Arts Teachers", ru: "Преподаватели в области изобразительных и иных искусств"}
+  - {code: "2356", parent: "235", en: "Information Technology Trainers", ru: "Преподаватели по обучению компьютерной грамотности"}
+  - {code: "2359", parent: "235", en: "Teaching Professionals Not Elsewhere Classified", ru: "Специалисты в области образования, не входящие в другие группы"}
+  - {code: "24", parent: "2", en: "Business and Administration Professionals", ru: "Специалисты в сфере бизнеса и администрирования"}
+  - {code: "241", parent: "24", en: "Finance Professionals", ru: "Специалисты по финансовой деятельности"}
+  - {code: "2411", parent: "241", en: "Accountants", ru: "Бухгалтеры"}
+  - {code: "2412", parent: "241", en: "Financial and Investment Advisers", ru: "Консультанты по финансовым вопросам и инвестициям"}
+  - {code: "2413", parent: "241", en: "Financial Analysts", ru: "Финансовые аналитики"}
+  - {code: "242", parent: "24", en: "Administration Professionals", ru: "Специалисты в области администрирования"}
+  - {code: "2421", parent: "242", en: "Management and Organization Analysts", ru: "Аналитики систем управления и организации"}
+  - {code: "2422", parent: "242", en: "Policy Administration Professionals", ru: "Специалисты в области политики администрирования"}
+  - {code: "2423", parent: "242", en: "Personnel and Careers Professionals", ru: "Специалисты в области подбора и использования персонала"}
+  - {code: "2424", parent: "242", en: "Training and Staff Development Professionals", ru: "Специалисты в области подготовки и развития персонала"}
+  - {code: "243", parent: "24", en: "Sales, Marketing and Public Relations Professionals", ru: "Специалисты по сбыту и маркетингу продукции и услуг и связям с общественностью"}
+  - {code: "2431", parent: "243", en: "Advertising and Marketing Professionals", ru: "Специалисты по рекламе и маркетингу"}
+  - {code: "2432", parent: "243", en: "Public Relations Professionals", ru: "Специалисты по связям с общественностью"}
+  - {code: "2433", parent: "243", en: "Technical and Medical Sales Professionals (excluding ICT)", ru: "Специалисты по сбыту продукции (исключая информационно-коммуникационные технологии)"}
+  - {code: "2434", parent: "243", en: "Information and Communications Technology Sales Professionals", ru: "Специалисты по сбыту информационно-коммуникационных технологий (ИКТ)"}
+  - {code: "25", parent: "2", en: "Information and Communications Technology Professionals", ru: "Специалисты по информационно-коммуникационным технологиям (ИКТ)"}
+  - {code: "251", parent: "25", en: "Software and Applications Developers and Analysts", ru: "Разработчики и аналитики программного обеспечения и приложений"}
+  - {code: "2511", parent: "251", en: "Systems Analysts", ru: "Системные аналитики"}
+  - {code: "2512", parent: "251", en: "Software Developers", ru: "Разработчики программного обеспечения"}
+  - {code: "2513", parent: "251", en: "Web and Multimedia Developers", ru: "Разработчики Web и мультимедийных приложений"}
+  - {code: "2514", parent: "251", en: "Applications Programmers", ru: "Программисты приложений"}
+  - {code: "2519", parent: "251", en: "Software and Applications Developers and Analysts Not Elsewhere Classified", ru: "Разработчики и аналитики программного обеспечения и приложений, не входящие в другие группы"}
+  - {code: "252", parent: "25", en: "Database and Network Professionals", ru: "Специалисты по базам данных и сетям"}
+  - {code: "2521", parent: "252", en: "Database Designers and Administrators", ru: "Дизайнеры баз данных и администраторы"}
+  - {code: "2522", parent: "252", en: "Systems Aministrators", ru: "Системные администраторы"}
+  - {code: "2523", parent: "252", en: "Computer Network Professionals", ru: "Специалисты по компьютерным сетям"}
+  - {code: "2529", parent: "252", en: "Database and Network Professionals Not Elsewhere Classified", ru: "Специалисты по базам данных и сетям, не входящие в другие группы"}
+  - {code: "26", parent: "2", en: "Legal, Social and Cultural Professionals", ru: "Специалисты в области права, гуманитарных областей и культуры"}
+  - {code: "261", parent: "26", en: "Legal Professionals", ru: "Специалисты в области права"}
+  - {code: "2611", parent: "261", en: "Lawyers", ru: "Юристы"}
+  - {code: "2612", parent: "261", en: "Judges", ru: "Судьи"}
+  - {code: "2619", parent: "261", en: "Legal Professionals Not Elsewhere Classified", ru: "Специалисты в области права, не входящие в другие группы"}
+  - {code: "262", parent: "26", en: "Librarians, Archivists and Curators", ru: "Специалисты архивов, музеев и библиотек"}
+  - {code: "2621", parent: "262", en: "Archivists and Curators", ru: "Специалисты архивов и музеев"}
+  - {code: "2622", parent: "262", en: "Librarians and Related Information Professionals", ru: "Специалисты библиотек"}
+  - {code: "263", parent: "26", en: "Social and Religious Professionals", ru: "Специалисты гуманитарной сферы и религии"}
+  - {code: "2631", parent: "263", en: "Economists", ru: "Экономисты"}
+  - {code: "2632", parent: "263", en: "Sociologists, Anthropologists and Related Professionals", ru: "Социологи, антропологи и специалисты родственных занятий"}
+  - {code: "2633", parent: "263", en: "Philosophers, Historians and Political Scientists", ru: "Философы, историки и политологи"}
+  - {code: "2634", parent: "263", en: "Psychologists", ru: "Психологи"}
+  - {code: "2635", parent: "263", en: "Social Work and Counselling Professionals", ru: "Специалисты в области организации и ведения социальной работы"}
+  - {code: "2636", parent: "263", en: "Religious Professionals", ru: "Религиозные деятели"}
+  - {code: "264", parent: "26", en: "Authors, Journalists and Linguists", ru: "Писатели, журналисты и лингвисты"}
+  - {code: "2641", parent: "264", en: "Authors and Related Writers", ru: "Писатели, поэты и другие литераторы"}
+  - {code: "2642", parent: "264", en: "Journalists", ru: "Журналисты"}
+  - {code: "2643", parent: "264", en: "Translators, Interpreters and Other Linguists", ru: "Переводчики и другие лингвисты"}
+  - {code: "265", parent: "26", en: "Creative and Performing Artists", ru: "Художники и артисты"}
+  - {code: "2651", parent: "265", en: "Visual Artists", ru: "Художники"}
+  - {code: "2652", parent: "265", en: "Musicians, Singers and Composers", ru: "Музыканты, певцы и композиторы"}
+  - {code: "2653", parent: "265", en: "Dancers and Choreographers", ru: "Танцоры и хореографы"}
+  - {code: "2654", parent: "265", en: "Film, Stage and Related Directors and Producers", ru: "Режиссеры кино, театра и родственные им деятели искусства и продюсеры"}
+  - {code: "2655", parent: "265", en: "Actors", ru: "Актеры"}
+  - {code: "2656", parent: "265", en: "Announcers on Radio, Television and Other Media", ru: "Дикторы радио, телевидения и других средств массовой информации"}
+  - {code: "2659", parent: "265", en: "Creative and Performing Artists Not Elsewhere Classified", ru: "Деятели искусств, не входящие в другие группы"}
+  - {code: "3", en: "Technicians and Associate Professionals", ru: "Специалисты среднего уровня квалификации"}
+  - {code: "31", parent: "3", en: "Science and Engineering Associate Professionals", ru: "Специалисты-техники в области науки и техники"}
+  - {code: "311", parent: "31", en: "Physical and Engineering Science Technicians", ru: "Техники в области физических и технических наук"}
+  - {code: "3111", parent: "311", en: "Chemical and Physical Science Technicians", ru: "Техники в области химических и физических наук"}
+  - {code: "3112", parent: "311", en: "Civil Engineering Technicians", ru: "Техники по гражданскому строительству"}
+  - {code: "3113", parent: "311", en: "Electrical Engineering Technicians", ru: "Техники-электрики"}
+  - {code: "3114", parent: "311", en: "Electronics Engineering Technicians", ru: "Техники-электроники"}
+  - {code: "3115", parent: "311", en: "Mechanical Engineering Technicians", ru: "Техники-механики"}
+  - {code: "3116", parent: "311", en: "Chemical Engineering Technicians", ru: "Техники в химическом производстве"}
+  - {code: "3117", parent: "311", en: "Mining and metallurgical technicians", ru: "Техники в добывающей промышленности и металлургии"}
+  - {code: "3118", parent: "311", en: "Draughtspersons", ru: "Чертежники"}
+  - {code: "3119", parent: "311", en: "Physical and Engineering Science Technicians Not Elsewhere Classified", ru: "Техники в области физических и технических наук, не входящие в другие группы"}
+  - {code: "312", parent: "31", en: "Mining, Manufacturing and Construction Supervisors", ru: "Мастера (бригадиры) на производстве и в строительстве"}
+  - {code: "3121", parent: "312", en: "Mining Supervisors", ru: "Мастера (бригадиры) в добывающей промышленности"}
+  - {code: "3122", parent: "312", en: "Manufacturing Supervisors", ru: "Мастера (бригадиры) в обрабатывающей промышленности"}
+  - {code: "3123", parent: "312", en: "Construction Supervisors", ru: "Мастера (бригадиры) в строительстве"}
+  - {code: "313", parent: "31", en: "Process Control Technicians", ru: "Техники (операторы) по управлению технологическими процессами"}
+  - {code: "3131", parent: "313", en: "Power Production Plant Operators", ru: "Операторы установок по выработке электроэнергии"}
+  - {code: "3132", parent: "313", en: "Incinerator and Water Treatment Plant Operators", ru: "Операторы мусоросжигательных печей, очистных сооружений и аналогичного оборудования"}
+  - {code: "3133", parent: "313", en: "Chemical Processing Plant Controllers", ru: "Операторы по управлению технологическими процессами в химическом производстве"}
+  - {code: "3134", parent: "313", en: "Petroleum and Natural Gas Refining Plant Operators", ru: "Операторы нефте- и газоочистных и перерабатывающих установок"}
+  - {code: "3135", parent: "313", en: "Metal Production Process Controllers", ru: "Операторы технологических процессов производства металла"}
+  - {code: "3139", parent: "313", en: "Process Control Technicians Not Elsewhere Classified", ru: "Техники (операторы) по управлению технологическими процессами, не входящие в другие группы"}
+  - {code: "314", parent: "31", en: "Life Science Technicians and Related Associate Professionals", ru: "Средний специальный персонал в биологии, сельском и лесном хозяйстве"}
+  - {code: "3141", parent: "314", en: "Life Science Technicians (excluding Medical)", ru: "Специалисты-техники в области биологических исследований (за исключением среднего медицинского персонала)"}
+  - {code: "3142", parent: "314", en: "Agricultural Technicians", ru: "Средний специальный персонал в сельском хозяйстве"}
+  - {code: "3143", parent: "314", en: "Forestry Technicians", ru: "Специалисты-техники по лесному хозяйству и лесозаготовительному производству"}
+  - {code: "315", parent: "31", en: "Ship and Aircraft Controllers and Technicians", ru: "Специалисты-техники по управлению и эксплуатации водных и воздушных судов"}
+  - {code: "3151", parent: "315", en: "Ships' Engineers", ru: "Судовые механики"}
+  - {code: "3152", parent: "315", en: "Ships' Deck Officers and Pilots", ru: "Капитаны судов и лоцманы"}
+  - {code: "3153", parent: "315", en: "Aircraft Pilots and Related Associate Professionals", ru: "Пилоты воздушных судов и специалисты родственных занятий"}
+  - {code: "3154", parent: "315", en: "Air Traffic Controllers", ru: "Авиационные диспетчеры"}
+  - {code: "3155", parent: "315", en: "Air Traffic Safety Electronics Technicians", ru: "Техники-электроники по системам безопасности полетов"}
+  - {code: "32", parent: "3", en: "Health Associate Professionals", ru: "Средний медицинский персонал здравоохранения"}
+  - {code: "321", parent: "32", en: "Medical and Pharmaceutical Technicians", ru: "Фельдшеры, техники по обслуживанию медицинского оборудования и фармацевты"}
+  - {code: "3211", parent: "321", en: "Medical Imaging and Therapeutic Equipment Technicians", ru: "Техники по обслуживанию медицинского оборудования"}
+  - {code: "3212", parent: "321", en: "Medical and Pathology Laboratory Technicians", ru: "Фельдшеры-лаборанты медицинских и патологоанатомических лабораторий"}
+  - {code: "3213", parent: "321", en: "Pharmaceutical Technicians and Assistants", ru: "Фармацевты"}
+  - {code: "3214", parent: "321", en: "Medical and Dental Prosthetic Technicians", ru: "Зубные техники и техники-протезисты"}
+  - {code: "322", parent: "32", en: "Nursing and Midwifery Associate Professionals", ru: "Средний медицинский персонал по уходу и акушерству"}
+  - {code: "3221", parent: "322", en: "Nursing Associate Professionals", ru: "Средний медицинский персонал по уходу"}
+  - {code: "3222", parent: "322", en: "Midwifery Associate Professionals", ru: "Средний медицинский персонал по акушерству"}
+  - {code: "323", parent: "32", en: "Traditional and Complementary Medicine Associate Professionals", ru: "Лекари народной медицины и целители"}
+  - {code: "3230", parent: "323", en: "Traditional and Complementary Medicine Associate Professionals", ru: "Лекари народной медицины и целители"}
+  - {code: "324", parent: "32", en: "Veterinary Technicians and Assistants", ru: "Ветеринарные фельдшеры"}
+  - {code: "3240", parent: "324", en: "Veterinary Technicians and Assistants", ru: "Ветеринарные фельдшеры"}
+  - {code: "325", parent: "32", en: "Other Health Associate Professionals", ru: "Прочий средний медицинский персонал здравоохранения"}
+  - {code: "3251", parent: "325", en: "Dental Assistants and Therapists", ru: "Зубные врачи"}
+  - {code: "3252", parent: "325", en: "Medical Records and Health Information Technicians", ru: "Медицинские регистраторы"}
+  - {code: "3253", parent: "325", en: "Community Health Workers", ru: "Работники общественного здоровья"}
+  - {code: "3254", parent: "325", en: "Dispensing Opticians", ru: "Медицинские оптики-оптометристы"}
+  - {code: "3255", parent: "325", en: "Physiotherapy Technicians and Assistants", ru: "Фельдшеры-физиотерапевты и другие физиотерапевты среднего уровня квалификации"}
+  - {code: "3256", parent: "325", en: "Medical Assistants", ru: "Помощники (ассистенты) врачей"}
+  - {code: "3257", parent: "325", en: "Environmental and Occupational Health Inspectors and Associates", ru: "Инспекторы и другой средний медицинский персонал по охране труда и окружающей среды"}
+  - {code: "3258", parent: "325", en: "Ambulance Workers", ru: "Средний медицинский персонал скорой помощи"}
+  - {code: "3259", parent: "325", en: "Health Associate Professionals Not Elsewhere Classified", ru: "Средний медицинский персонал здравоохранения, не входящий в другие группы"}
+  - {code: "33", parent: "3", en: "Business and Administration Associate Professionals", ru: "Средний специальный персонал по экономической и административной деятельности"}
+  - {code: "331", parent: "33", en: "Financial and Mathematical Associate Professionals", ru: "Средний специальный персонал в сфере финансовой деятельности, учета и обработки числовой информации"}
+  - {code: "3311", parent: "331", en: "Securities and Finance Dealers and Brokers", ru: "Дилеры и брокеры по продаже ценных бумаг и финансовых документов"}
+  - {code: "3312", parent: "331", en: "Credit and Loans Officers", ru: "Кредитные агенты"}
+  - {code: "3313", parent: "331", en: "Accounting Associate Professionals", ru: "Помощники бухгалтеров"}
+  - {code: "3314", parent: "331", en: "Statistical, Mathematical and Related Associate Professionals", ru: "Техники-статистики и персонал родственных занятий, связанных с проведением математических расчетов и вычислений"}
+  - {code: "3315", parent: "331", okz: ["2414"], en: "Valuers and Loss Assessors", ru: "Оценщики и эксперты по оценке ущерба"}
+  - {code: "332", parent: "33", en: "Sales and Purchasing Agents and Brokers", ru: "Агенты по закупкам и продажам и торговые брокеры"}
+  - {code: "3321", parent: "332", en: "Insurance Representatives", ru: "Страховые агенты"}
+  - {code: "3322", parent: "332", en: "Commercial Sales Representatives", ru: "Агенты по коммерческим продажам"}
+  - {code: "3323", parent: "332", en: "Buyers", ru: "Закупщики"}
+  - {code: "3324", parent: "332", en: "Trade Brokers", ru: "Торговые брокеры"}
+  - {code: "333", parent: "33", en: "Business Services Agents", ru: "Агенты по коммерческим услугам"}
+  - {code: "3331", parent: "333", en: "Clearing and Forwarding Aents", ru: "Агенты по таможенной очистке и сопровождению грузов и товаров"}
+  - {code: "3332", parent: "333", en: "Conference and Event Planners", ru: "Организаторы конференций и других мероприятий"}
+  - {code: "3333", parent: "333", en: "Employment agents and contractors", ru: "Агенты по трудовым договорам и найму"}
+  - {code: "3334", parent: "333", en: "Real Estate Agents and Property Managers", ru: "Агенты по операциям с недвижимостью и другой собственностью"}
+  - {code: "3339", parent: "333", en: "Business Services Agents Not Elsewhere Classified", ru: "Агенты по коммерческим услугам, не входящие в другие группы"}
+  - {code: "334", parent: "33", en: "Administrative and Specialized Secretaries", ru: "Средний персонал, занятый в административно-управленческой деятельности"}
+  - {code: "3341", parent: "334", en: "Office Supervisors", ru: "Офис-менеджеры"}
+  - {code: "3342", parent: "334", en: "Legal Secretaries", ru: "Средний юридический персонал"}
+  - {code: "3343", parent: "334", en: "Administrative and Executive Secretaries", ru: "Административный и иной исполнительный среднетехнический персонал"}
+  - {code: "3344", parent: "334", en: "Medical Secretaries", ru: "Медицинские статистики"}
+  - {code: "335", parent: "33", en: "Government Regulatory  Associate Professionals", ru: "Среднетехнический персонал на государственной службе"}
+  - {code: "3351", parent: "335", en: "Customs and Border Inspectors", ru: "Таможенные и пограничные инспекторы"}
+  - {code: "3352", parent: "335", en: "Government Tax and Excise Officials", ru: "Государственные служащие по налогам и акцизным сборам"}
+  - {code: "3353", parent: "335", en: "Government Social Benefits Officials", ru: "Государственные служащие по социальному и пенсионному обеспечению"}
+  - {code: "3354", parent: "335", en: "Government Licensing Officials", ru: "Государственные служащие по лицензиям"}
+  - {code: "3355", parent: "335", en: "Police Inspectors and Detectives", ru: "Инспекторы полиции и детективы"}
+  - {code: "3359", parent: "335", en: "Government Regulatory AssociatePprofessionals Not Elsewhere Classified", ru: "Среднетехнический персонал на государственной службе, не входящий в другие группы"}
+  - {code: "34", parent: "3", en: "Legal, Social, Cultural and Related Associate Professionals", ru: "Средний специальный персонал в области правовой, социальной работы, культуры, спорта и родственных занятий"}
+  - {code: "341", parent: "34", en: "Legal, Social and Religious Associate Professionals", ru: "Средний специальный персонал по юридическим, социальным услугам и религии"}
+  - {code: "3411", parent: "341", en: "Legal and Related Associate Professionals", ru: "Средний юридический персонал в судебной, адвокатской и нотариальной деятельности"}
+  - {code: "3412", parent: "341", en: "Social Work Associate Professionals", ru: "Социальные работники"}
+  - {code: "3413", parent: "341", en: "Religious Associate Professionals", ru: "Служители церкви, не имеющие духовного сана"}
+  - {code: "342", parent: "34", en: "Sports and Fitness Workers", ru: "Работники спорта и фитнес-клубов"}
+  - {code: "3421", parent: "342", en: "Athletes and Sports Players", ru: "Спортсмены (спортсмены высокого класса)"}
+  - {code: "3422", parent: "342", en: "Sports Coaches, Instructors and Officials", ru: "Спортивные служащие"}
+  - {code: "3423", parent: "342", en: "Fitness and Recreation Instructors and Programme Leaders", ru: "Инструкторы фитнес-клубов, спортивных зон отдыха и организаторы спортивных программ"}
+  - {code: "343", parent: "34", en: "Artistic, Cultural and Culinary Associate Professionals", ru: "Средний персонал культуры и кулинарного искусства"}
+  - {code: "3431", parent: "343", en: "Photographers", ru: "Фотографы (художественные)"}
+  - {code: "3432", parent: "343", en: "Interior Designers and Decorators", ru: "Художники-декораторы и оформители"}
+  - {code: "3433", parent: "343", en: "Gallery, Museum and Library Technicians", ru: "Средний специальный персонал художественных галерей, музеев и библиотек"}
+  - {code: "3434", parent: "343", en: "Chefs", ru: "Шеф-повара"}
+  - {code: "3435", parent: "343", okz: ["3439"], en: "Other Artistic and Cultural Associate Professionals", ru: "Прочий средний персонал в области искусства и культуры"}
+  - {code: "35", parent: "3", en: "Information and Communications Technicians", ru: "Специалисты-техники в области информационно-коммуникационных технологий (ИКТ)"}
+  - {code: "351", parent: "35", en: "Information and Communications Technology Operations and User Support Technicians", ru: "Специалисты-техники по эксплуатации ИКТ и по поддержке пользователей ИКТ"}
+  - {code: "3511", parent: "351", en: "Information and Communications Technology Operations Technicians", ru: "Специалисты-техники по эксплуатации ИКТ"}
+  - {code: "3512", parent: "351", en: "Information and Communications Technology User Support Technicians", ru: "Специалисты-техники по поддержке пользователей ИКТ"}
+  - {code: "3513", parent: "351", en: "Computer Network and Systems Technicians", ru: "Специалисты-техники по компьютерным сетям и системам"}
+  - {code: "3514", parent: "351", en: "Web Technicians", ru: "Специалисты-техники по Web"}
+  - {code: "352", parent: "35", en: "Telecommunications and Broadcasting Technicians", ru: "Специалисты-техники по телекоммуникациям и радиовещанию"}
+  - {code: "3521", parent: "352", en: "Broadcasting and Audio-visual Technicians", ru: "Специалисты-техники по радио- и телевещанию"}
+  - {code: "3522", parent: "352", en: "Telecommunications Engineering Technicians", ru: "Специалисты-техники по телекоммуникационному оборудованию"}
+  - {code: "4", en: "Clerical Support Workers", ru: "Служащие, занятые подготовкой и оформлением документации, учетом и обслуживанием"}
+  - {code: "41", parent: "4", en: "General and Keyboard Clerks", ru: "Служащие общего профиля и обслуживающие офисную технику"}
+  - {code: "411", parent: "41", en: "General Office Clerks", ru: "Офисные служащие общего профиля"}
+  - {code: "4110", parent: "411", en: "General Office Clerks", ru: "Офисные служащие общего профиля"}
+  - {code: "412", parent: "41", en: "Secretaries (general)", ru: "Секретари (общего профиля)"}
+  - {code: "4120", parent: "412", en: "Secretaries (general)", ru: "Секретари (общего профиля)"}
+  - {code: "413", parent: "41", en: "Keyboard Operators", ru: "Операторы клавишных машин"}
+  - {code: "4131", parent: "413", en: "Typists and Word Processing Operators", ru: "Машинистки и операторы оборудования по редактированию текстов"}
+  - {code: "4132", parent: "413", en: "Data Entry Clerks", ru: "Служащие по введению данных"}
+  - {code: "42", parent: "4", en: "Customer Services Clerks", ru: "Служащие сферы обслуживания населения"}
+  - {code: "421", parent: "42", en: "Tellers, Money Collectors and Related Clerks", ru: "Кассиры и работники других родственных занятий"}
+  - {code: "4211", parent: "421", en: "Bank Tellers and Related Clerks", ru: "Кассиры банков и работники других родственных занятий"}
+  - {code: "4212", parent: "421", en: "Bookmakers, Croupiers and Related Gaming Workers", ru: "Букмекеры, крупье и работники родственных занятий в сфере азартных игр"}
+  - {code: "4213", parent: "421", en: "Pawnbrokers and Money-lenders", ru: "Агенты по залогу вещей и выдаче денежных сумм в долг"}
+  - {code: "4214", parent: "421", en: "Debt Collectors and Related Workers", ru: "Служащие коллекторских фирм и работники родственных занятий по сбору задолженностей и платежей"}
+  - {code: "422", parent: "42", en: "Client Information Workers", ru: "Служащие по информированию клиентов"}
+  - {code: "4221", parent: "422", en: "Travel Consultants and Clerks", ru: "Служащие бюро путешествий"}
+  - {code: "4222", parent: "422", en: "Contact Centre Information Clerks", ru: "Служащие контактных информационных центров"}
+  - {code: "4223", parent: "422", en: "Telephone Switchboard Operators", ru: "Телефонисты"}
+  - {code: "4224", parent: "422", en: "Hotel Receptionists", ru: "Служащие, встречающие и регистрирующие клиентов в отелях (гостиницах)"}
+  - {code: "4225", parent: "422", en: "Inquiry Clerks", ru: "Служащие по проведению опросов потребителей"}
+  - {code: "4226", parent: "422", en: "Receptionists (general)", ru: "Служащие в приемной (общего профиля)"}
+  - {code: "4227", parent: "422", en: "Survey and Market Research Interviewers", ru: "Служащие по проведению социологических опросов и изучению конъюнктуры рынка"}
+  - {code: "4229", parent: "422", en: "Client Information Workers Not Elsewhere Classified", ru: "Служащие по информированию клиентов, не входящие в другие группы"}
+  - {code: "43", parent: "4", en: "Numerical and Material Recording Clerks", ru: "Служащие в сфере обработки числовой информации и учета материальных ценностей"}
+  - {code: "431", parent: "43", en: "Numerical Clerks", ru: "Служащие, обрабатывающие числовую информацию"}
+  - {code: "4311", parent: "431", en: "Accounting and Bookkeeping Clerks", ru: "Служащие по бухгалтерским операциям и учету"}
+  - {code: "4312", parent: "431", en: "Statistical, Finance and Insurance Clerks", ru: "Служащие по обработке статистической, финансовой и страховой информации и ведению расчетов"}
+  - {code: "4313", parent: "431", en: "Payroll Clerks", ru: "Служащие по учету рабочего времени и расчету заработной платы"}
+  - {code: "432", parent: "43", en: "Material Recording and Transport Clerks", ru: "Служащие, занятые учетом материалов и транспортных перевозок"}
+  - {code: "4321", parent: "432", en: "Stock Clerks", ru: "Служащие, занятые учетом, приемом и выдачей товаров на складе"}
+  - {code: "4322", parent: "432", en: "Production Clerks", ru: "Служащие, занятые диспетчерской подготовкой производства"}
+  - {code: "4323", parent: "432", en: "Transport Clerks", ru: "Служащие по транспортным перевозкам"}
+  - {code: "44", parent: "4", en: "Other Clerical Support Workers", ru: "Другие офисные служащие"}
+  - {code: "441", parent: "44", en: "Other Clerical Support Workers", ru: "Другие офисные служащие"}
+  - {code: "4411", parent: "441", en: "Library Clerks", ru: "Служащие библиотек"}
+  - {code: "4412", parent: "441", en: "Mail Carriers and Sorting Clerks", ru: "Разносчики и сортировщики почты"}
+  - {code: "4413", parent: "441", en: "Coding, Proofreading and Related Clerks", ru: "Кодировщики, корректоры и другие родственные служащие"}
+  - {code: "4414", parent: "441", en: "Scribes and Related Workers", ru: "Писцы и родственные занятия"}
+  - {code: "4415", parent: "441", en: "Filing and Copying Clerks", ru: "Регистраторы и копировщики"}
+  - {code: "4416", parent: "441", en: "Personnel Clerks", ru: "Служащие по ведению кадровой документации"}
+  - {code: "4419", parent: "441", en: "Clerical Support Workers Not Elsewhere Classified", ru: "Офисные служащие, не входящие в другие группы"}
+  - {code: "5", en: "Service and Sales Workers", ru: "Работники сферы обслуживания и торговли, охраны граждан и собственности"}
+  - {code: "51", parent: "5", en: "Personal Service Workers", ru: "Работники сферы индивидуальных услуг"}
+  - {code: "511", parent: "51", en: "Travel Attendants, Conductors and Guides", ru: "Обслуживающий персонал в путешествиях, на общественном транспорте и гиды"}
+  - {code: "5111", parent: "511", en: "Travel Attendants and Travel Stewards", ru: "Проводники железнодорожного вагона, бортпроводники, стюарды"}
+  - {code: "5112", parent: "511", en: "Transport Conductors", ru: "Кондукторы общественного транспорта"}
+  - {code: "5113", parent: "511", en: "Travel Guides", ru: "Гиды"}
+  - {code: "512", parent: "51", en: "Cooks", ru: "Повара"}
+  - {code: "5120", parent: "512", en: "Cooks", ru: "Повара"}
+  - {code: "513", parent: "51", en: "Waiters and Bartenders", ru: "Официанты и буфетчики"}
+  - {code: "5131", parent: "513", en: "Waiters", ru: "Официанты"}
+  - {code: "5132", parent: "513", en: "Bartenders", ru: "Буфетчики (бармены)"}
+  - {code: "514", parent: "51", en: "Hairdressers, Beauticians and Related Workers", ru: "Парикмахеры, косметологи и работники родственных занятий"}
+  - {code: "5141", parent: "514", en: "Hairdressers", ru: "Парикмахеры"}
+  - {code: "5142", parent: "514", en: "Beauticians and Related Workers", ru: "Косметологи и работники родственных занятий"}
+  - {code: "515", parent: "51", en: "Building and Housekeeping Supervisors", ru: "Персонал хозяйственного и коммунального обслуживания"}
+  - {code: "5151", parent: "515", en: "Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishments", ru: "Бригадиры уборщиков и помощники по хозяйству в отелях (гостиницах), офисах и других учреждениях"}
+  - {code: "5152", parent: "515", en: "Domestic Housekeepers", ru: "Экономки"}
+  - {code: "5153", parent: "515", en: "Building Caretakers", ru: "Смотрители зданий и персонал родственных занятий"}
+  - {code: "516", parent: "51", en: "Other Personal Services Workers", ru: "Другие работники, оказывающие индивидуальные услуги"}
+  - {code: "5161", parent: "516", en: "Astrologers, Fortune-tellers and Related Workers", ru: "Астрологи, гадалки и родственные занятия"}
+  - {code: "5162", parent: "516", en: "Companions and Valets", ru: "Компаньоны и камердинеры"}
+  - {code: "5163", parent: "516", en: "Undertakers and Embalmers", ru: "Работники ритуальных услуг"}
+  - {code: "5164", parent: "516", en: "Pet Groomers and Animal Care Workers", ru: "Грумеры и другие работники, ухаживающие за животными"}
+  - {code: "5165", parent: "516", en: "Driving Instructors", ru: "Инструкторы по вождению"}
+  - {code: "5169", parent: "516", en: "Personal Services Workers Not Elsewhere Classified", ru: "Работники, оказывающие индивидуальные услуги, не входящие в другие группы"}
+  - {code: "52", parent: "5", en: "Sales Workers", ru: "Продавцы"}
+  - {code: "521", parent: "52", en: "Street and Market Salespersons", ru: "Уличные торговцы и продавцы на рынках"}
+  - {code: "5211", parent: "521", en: "Stall and Market Salespersons", ru: "Продавцы палаток и рынков"}
+  - {code: "5212", parent: "521", en: "Street Food Salespersons", ru: "Уличные торговцы продовольственными товарами"}
+  - {code: "522", parent: "52", en: "Shop Aalespersons", ru: "Продавцы магазинов"}
+  - {code: "5221", parent: "522", en: "Shopkeepers", ru: "Продавцы в киосках и ларьках"}
+  - {code: "5222", parent: "522", en: "Shop Supervisors", ru: "Бригадиры в магазинах"}
+  - {code: "5223", parent: "522", en: "Shop Sales Assistants", ru: "Продавцы и помощники продавцов магазинов"}
+  - {code: "523", parent: "52", en: "Cashiers and Ticket Clerks", ru: "Кассиры, включая кассиров билетных касс"}
+  - {code: "5230", parent: "523", en: "Cashiers and Ticket Clerks", ru: "Кассиры, включая кассиров билетных касс"}
+  - {code: "524", parent: "52", en: "Other Sales Workers", ru: "Прочие работники сферы торговли"}
+  - {code: "5241", parent: "524", en: "Fashion and Other Models", ru: "Манекенщики и другие живые модели"}
+  - {code: "5242", parent: "524", en: "Sales Demonstrators", ru: "Демонстраторы товаров"}
+  - {code: "5243", parent: "524", en: "Door-to-door Salespersons", ru: "Торговцы, предлагающие покупателям товары по месту жительства"}
+  - {code: "5244", parent: "524", en: "Contact Centre Salespersons", ru: "Продавцы контактных центров"}
+  - {code: "5245", parent: "524", en: "Service Station Attendants", ru: "Служащие на станциях обслуживания"}
+  - {code: "5246", parent: "524", en: "Food Service Counter Attendants", ru: "Работники прилавка, обслуживающие посетителей мест общественного питания"}
+  - {code: "5249", parent: "524", en: "Sales Workers Not Elsewhere Classified", ru: "Работники сферы торговли, не входящие в другие группы"}
+  - {code: "53", parent: "5", en: "Personal Care Workers", ru: "Работники, оказывающие услуги по индивидуальному уходу"}
+  - {code: "531", parent: "53", en: "Child Care Workers and Teachers' Aides", ru: "Работники по уходу за детьми и помощники учителей"}
+  - {code: "5311", parent: "531", en: "Child Care Workers", ru: "Работники по уходу за детьми"}
+  - {code: "5312", parent: "531", en: "Teachers' Aides", ru: "Помощники учителей"}
+  - {code: "532", parent: "53", en: "Personal Care Workers in Health Services", ru: "Работники, оказывающие индивидуальные услуги по уходу за больными"}
+  - {code: "5321", parent: "532", en: "Health Care Assistants", ru: "Помощники по уходу за больными"}
+  - {code: "5322", parent: "532", en: "Home-based Personal Care Workers", ru: "Работники, оказывающие индивидуальные услуги по уходу за больными на дому"}
+  - {code: "5329", parent: "532", en: "Personal Care Workers in Health Services Not Elsewhere Classified", ru: "Работники, оказывающие индивидуальные услуги по уходу за больными, не входящие в другие группы"}
+  - {code: "54", parent: "5", en: "Protective Services Workers", ru: "Работники служб, осуществляющих охрану граждан и собственности"}
+  - {code: "541", parent: "54", en: "Protective Services Workers", ru: "Работники служб, осуществляющих охрану граждан и собственности"}
+  - {code: "5411", parent: "541", en: "Fire Fighters", ru: "Пожарные"}
+  - {code: "5412", parent: "541", en: "Police Officers", ru: "Полицейские"}
+  - {code: "5413", parent: "541", en: "Prison Guards", ru: "Тюремные охранники"}
+  - {code: "5414", parent: "541", en: "Security Guards", ru: "Охранники"}
+  - {code: "5419", parent: "541", en: "Protective Services Workers Not Elsewhere Classified", ru: "Работники служб, осуществляющих охрану граждан и собственности, не входящие в другие группы"}
+  - {code: "6", en: "Skilled Agricultural, Forestry and Fishery Workers", ru: "Квалифицированные работники сельского и лесного хозяйства, рыбоводства и рыболовства"}
+  - {code: "61", parent: "6", en: "Market-oriented Skilled Agricultural Workers", ru: "Квалифицированные работники сельского хозяйства, производящие товарную продукцию"}
+  - {code: "611", parent: "61", en: "Market Gardeners and Crop Growers", ru: "Товарные производители огородных, плодовых и полевых культур"}
+  - {code: "6111", parent: "611", en: "Field Crop and Vegetable Growers", ru: "Полеводы и овощеводы"}
+  - {code: "6112", parent: "611", en: "Tree and Shrub Crop Growers", ru: "Производители плодово-ягодной продукции"}
+  - {code: "6113", parent: "611", en: "Gardeners, Horticultural and Nursery Growers", ru: "Садовники, садоводы и работники питомников по выращиванию посадочного материала"}
+  - {code: "6114", parent: "611", en: "Mixed Crop Growers", ru: "Производители смешанной растениеводческой продукции"}
+  - {code: "612", parent: "61", en: "Animal Producers", ru: "Товарные производители продукции животноводства"}
+  - {code: "6121", parent: "612", en: "Livestock and Dairy Producers", ru: "Производители мясной и молочной продукции"}
+  - {code: "6122", parent: "612", en: "Poultry Producers", ru: "Птицеводы"}
+  - {code: "6123", parent: "612", en: "Apiarists and Sericulturists", ru: "Пчеловоды и шелководы"}
+  - {code: "6129", parent: "612", en: "Animal Producers Not Elsewhere Classified", ru: "Товарные производители продукции животноводства, не входящие в другие группы"}
+  - {code: "613", parent: "61", en: "Mixed Crop and Animal Producers", ru: "Товарные производители смешанной растениеводческой и животноводческой продукции"}
+  - {code: "6130", parent: "613", en: "Mixed Crop and Animal Producers", ru: "Товарные производители смешанной растениеводческой и животноводческой продукции"}
+  - {code: "62", parent: "6", en: "Market-Oriented Skilled Forestry, Fishery and Hunting Workers", ru: "Товарные производители лесной и рыбной продукции и охотники"}
+  - {code: "621", parent: "62", en: "Forestry and Related Workers", ru: "Лесоводы и работники родственных занятий"}
+  - {code: "6210", parent: "621", en: "Forestry and Related Workers", ru: "Лесоводы и работники родственных занятий"}
+  - {code: "622", parent: "62", en: "Fishery Workers, Hunters and Trappers", ru: "Работники рыбоводства и рыболовства, охотники-стрелки и охотники-трапперы (капканщики)"}
+  - {code: "6221", parent: "622", en: "Aquaculture Workers", ru: "Рыбоводы и работники родственных занятий (мариводы)"}
+  - {code: "6222", parent: "622", en: "Inland and Coastal Waters Fishery Workers", ru: "Работники рыболовства во внутренних водоемах и прибрежных водах"}
+  - {code: "6223", parent: "622", en: "Deep-sea Fishery Workers", ru: "Работники рыболовства в глубоководной зоне"}
+  - {code: "6224", parent: "622", en: "Hunters and Trappers", ru: "Охотники-стрелки и охотники-трапперы (капканщики)"}
+  - {code: "63", parent: "6", en: "Subsistence Farmers, Fishers, Hunters and Gatherers", ru: "Квалифицированные работники сельского хозяйства, рыболовства, охотники и сборщики урожая, производящие продукцию для личного потребления"}
+  - {code: "631", parent: "63", en: "Subsistence Crop Farmers", ru: "Квалифицированные работники сельского хозяйства, рыболовства, охотники и сборщики урожая, производящие продукцию для личного потребления"}
+  - {code: "6310", parent: "631", en: "Subsistence Crop Farmers", ru: "Квалифицированные работники сельского хозяйства, рыболовства, охотники и сборщики урожая, производящие продукцию для личного потребления"}
+  - {code: "632", parent: "63", en: "Subsistence Livestock Farmers", ru: "Животноводы, ведущие натуральное хозяйство"}
+  - {code: "6320", parent: "632", en: "Subsistence Livestock Farmers", ru: "Животноводы, ведущие натуральное хозяйство"}
+  - {code: "633", parent: "63", en: "Subsistence Mixed Crop and Livestock Farmers", ru: "Растениеводы и животноводы, ведущие натуральное хозяйство"}
+  - {code: "6330", parent: "633", en: "Subsistence Mixed Crop and Livestock Farmers", ru: "Растениеводы и животноводы, ведущие натуральное хозяйство"}
+  - {code: "634", parent: "63", en: "Subsistence Fishers, Hunters, Trappers and Gatherers", ru: "Рыбаки, охотники, звероловы и собиратели, ведущие натуральное хозяйство"}
+  - {code: "6340", parent: "634", en: "Subsistence Fishers, Hunters, Trappers and Gatherers", ru: "Рыбаки, охотники, звероловы и собиратели, ведущие натуральное хозяйство"}
+  - {code: "7", en: "Craft and Related Trades Workers", ru: "Квалифицированные рабочие промышленности, строительства, транспорта и рабочие родственных занятий"}
+  - {code: "71", parent: "7", en: "Building and Related Trades Workers (excluding Electricians)", ru: "Рабочие, занятые в строительстве, и рабочие родственных занятий (за исключением электриков)"}
+  - {code: "711", parent: "71", en: "Building Frame and Related Trades Workers", ru: "Рабочие строительных и родственных занятий"}
+  - {code: "7111", parent: "711", en: "House Builders", ru: "Строители зданий"}
+  - {code: "7112", parent: "711", en: "Bricklayers and Related Workers", ru: "Каменщики (по кирпичу и камню) и рабочие родственных занятий"}
+  - {code: "7113", parent: "711", en: "Stonemasons, Stone Cutters, Splitters and Carvers", ru: "Камнетесы и обработчики камня"}
+  - {code: "7114", parent: "711", en: "Concrete Placers, Concrete Finishers and Related Workers", ru: "Бетоноукладчики, бетоноотделочники и рабочие родственных занятий"}
+  - {code: "7115", parent: "711", en: "Carpenters and Joiners", ru: "Плотники и столяры"}
+  - {code: "7119", parent: "711", en: "Building Frame and Related Trades Workers Not Elsewhere Classified", ru: "Строители и рабочие родственных занятий, не входящие в другие группы"}
+  - {code: "712", parent: "71", en: "Building Finishers and Related Trades Workers", ru: "Рабочие-отделочники и рабочие родственных занятий"}
+  - {code: "7121", parent: "712", en: "Roofers", ru: "Кровельщики"}
+  - {code: "7122", parent: "712", en: "Floor Layers and Tile Setters", ru: "Настильщики полов и плиточники"}
+  - {code: "7123", parent: "712", en: "Plasterers", ru: "Штукатуры"}
+  - {code: "7124", parent: "712", en: "Insulation Workers", ru: "Укладчики тепло- и акустической изоляции"}
+  - {code: "7125", parent: "712", en: "Glaziers", ru: "Стекольщики"}
+  - {code: "7126", parent: "712", en: "Plumbers and Pipe Fitters", ru: "Слесари-сантехники и слесари-трубопроводчики"}
+  - {code: "7127", parent: "712", en: "Air Conditioning and Refrigeration Mechanics", ru: "Механики кондиционеров и холодильных установок"}
+  - {code: "713", parent: "71", en: "Painters, Building Structure Cleaners and Related Trades Workers", ru: "Маляры, рабочие по очистке поверхностей зданий и сооружений и родственных занятий"}
+  - {code: "7131", parent: "713", en: "Painters and Related Workers", ru: "Маляры и рабочие родственных занятий"}
+  - {code: "7132", parent: "713", en: "Spray Painters and Varnishers", ru: "Лакировщики и покрасчики"}
+  - {code: "7133", parent: "713", en: "Building Structure Cleaners", ru: "Рабочие по очистке поверхностей зданий и сооружений"}
+  - {code: "72", parent: "7", en: "Metal, Machinery and Related Trades Workers", ru: "Рабочие, занятые в металлообрабатывающем и машиностроительном производстве, механики и ремонтники"}
+  - {code: "721", parent: "72", en: "Sheet and Structural Metal Workers, Moulders and Welders, and Related Workers", ru: "Формовщики, сварщики, вальцовщики, подготовители конструкционного металла и рабочие родственных занятий"}
+  - {code: "7211", parent: "721", en: "Metal Moulders and Coremakers", ru: "Формовщики и стерженщики"}
+  - {code: "7212", parent: "721", en: "Welders and Flame Cutters", ru: "Сварщики и газорезчики"}
+  - {code: "7213", parent: "721", en: "Sheet Metal Workers", ru: "Вальцовщики"}
+  - {code: "7214", parent: "721", en: "Structural Metal Preparers and Erectors", ru: "Подготовители конструкционного металла и монтажники"}
+  - {code: "7215", parent: "721", en: "Riggers and Cable Splicers", ru: "Такелажники и кабельщики-спайщики"}
+  - {code: "722", parent: "72", en: "Blacksmiths, Toolmakers and Related Trades Workers", ru: "Кузнецы, слесари-инструментальщики, станочники, наладчики и рабочие родственных занятий"}
+  - {code: "7221", parent: "722", en: "Blacksmiths, Hammersmiths and Forging Press Workers", ru: "Кузнецы"}
+  - {code: "7222", parent: "722", en: "Toolmakers and Related Workers", ru: "Слесари-инструментальщики и рабочие родственных занятий"}
+  - {code: "7223", parent: "722", en: "Metal Working Machine Tool Setters and  Operators", ru: "Станочники и наладчики металлообрабатывающих станков"}
+  - {code: "7224", parent: "722", en: "Metal Polishers, Wheel Grinders and Tool Sharpeners", ru: "Полировщики, шлифовщики и заточники инструментов"}
+  - {code: "723", parent: "72", en: "Machinery Mechanics and Repairers", ru: "Механики и ремонтники транспортных средств, сельскохозяйственного и производственного оборудования и рабочие родственных занятий"}
+  - {code: "7231", parent: "723", en: "Motor Vehicle Mechanics and Repairers", ru: "Механики и ремонтники автотранспортных средств"}
+  - {code: "7232", parent: "723", en: "Aircraft Engine Mechanics and Repairers", ru: "Механики и ремонтники летательных аппаратов, судов и железнодорожного подвижного состава"}
+  - {code: "7233", parent: "723", en: "Agricultural and Industrial Machinery Mechanics and Repairers", ru: "Механики и ремонтники сельскохозяйственного и производственного оборудования"}
+  - {code: "7234", parent: "723", en: "Bicycle and Related Repairers", ru: "Ремонтники велосипедов и рабочие родственных занятий"}
+  - {code: "73", parent: "7", en: "Handicraft and Printing Workers", ru: "Рабочие, занятые изготовлением прецизионных инструментов и приборов, рабочие художественных промыслов и полиграфического производства"}
+  - {code: "731", parent: "73", en: "Handicraft Workers", ru: "Рабочие, занятые изготовлением прецизионных инструментов и приборов, рабочие художественных промыслов"}
+  - {code: "7311", parent: "731", en: "Precision-instrument Makers and Repairers", ru: "Рабочие, занятые изготовлением и ремонтом прецизионных инструментов и приборов"}
+  - {code: "7312", parent: "731", en: "Musical Instrument Makers and Tuners", ru: "Изготовители, настройщики и реставраторы музыкальных инструментов"}
+  - {code: "7313", parent: "731", en: "Jewellery and Precious Metal Workers", ru: "Мастера по изготовлению ювелирных украшений и изделий из драгоценных металлов и камней, изделий художественных промыслов (лаковая миниатюра, художественная роспись по металлу и керамике)"}
+  - {code: "7314", parent: "731", en: "Potters and Related Workers", ru: "Гончары и рабочие родственных занятий"}
+  - {code: "7315", parent: "731", en: "Glass Makers, Cutters, Grinders and Finishers", ru: "Формовщики изделий из стекла, резчики по камню, шлифовщики и полировщики"}
+  - {code: "7316", parent: "731", en: "Sign Writers, Decorative Painters, Engravers and Etchers", ru: "Художники по росписи, художники-оформители, гравировщики и травильщики"}
+  - {code: "7317", parent: "731", en: "Handicraft Workers in Wood, Basketry and Related Materials", ru: "Рабочие художественных промыслов, изготавливающие плетеные изделия, изделия из дерева и аналогичных материалов"}
+  - {code: "7318", parent: "731", en: "Handicraft Workers in Textile, Leather and Related Materials", ru: "Рабочие художественных промыслов, изготавливающие изделия из текстиля, кожи, меха и аналогичных материалов"}
+  - {code: "7319", parent: "731", en: "Handicraft Workers Not Elsewhere Classified", ru: "Квалифицированные рабочие ручного труда, не входящие в другие группы"}
+  - {code: "732", parent: "73", en: "Printing Trades Workers", ru: "Рабочие полиграфического производства"}
+  - {code: "7321", parent: "732", en: "Pre-press Technicians", ru: "Рабочие допечатной стадии полиграфического производства"}
+  - {code: "7322", parent: "732", en: "Printers", ru: "Печатники"}
+  - {code: "7323", parent: "732", en: "Print Finishing and Binding Workers", ru: "Отделочники и переплетчики"}
+  - {code: "74", parent: "7", en: "Electrical and Electronics Trades Workers", ru: "Рабочие в области электротехники и электроники"}
+  - {code: "741", parent: "74", en: "Electrical Equipment Installers and Repairers", ru: "Электромонтажники и ремонтники электрического оборудования"}
+  - {code: "7411", parent: "741", en: "Building and Related Electricians", ru: "Электрики в строительстве и рабочие родственных занятий"}
+  - {code: "7412", parent: "741", en: "Electrical Mechanics and Fitters", ru: "Электромеханики и монтеры электрического оборудования"}
+  - {code: "7413", parent: "741", en: "Electrical Line Installers and Repairers", ru: "Монтажники и ремонтники линий электропередач"}
+  - {code: "742", parent: "74", en: "Electronics and Telecommunications Installers and Repairers", ru: "Монтажники и ремонтники электронного и телекоммуникационного оборудования"}
+  - {code: "7421", parent: "742", en: "Electronics Mechanics and Servicers", ru: "Механики по ремонту и обслуживанию электронного оборудования"}
+  - {code: "7422", parent: "742", en: "Information and Communications Technology Installers and Servicers", ru: "Монтажники и ремонтники по обслуживанию ИКТ и устройств связи"}
+  - {code: "75", parent: "7", en: "Food Processing, Woodworking, Garment and Other Craft and Related Trades Workers", ru: "Рабочие пищевой, деревообрабатывающей, текстильной и швейной промышленности и рабочие родственных занятий"}
+  - {code: "751", parent: "75", en: "Food Processing and Related Trades Workers", ru: "Рабочие пищевой промышленности и рабочие родственных занятий"}
+  - {code: "7511", parent: "751", en: "Butchers, Fishmongers and Related Food Preparers", ru: "Обработчики и изготовители мясных, рыбных и других продуктов питания"}
+  - {code: "7512", parent: "751", en: "Bakers, Pastry-cooks and Confectionery Makers", ru: "Пекари, кондитеры и изготовители конфет"}
+  - {code: "7513", parent: "751", en: "Dairy Products Makers", ru: "Изготовители молочной продукции"}
+  - {code: "7514", parent: "751", en: "Fruit, Vegetable and Related Preservers", ru: "Заготовители и обработчики фруктов и овощей"}
+  - {code: "7515", parent: "751", en: "Food and Beverage Tasters and Graders", ru: "Дегустаторы продуктов питания и напитков и определители сортности"}
+  - {code: "7516", parent: "751", en: "Tobacco Preparers and Tobacco Products Makers", ru: "Подготовители и производители табачной продукции"}
+  - {code: "752", parent: "75", en: "Wood Treaters, Cabinet-makers and Related Trades Workers", ru: "Деревообработчики, краснодеревщики и рабочие родственных занятий"}
+  - {code: "7521", parent: "752", en: "Wood Treaters", ru: "Рабочие, занятые на первоначальной обработке древесины"}
+  - {code: "7522", parent: "752", en: "Cabinet-makers and Related Workers", ru: "Краснодеревщики и рабочие родственных занятий"}
+  - {code: "7523", parent: "752", en: "Woodworking Machine Tool Setters and Operators", ru: "Наладчики и операторы деревообрабатывающих станков"}
+  - {code: "753", parent: "75", en: "Garment and Related Trades Workers", ru: "Рабочие ручного труда, производящие одежду и обувь"}
+  - {code: "7531", parent: "753", en: "Tailors, Dressmakers, Furriers and Hatters", ru: "Мужские и женские портные, меховщики и шляпники"}
+  - {code: "7532", parent: "753", en: "Garment and Related Patternmakers and Cutters", ru: "Изготовители лекал и закройщики"}
+  - {code: "7533", parent: "753", en: "Sewing, Embroidery and Related Workers", ru: "Швеи, вышивальщицы и рабочие родственных занятий"}
+  - {code: "7534", parent: "753", en: "Upholsterers and Related Workers", ru: "Обойщики мебели и рабочие родственных занятий"}
+  - {code: "7535", parent: "753", en: "Pelt Dressers, Tanners and Fellmongers", ru: "Обработчики шкур, дубильщики и скорняки"}
+  - {code: "7536", parent: "753", en: "Shoemakers and Related Workers", ru: "Обувщики и изготовители аналогичных изделий"}
+  - {code: "754", parent: "75", en: "Other Craft and Related Workers", ru: "Другие квалифицированные рабочие, занятые в промышленности, и рабочие родственных занятий"}
+  - {code: "7541", parent: "754", en: "Underwater Divers", ru: "Водолазы"}
+  - {code: "7542", parent: "754", en: "Shotfirers and Blasters", ru: "Взрывники и запальщики и рабочие родственных занятий"}
+  - {code: "7543", parent: "754", en: "Product Graders and Testers (except Foods and Beverages)", ru: "Определители сортности и испытатели изделий (за исключением продуктов питания и напитков)"}
+  - {code: "7544", parent: "754", en: "Fumigators and Other Pest and Weed Controllers", ru: "Фумигаторщики и другие рабочие по борьбе с вредителями и сорняками"}
+  - {code: "7549", parent: "754", en: "Craft and Related Workers not Elsewhere Classified", ru: "Квалифицированные рабочие промышленности и рабочие родственных занятий, не входящие в другие группы"}
+  - {code: "8", en: "Plant and Machine Operators, and Assemblers", ru: "Операторы производственных установок и машин, сборщики и водители"}
+  - {code: "81", parent: "8", en: "Stationary Plant and Machine Operators", ru: "Операторы промышленных установок и стационарного оборудования"}
+  - {code: "811", parent: "81", en: "Mining and Mineral Processing Plant Operators", ru: "Операторы горнодобывающих и горно-обогатительных установок"}
+  - {code: "8111", parent: "811", en: "Miners and Quarriers", ru: "Операторы и машинисты горного и шахтного оборудования"}
+  - {code: "8112", parent: "811", en: "Mineral and Stone Processing Plant Operators", ru: "Операторы, аппаратчики и машинисты установок по обработке руды и обогатительного оборудования"}
+  - {code: "8113", parent: "811", en: "Well Drillers and Borers and Related Workers", ru: "Бурильщики скважин и колодцев и рабочие родственных занятий"}
+  - {code: "8114", parent: "811", en: "Cement, Stone and Other Mineral Products Machine Operators", ru: "Операторы машин по производству продукции из бетона, камня и других минеральных материалов"}
+  - {code: "812", parent: "81", en: "Metal Processing and Finishing Plant Operators", ru: "Операторы металлоплавильных установок и установок по обработке металлов"}
+  - {code: "8121", parent: "812", en: "Metal Processing Plant Operators", ru: "Операторы металлоплавильных установок"}
+  - {code: "8122", parent: "812", en: "Metal Finishing, Plating and Coating Machine Operators", ru: "Операторы установок полирования, металлизации и нанесения защитного слоя на металл"}
+  - {code: "813", parent: "81", en: "Chemical and Photographic Products Plant and Machine Operators", ru: "Операторы установок по переработке химического сырья и операторы машин по производству фотографической продукции"}
+  - {code: "8131", parent: "813", en: "Chemical Products Plant and Machine Operators", ru: "Операторы установок по переработке химического сырья"}
+  - {code: "8132", parent: "813", en: "Photographic Products Machine Operators", ru: "Операторы машин по производству фотографической продукции"}
+  - {code: "814", parent: "81", en: "Rubber, Plastic and Paper Products Machine Operators", ru: "Операторы машин по производству изделий из резины, пластмасс и бумаги"}
+  - {code: "8141", parent: "814", en: "Rubber Products Machine Operators", ru: "Операторы машин по производству изделий из резины"}
+  - {code: "8142", parent: "814", en: "Plastic Products Machine Operators", ru: "Операторы машин и установок по производству изделий из пластмасс"}
+  - {code: "8143", parent: "814", en: "Paper Products Machine Operators", ru: "Операторы машин по производству изделий из бумаги и картона"}
+  - {code: "815", parent: "81", en: "Textile, Fur and Leather Products Machine Operators", ru: "Операторы машин по производству текстильной, меховой и кожаной продукции"}
+  - {code: "8151", parent: "815", en: "Fibre Preparing, Spinning and Winding Machine Operators", ru: "Операторы машин по приготовлению волокна, прядильных и намоточных машин"}
+  - {code: "8152", parent: "815", en: "Weaving and Knitting Machine Operators", ru: "Операторы ткацких и вязальных машин"}
+  - {code: "8153", parent: "815", en: "Sewing Machine Operators", ru: "Операторы швейного оборудования"}
+  - {code: "8154", parent: "815", en: "Bleaching, Dyeing and Fabric Cleaning Machine Operators", ru: "Операторы машин по отбеливанию, окраске и чистке"}
+  - {code: "8155", parent: "815", en: "Fur and Leather Preparing Machine Operators", ru: "Операторы машин по выделке меха и кожи"}
+  - {code: "8156", parent: "815", en: "Shoemaking and Related Machine Operators", ru: "Операторы машин по изготовлению обуви и аналогичной продукции"}
+  - {code: "8157", parent: "815", en: "Laundry Machine Operators", ru: "Операторы прачечных машин"}
+  - {code: "8159", parent: "815", en: "Textile, Fur and Leather Products Machine Operators Not Elsewhere Classified", ru: "Операторы машин по производству текстильной, меховой и кожаной продукции, не входящие в другие группы"}
+  - {code: "816", parent: "81", en: "Food and Related Products Machine Operators", ru: "Операторы машин по обработке пищевых и аналогичных продуктов"}
+  - {code: "8160", parent: "816", en: "Food and Related Products Machine Operators", ru: "Операторы машин по обработке пищевых и аналогичных продуктов"}
+  - {code: "817", parent: "81", en: "Wood Processing and Papermaking Plant Operators", ru: "Операторы машин по переработке древесины и изготовлению бумаги"}
+  - {code: "8171", parent: "817", en: "Pulp and Papermaking Plant Operators", ru: "Операторы машин по изготовлению бумажной массы и бумаги"}
+  - {code: "8172", parent: "817", en: "Wood Processing Plant Operators", ru: "Операторы машин по переработке древесины"}
+  - {code: "818", parent: "81", en: "Other Stationary Plant and Machine Operators", ru: "Другие операторы промышленных установок и машин"}
+  - {code: "8181", parent: "818", en: "Glass and Ceramics Plant Operators", ru: "Операторы машин по изготовлению стекла и керамики"}
+  - {code: "8182", parent: "818", en: "Steam Engine and Boiler Operators", ru: "Операторы паровых машин и бойлерных установок"}
+  - {code: "8183", parent: "818", en: "Packing, Bottling and Labelling Machine Operators", ru: "Операторы упаковочных, разливочных и маркировочных машин"}
+  - {code: "8189", parent: "818", en: "Stationary Plant and Machine Operators Not Elsewhere Classified", ru: "Операторы промышленных установок и машин, не входящие в другие группы"}
+  - {code: "82", parent: "8", en: "Assemblers", ru: "Сборщики"}
+  - {code: "821", parent: "82", en: "Assemblers", ru: "Сборщики"}
+  - {code: "8211", parent: "821", en: "Mechanical Machinery Assemblers", ru: "Слесари-сборщики механических машин"}
+  - {code: "8212", parent: "821", en: "Electrical and Electronic Equipment Assemblers", ru: "Сборщики электрического и электронного оборудования"}
+  - {code: "8219", parent: "821", en: "Assemblers Not Elsewhere Classified", ru: "Сборщики, не входящие в другие группы"}
+  - {code: "83", parent: "8", en: "Drivers and Mobile Plant Operators", ru: "Водители и операторы подвижного оборудования"}
+  - {code: "831", parent: "83", en: "Locomotive Engine Drivers and Related Workers", ru: "Машинисты локомотивов и рабочие родственных занятий"}
+  - {code: "8311", parent: "831", en: "Locomotive Engine Drivers", ru: "Машинисты локомотивов"}
+  - {code: "8312", parent: "831", en: "Railway Brake, Signal and Switch Operators", ru: "Рабочие, обеспечивающие безопасность движения и формирование поездов на железнодорожных станциях"}
+  - {code: "832", parent: "83", en: "Car, Van and Motorcycle Drivers", ru: "Водители легковых автомобилей, фургонов и мотоциклов"}
+  - {code: "8321", parent: "832", en: "Motorcycle Drivers", ru: "Водители мототранспортных средств"}
+  - {code: "8322", parent: "832", en: "Car, Taxi and Van Drivers", ru: "Водители легковых автомобилей, такси и фургонов"}
+  - {code: "833", parent: "83", en: "Heavy Truck and Bus Drivers", ru: "Водители грузового и пассажирского транспорта"}
+  - {code: "8331", parent: "833", en: "Bus and Tram Drivers", ru: "Водители пассажирского транспорта (автобусов, троллейбусов и трамваев)"}
+  - {code: "8332", parent: "833", en: "Heavy Truck and Lorry Drivers", ru: "Водители грузового транспорта"}
+  - {code: "834", parent: "83", en: "Mobile Plant Operators", ru: "Операторы подвижного оборудования"}
+  - {code: "8341", parent: "834", en: "Mobile Farm and Forestry Plant Operators", ru: "Операторы моторизованного сельскохозяйственного оборудования и оборудования лесных хозяйств"}
+  - {code: "8342", parent: "834", en: "Earthmoving and Related Plant Operators", ru: "Операторы землеройных и аналогичных машин"}
+  - {code: "8343", parent: "834", en: "Crane, hoist and related plant operators", ru: "Операторы (машинисты) кранов, подъемников и аналогичного оборудования"}
+  - {code: "8344", parent: "834", en: "Lifting Truck Operators", ru: "Операторы автопогрузчиков"}
+  - {code: "835", parent: "83", en: "Ships' Deck Crews and Related Workers", ru: "Члены судовых команд и рабочие родственных занятий"}
+  - {code: "8350", parent: "835", en: "Ships' Deck Crews and Related Workers", ru: "Члены судовых команд и рабочие родственных занятий"}
+  - {code: "9", en: "Elementary Occupations", ru: "Неквалифицированные рабочие"}
+  - {code: "91", parent: "9", en: "Cleaners and Helpers", ru: "Уборщики и прислуга"}
+  - {code: "911", parent: "91", en: "Domestic, Hotel and Office Cleaners and Helpers", ru: "Уборщики и прислуга в домах, отелях (гостиницах) и учреждениях"}
+  - {code: "9111", parent: "911", en: "Domestic Cleaners and Helpers", ru: "Домашняя прислуга и уборщики"}
+  - {code: "9112", parent: "911", en: "Cleaners and Helpers in Offices, Hotels and Other Establishments", ru: "Уборщики и прислуга в учреждениях, отелях (гостиницах) и других местах"}
+  - {code: "912", parent: "91", en: "Vehicle, Window, Laundry and Other Hand Cleaning Workers", ru: "Мойщики транспортных средств и окон, прачки и другие уборщики вручную"}
+  - {code: "9121", parent: "912", en: "Hand Launderers and Pressers", ru: "Прачки и гладильщицы вручную"}
+  - {code: "9122", parent: "912", en: "Vehicle Cleaners", ru: "Мойщики транспортных средств"}
+  - {code: "9123", parent: "912", en: "Window Cleaners", ru: "Мойщики окон"}
+  - {code: "9129", parent: "912", en: "Other Cleaning Workers", ru: "Другие уборщики"}
+  - {code: "92", parent: "9", en: "Agricultural, Forestry and Fishery Labourers", ru: "Неквалифицированные рабочие сельского и лесного хозяйства, рыбоводства и рыболовства"}
+  - {code: "921", parent: "92", en: "Agricultural, Forestry and Fishery Labourers", ru: "Неквалифицированные рабочие сельского и лесного хозяйства, рыбоводства и рыболовства"}
+  - {code: "9211", parent: "921", en: "Crop Farm Labourers", ru: "Неквалифицированные рабочие в растениеводстве"}
+  - {code: "9212", parent: "921", en: "Livestock Farm Labourers", ru: "Неквалифицированные рабочие в животноводстве"}
+  - {code: "9213", parent: "921", en: "Mixed Crop and Livestock Farm Labourers", ru: "Неквалифицированные рабочие в производстве смешанной растениеводческой и животноводческой продукции"}
+  - {code: "9214", parent: "921", en: "Garden and Horticultural Labourers", ru: "Неквалифицированные рабочие в садоводстве"}
+  - {code: "9215", parent: "921", en: "Forestry Labourers", ru: "Неквалифицированные рабочие в лесоводстве"}
+  - {code: "9216", parent: "921", en: "Fishery and Aquaculture Labourers", ru: "Неквалифицированные рабочие рыбоводства, рыболовства и производства морепродуктов"}
+  - {code: "93", parent: "9", en: "Labourers in Mining, Construction, Manufacturing and Transport", ru: "Неквалифицированные рабочие, занятые в горнодобывающей промышленности, строительстве, обрабатывающей промышленности и на транспорте"}
+  - {code: "931", parent: "93", en: "Mining and Construction Labourers", ru: "Неквалифицированные рабочие, занятые в горнодобывающей промышленности и строительстве"}
+  - {code: "9311", parent: "931", en: "Mining and Quarrying Labourers", ru: "Неквалифицированные рабочие, занятые в горнодобывающей промышленности и разработке карьеров"}
+  - {code: "9312", parent: "931", en: "Civil Engineering Labourers", ru: "Неквалифицированные рабочие, занятые на строительстве и ремонте дорог, плотин и аналогичных гражданских сооружений"}
+  - {code: "9313", parent: "931", en: "Building Construction Labourers", ru: "Неквалифицированные рабочие, занятые на строительстве зданий"}
+  - {code: "932", parent: "93", en: "Manufacturing Labourers", ru: "Неквалифицированные рабочие, занятые в обрабатывающей промышленности"}
+  - {code: "9321", parent: "932", en: "Hand Packers", ru: "Упаковщики вручную"}
+  - {code: "9329", parent: "932", en: "Manufacturing Labourers Not Elsewhere Classified", ru: "Неквалифицированные рабочие, занятые в обрабатывающей промышленности, не входящие в другие группы"}
+  - {code: "933", parent: "93", en: "Transport and Storage Labourers", ru: "Неквалифицированные рабочие, занятые на транспорте и в хранении"}
+  - {code: "9331", parent: "933", en: "Hand and Pedal Vehicle Drivers", ru: "Рабочие, управляющие транспортными средствами с ручным и педальным управлением"}
+  - {code: "9332", parent: "933", en: "Drivers of Animal-drawn Vehicles and Machinery", ru: "Извозчики, рабочие, управляющие транспортными средствами на тягловой силе, и другие неквалифицированные рабочие, занятые на транспорте"}
+  - {code: "9333", parent: "933", en: "Freight Handlers", ru: "Грузчики"}
+  - {code: "9334", parent: "933", en: "Shelf Fillers", ru: "Заполнители полок в магазинах"}
+  - {code: "94", parent: "9", en: "Food Preparation Assistants", ru: "Помощники в приготовлении пищи"}
+  - {code: "941", parent: "94", en: "Food Preparation Assistants", ru: "Помощники в приготовлении пищи"}
+  - {code: "9411", parent: "941", en: "Fast Food Preparers", ru: "Изготовители пищи быстрого приготовления"}
+  - {code: "9412", parent: "941", en: "Kitchen Helpers", ru: "Помощники на кухне"}
+  - {code: "95", parent: "9", en: "Street and Related Sales and Service Workers", ru: "Уличные торговцы и другие неквалифицированные работники, оказывающие различные уличные услуги"}
+  - {code: "951", parent: "95", en: "Street and Related Service Workers", ru: "Неквалифицированные работники, оказывающие различные уличные услуги"}
+  - {code: "9510", parent: "951", en: "Street and Related Service Workers", ru: "Неквалифицированные работники, оказывающие различные уличные услуги"}
+  - {code: "952", parent: "95", en: "Street Vendors (excluding Food)", ru: "Уличные торговцы (за исключением продуктов питания)"}
+  - {code: "9520", parent: "952", en: "Street Vendors (excluding Food)", ru: "Уличные торговцы (за исключением продуктов питания)"}
+  - {code: "96", parent: "9", en: "Refuse Workers and Other Elementary Workers", ru: "Неквалифицированные работники по сбору мусора и другие неквалифицированные работники"}
+  - {code: "961", parent: "96", en: "Refuse Workers", ru: "Неквалифицированные работники по сбору мусора"}
+  - {code: "9611", parent: "961", en: "Garbage and Recycling Collectors", ru: "Сборщики и переработчики мусора"}
+  - {code: "9612", parent: "961", en: "Refuse Sorters", ru: "Сортировщики мусора"}
+  - {code: "9613", parent: "961", en: "Sweepers and Related Labourers", ru: "Уборщики территорий (дворники) и подобные работники"}
+  - {code: "962", parent: "96", en: "Other Elementary Workers", ru: "Другие неквалифицированные работники"}
+  - {code: "9621", parent: "962", en: "Messengers, Package Deliverers and Luggage Porters", ru: "Посыльные, доставщики пакетов и багажа и подобные работники"}
+  - {code: "9622", parent: "962", en: "Odd Job Persons", ru: "Разнорабочие"}
+  - {code: "9623", parent: "962", en: "Meter Readers and Vending-machine Collectors", ru: "Сборщики денег из торговых автоматов, контролеры счетчиков и подобные работники"}
+  - {code: "9624", parent: "962", en: "Water and Firewood Collectors", ru: "Развозчики воды и сборщики дров"}
+  - {code: "9629", parent: "962", en: "Elementary Workers Not Elsewhere Classified", ru: "Неквалифицированные работники, не входящие в другие группы"}
+  - {code: "0", en: "Armed Forces Occupations", ru: "Военнослужащие"}
+  - {code: "01", parent: "0", en: "Commissioned Armed forces Officers", ru: "Офицеры действительной военной службы"}
+  - {code: "011", parent: "01", en: "Commissioned Armed Forces Officers", ru: "Офицеры действительной военной службы"}
+  - {code: "0110", parent: "011", en: "Commissioned Armed Forces Officers", ru: "Офицеры действительной военной службы"}
+  - {code: "02", parent: "0", en: "Non-commissioned Armed Forces Officers", ru: "Военнослужащие неофицерского состава"}
+  - {code: "021", parent: "02", en: "Non-commissioned Armed Forces Officers", ru: "Военнослужащие неофицерского состава"}
+  - {code: "0210", parent: "021", en: "Non-commissioned Armed Forces Officers", ru: "Военнослужащие неофицерского состава"}
+  - {code: "03", parent: "0", en: "Armed Forces Occupations, Other Ranks", ru: "Военнослужащие рядового состава"}
+  - {code: "031", parent: "03", en: "Armed Forces Occupations, Other Ranks", ru: "Военнослужащие рядового состава"}
+  - {code: "0310", parent: "031", en: "Armed Forces Occupations, Other Ranks", ru: "Военнослужащие рядового состава"}

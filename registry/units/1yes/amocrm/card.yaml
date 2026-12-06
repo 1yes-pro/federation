@@ -1,0 +1,93 @@
+v: 1
+id: "1yes/amocrm"
+title: "Коннектор amoCRM"
+summary: "amoCRM компании – агентам сотрудников и фоновым агентам по MCP и HTTP API: найти сделку, контакт или компанию, прочитать историю и задачи, записать итог встречи заметкой, поставить, закрыть или перенести задачу, сдвинуть этап, создать сделку или контакт, приложить документ. Сотрудник может работать своим токеном amoCRM – агент видит то же, что он, и действия записываются на него; иначе – общий токен организации. Удалений нет, запись выключается целиком. Ничего не хранит. Организация разворачивает коннектор в своём облаке (основное приложение) или на своём сервере."
+author: "1yes"
+kind: "connector"
+distribution:
+  code: "open"
+  obtain: "free"
+  execution:
+    - "cloud:any"
+    - "contour"
+  pay:
+    - "none"
+license:
+  unit: "Apache-2.0"
+  source: "https://github.com/1yes-pro/amocrm-connector"
+  behind:
+    - name: "amoCRM (Kommo)"
+      owner: "АО «амоЦРМ»"
+      license: "LicenseRef-amoCRM-Offer"
+      url: "https://www.amocrm.ru/oferta/"
+      delivery: "gateway"
+rights:
+  takes:
+    - "данные аккаунта amoCRM организации, которые запрашивает агент: сделки, контакты (ФИО, телефоны, почты), компании, задачи, примечания, пользователи и воронки"
+    - "что агент записывает: сделки, контакты, примечания, задачи, файлы (до 10 МБ, предел задаёт организация)"
+    - "токен amoCRM: общий – из ключей системы организации, личный – из ключей сотрудника; почта сотрудника – от облака"
+  calls:
+    - "https://<поддомен>.amocrm.ru (или .amocrm.com, .kommo.com) – REST API v4 аккаунта организации"
+    - "сервис файлов amoCRM по адресу drive_url аккаунта (домены amoCRM) – только при attachFile"
+  models: []
+  keeps: "ничего не хранит: справочники аккаунта – в памяти процесса 5 минут, результаты записей с requestId – час; журнал – метод, путь и код ответа, без тел и токенов"
+  requires:
+    - "аккаунт amoCRM с доступом к API и долгосрочный токен внешней интеграции"
+    - "облако с основными приложениями (cloud.1yes.pro) или свой сервер с Python 3.12 либо Docker"
+classes:
+  func:
+    - "10182"
+    - "10183"
+  work:
+    - "operate"
+  sys:
+    - "amocrm"
+  role:
+    - "3322"
+    - "2433"
+    - "1221"
+price:
+  currency: "RUB"
+  tax: "included"
+  units:
+    - unit: "once"
+      retail: "0.00"
+gateway:
+  url: "https://raw.githubusercontent.com/1yes-pro/amocrm-connector/v1.0.0/docs/gateway.md"
+  protocol: "mcp"
+ops:
+  - op: "getLead"
+    unit: "run"
+    estimate: "fixed"
+    class: "serverless"
+    cores: 1
+    ram_gb: 0.25
+    timeout: "30s"
+    free_ops:
+      - "getAccount"
+      - "searchLeads"
+      - "searchContacts"
+      - "getContact"
+      - "searchCompanies"
+      - "getCompany"
+      - "listTasks"
+      - "listNotes"
+      - "createLead"
+      - "updateLead"
+      - "createContact"
+      - "addNote"
+      - "createTask"
+      - "updateTask"
+      - "attachFile"
+package:
+  url: "https://github.com/1yes-pro/amocrm-connector/releases/download/v1.0.0/amocrm-connector-1.0.0.tar.gz"
+  sha256: "sha256:a0174a2c1042aa8efdb310420f649abf9fa65bdd64e955d6aad3bd79e3cf8d5d"
+jurisdictions:
+  - "RU"
+regulated: "none"
+complaints: "crew@1yes.pro"
+versions:
+  - version: "1.0.0"
+    date: "2026-11-30"
+    changes: "первая версия: 16 операций по MCP и HTTP API (9 чтения, 7 записи, без удалений), личный токен сотрудника или общий токен организации, режим только чтения, идемпотентность записей, темп под предел amoCRM, TLS и токен только на хосты amoCRM; облако 1Yes (основное приложение) и свой сервер"
+    rights_wider: false

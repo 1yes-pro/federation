@@ -1,0 +1,651 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/1yes-pro/federation/protocols/unit-card.schema.json",
+  "title": "Карточка единицы ценности (закон 3.1, 3.4, 3.5)",
+  "type": "object",
+  "required": [
+    "v",
+    "id",
+    "title",
+    "author",
+    "kind",
+    "distribution",
+    "license",
+    "rights",
+    "classes",
+    "price",
+    "jurisdictions",
+    "regulated",
+    "complaints",
+    "versions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,38}/[a-z0-9][a-z0-9-]{1,62}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string",
+      "description": "Участник – автор; совпадает с первой частью id"
+    },
+    "kind": {
+      "enum": [
+        "skill",
+        "connector",
+        "product"
+      ]
+    },
+    "distribution": {
+      "description": "Четыре свойства статьи 23",
+      "type": "object",
+      "required": [
+        "code",
+        "obtain",
+        "execution",
+        "pay"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "open",
+            "closed"
+          ]
+        },
+        "obtain": {
+          "enum": [
+            "free",
+            "paid"
+          ]
+        },
+        "execution": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^(avatar|human|cloud:any|cloud:[a-z0-9-]+|contour)$"
+          }
+        },
+        "pay": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "none",
+              "once",
+              "subscription",
+              "usage"
+            ]
+          }
+        },
+        "external": {
+          "type": "boolean",
+          "default": true,
+          "description": "Открыта ли единица внешним покупателям (закон 10.2); по умолчанию – открыта"
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "unit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Лицензия кода самой единицы: стандартная (licenses/), с дополнением – «<лицензия> AND LicenseRef-OAF-AC-1.0», собственная – LicenseRef-<автор>-<имя> с url"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Постоянный адрес текста собственной лицензии"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "Где открытый код единицы"
+        },
+        "change": {
+          "type": "object",
+          "required": [
+            "date",
+            "license"
+          ],
+          "additionalProperties": false,
+          "description": "BUSL-1.1: дата перехода и открытая лицензия после неё (licenses/bsl-1.1)",
+          "properties": {
+            "date": {
+              "type": "string",
+              "format": "date"
+            },
+            "license": {
+              "type": "string"
+            }
+          }
+        },
+        "behind": {
+          "type": "array",
+          "minItems": 1,
+          "description": "У коннектора – софт за ним (статья 23, пункт 9.2)",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "owner",
+              "license",
+              "delivery"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "owner": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Правообладатель: id участника или название"
+              },
+              "license": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Выражение SPDX или LicenseRef-… с url"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "source": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "delivery": {
+                "enum": [
+                  "gateway",
+                  "install",
+                  "contour"
+                ],
+                "description": "gateway – только вызовы через шлюз; install – ставится у человека; contour – поставка в закрытый контур"
+              },
+              "change": {
+                "type": "object",
+                "required": [
+                  "date",
+                  "license"
+                ],
+                "additionalProperties": false,
+                "description": "BUSL-1.1: дата перехода и открытая лицензия после неё (licenses/bsl-1.1)",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "license": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "license"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "description": "Лицензии (закон 9, licenses/README.md): выражение SPDX; стандартная лицензия федерации или собственная"
+    },
+    "rights": {
+      "type": "object",
+      "required": [
+        "takes",
+        "calls",
+        "models",
+        "keeps"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "takes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Какие данные берёт"
+        },
+        "calls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Куда обращается"
+        },
+        "models": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Какие модели зовёт; [] – никаких"
+        },
+        "keeps": {
+          "type": "string",
+          "description": "Что хранит и сколько"
+        },
+        "requires": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Каких прав требует у человека"
+        }
+      }
+    },
+    "classes": {
+      "type": "object",
+      "required": [
+        "func",
+        "work",
+        "sys",
+        "role"
+      ],
+      "additionalProperties": false,
+      "description": "Коды классификатора федерации по осям (classifier/README.md): самый узкий узел, который покрывает единицу",
+      "properties": {
+        "func": {
+          "$ref": "#/$defs/codes",
+          "description": "Функция бизнеса – APQC PCF"
+        },
+        "work": {
+          "$ref": "#/$defs/codes",
+          "description": "Вид работы"
+        },
+        "sys": {
+          "$ref": "#/$defs/codes",
+          "description": "Система"
+        },
+        "role": {
+          "$ref": "#/$defs/codes",
+          "description": "Роль человека – МСКЗ-08 / ОКЗ"
+        },
+        "ind": {
+          "$ref": "#/$defs/codes",
+          "description": "Отрасль – ISIC Rev.4 / ОКВЭД 2; нет – любая"
+        }
+      }
+    },
+    "price": {
+      "type": "object",
+      "required": [
+        "currency",
+        "tax",
+        "units"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "tax": {
+          "enum": [
+            "included",
+            "excluded",
+            "exempt",
+            "unknown"
+          ],
+          "description": "Включён ли налог государства (закон 6.1)"
+        },
+        "units": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "unit",
+              "retail"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "unit": {
+                "enum": [
+                  "run",
+                  "minute",
+                  "page",
+                  "file",
+                  "line",
+                  "once",
+                  "month"
+                ]
+              },
+              "op": {
+                "type": "string",
+                "description": "Операция из ops, за которую цена"
+              },
+              "retail": {
+                "$ref": "#/$defs/money"
+              },
+              "cloud": {
+                "$ref": "#/$defs/money"
+              },
+              "license": {
+                "$ref": "#/$defs/money"
+              }
+            }
+          }
+        }
+      }
+    },
+    "gateway": {
+      "type": "object",
+      "required": [
+        "url"
+      ],
+      "additionalProperties": false,
+      "description": "Шлюз у автора: адрес описания (закон 3.1, protocols/gateway.md); формат описания выбирает автор",
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "protocol": {
+          "enum": [
+            "mcp",
+            "http",
+            "a2a"
+          ],
+          "description": "Как подключается агент"
+        }
+      }
+    },
+    "ops": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Учёт платных операций (protocols/gateway.md, compute.md)",
+      "items": {
+        "type": "object",
+        "required": [
+          "op",
+          "unit",
+          "estimate",
+          "class",
+          "timeout"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "op": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "enum": [
+              "run",
+              "minute",
+              "page",
+              "file",
+              "line"
+            ]
+          },
+          "estimate": {
+            "enum": [
+              "fixed",
+              "per-unit",
+              "ceiling"
+            ]
+          },
+          "ceiling_units": {
+            "type": "number",
+            "minimum": 0
+          },
+          "class": {
+            "type": "string",
+            "description": "Класс машины облака или serverless"
+          },
+          "cores": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "ram_gb": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "step": {
+            "type": "string",
+            "pattern": "^[0-9]+(ms|s|m)$"
+          },
+          "timeout": {
+            "type": "string",
+            "pattern": "^[0-9]+(s|m|h)$"
+          },
+          "async": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "result_op": {
+                "type": "string"
+              },
+              "keep_days": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          },
+          "free_ops": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "class": {
+                  "const": "serverless"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "cores",
+                "ram_gb"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^conn_[a-z0-9_]+$"
+      },
+      "description": "У навыка – подключения, которые он вызывает (закон 4.3)"
+    },
+    "package": {
+      "type": "object",
+      "required": [
+        "url",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "description": "У навыка – подписанный пакет",
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      }
+    },
+    "jurisdictions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      }
+    },
+    "regulated": {
+      "type": "string",
+      "description": "Область регулирования (ст. 8) или none"
+    },
+    "complaints": {
+      "type": "string"
+    },
+    "versions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "version",
+          "date",
+          "changes",
+          "rights_wider"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "changes": {
+            "type": "string"
+          },
+          "rights_wider": {
+            "type": "boolean"
+          },
+          "withdrawn": {
+            "type": "object",
+            "required": [
+              "date",
+              "reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "reason": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "connector",
+              "product"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "gateway",
+          "ops"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "skill"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "package"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "connector"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "license": {
+            "required": [
+              "unit",
+              "behind"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "money": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]{2,4}$"
+    },
+    "codes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9:.-]{0,40}$"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+# Ось «Система» – словарь федерации: с какими продуктами совместима единица. Дерево «платформа → продукт → редакция»:
+# единица с узлом совместима со всем под ним. Конкретную базу или конфигурацию человек выбирает при вызове.
+# Ведётся заявками (classifier/README.md): новый продукт или редакция – новая строка.
+axis: sys
+source: Открытая федерация аватаров
+items:
+  - {code: "any", en: "Any system", ru: "Любая система", note: "работает с любой системой; совпадает с любым запросом"}
+  - {code: "none", en: "No system", ru: "Без системы", note: "не работает с учётными системами: текст, расчёт, переписка"}
+  - {code: "1c", en: "1C:Enterprise 8", ru: "1С:Предприятие 8", note: "любая конфигурация на платформе 1С:Предприятие 8"}
+  - {code: "1c:erp", parent: "1c", en: "1C:ERP Enterprise Management 2", ru: "1С:ERP Управление предприятием 2"}
+  - {code: "1c:erp:2.5", parent: "1c:erp", en: "1C:ERP 2.5", ru: "1С:ERP 2.5"}
+  - {code: "1c:erp:2.6", parent: "1c:erp", en: "1C:ERP 2.6", ru: "1С:ERP 2.6"}
+  - {code: "1c:ka", parent: "1c", en: "1C:Complex Automation 2", ru: "1С:Комплексная автоматизация 2"}
+  - {code: "1c:ut", parent: "1c", en: "1C:Trade Management 11", ru: "1С:Управление торговлей 11"}
+  - {code: "1c:bp", parent: "1c", en: "1C:Accounting 3", ru: "1С:Бухгалтерия предприятия 3"}
+  - {code: "1c:zup", parent: "1c", en: "1C:Payroll and HR Management 3", ru: "1С:Зарплата и управление персоналом 3"}
+  - {code: "1c:uh", parent: "1c", en: "1C:Holding Management 3", ru: "1С:Управление холдингом 3"}
+  - {code: "1c:unf", parent: "1c", en: "1C:Small Business Management 3", ru: "1С:Управление нашей фирмой 3"}
+  - {code: "1c:do", parent: "1c", en: "1C:Document Management 3", ru: "1С:Документооборот 3"}
+  - {code: "1c:rozn", parent: "1c", en: "1C:Retail 3", ru: "1С:Розница 3"}
+  # 27.11.2026: внешние системы – трекеры, CRM, офис, ERP, разработка, каналы связи
+  - {code: "atlassian", en: "Atlassian", ru: "Atlassian", note: "любой продукт Atlassian"}
+  - {code: "atlassian:jira", parent: "atlassian", en: "Jira", ru: "Jira", note: "Jira Software, Work Management – Cloud и Data Center"}
+  - {code: "atlassian:jsm", parent: "atlassian", en: "Jira Service Management", ru: "Jira Service Management", note: "служба поддержки на Jira"}
+  - {code: "atlassian:confluence", parent: "atlassian", en: "Confluence", ru: "Confluence"}
+  - {code: "yandex", en: "Yandex business services", ru: "Сервисы Яндекса для бизнеса"}
+  - {code: "yandex:tracker", parent: "yandex", en: "Yandex Tracker", ru: "Яндекс Трекер"}
+  - {code: "yandex:360", parent: "yandex", en: "Yandex 360", ru: "Яндекс 360", note: "почта, диск, документы, календарь"}
+  - {code: "bitrix24", en: "Bitrix24", ru: "Битрикс24"}
+  - {code: "amocrm", en: "amoCRM (Kommo)", ru: "amoCRM"}
+  - {code: "moysklad", en: "MoySklad", ru: "МойСклад"}
+  - {code: "microsoft", en: "Microsoft business products", ru: "Продукты Microsoft для бизнеса"}
+  - {code: "microsoft:365", parent: "microsoft", en: "Microsoft 365", ru: "Microsoft 365", note: "Outlook, Teams, SharePoint, Excel"}
+  - {code: "microsoft:dynamics", parent: "microsoft", en: "Microsoft Dynamics 365", ru: "Microsoft Dynamics 365"}
+  - {code: "google", en: "Google business products", ru: "Продукты Google для бизнеса"}
+  - {code: "google:workspace", parent: "google", en: "Google Workspace", ru: "Google Workspace", note: "Gmail, Диск, Документы, Таблицы"}
+  - {code: "sap", en: "SAP", ru: "SAP"}
+  - {code: "sap:s4hana", parent: "sap", en: "SAP S/4HANA", ru: "SAP S/4HANA"}
+  - {code: "sap:b1", parent: "sap", en: "SAP Business One", ru: "SAP Business One"}
+  - {code: "salesforce", en: "Salesforce", ru: "Salesforce"}
+  - {code: "servicenow", en: "ServiceNow", ru: "ServiceNow"}
+  - {code: "zendesk", en: "Zendesk", ru: "Zendesk"}
+  - {code: "usedesk", en: "Usedesk", ru: "Usedesk"}
+  - {code: "gitlab", en: "GitLab", ru: "GitLab"}
+  - {code: "github", en: "GitHub", ru: "GitHub"}
+  - {code: "telegram", en: "Telegram", ru: "Telegram", note: "боты, каналы, группы"}
+  - {code: "max", en: "MAX messenger", ru: "Мессенджер MAX"}
+  - {code: "email", en: "E-mail", ru: "Электронная почта", note: "любой почтовый сервер: IMAP, SMTP"}

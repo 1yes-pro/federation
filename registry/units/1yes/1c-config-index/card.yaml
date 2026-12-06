@@ -1,0 +1,65 @@
+v: 1
+id: 1yes/1c-config-index
+title: Исходники и индекс конфигурации 1С
+summary: Подготовка выгрузки конфигурации 1С (локально, клонирование из GitLab/GitHub/Git,
+  архив) и быстрый разбор метаданных, связей, движений, подсистем, функциональных
+  опций и прав ролей.
+author: 1yes
+kind: skill
+distribution:
+  code: open
+  obtain: free
+  execution:
+  - avatar
+  pay:
+  - none
+license:
+  unit: BUSL-1.1 AND LicenseRef-OAF-AC-1.0
+  change:
+    date: '2029-11-27'
+    license: Apache-2.0
+rights:
+  takes:
+  - выгрузка конфигурации 1С в файлы (формат конфигуратора) на диске человека
+  - ссылка на git-репозиторий конфигурации (опционально)
+  calls:
+  - git-репозиторий конфигурации, указанный пользователем (GitLab, GitHub или свой
+    Git-сервер)
+  - подключённый пользователем исполнитель кода 1С и облачный граф (при использовании
+    этих вариантов)
+  models: []
+  keeps: локальный клон или распакованная выгрузка в рабочей папке пользователя. Подключённый
+    исполнитель может кэшировать факты объекта.
+  requires:
+  - чтение каталога выгрузки
+  - запуск python3
+classes:
+  func:
+  - '20810'
+  - '20812'
+  work:
+  - analyze
+  sys:
+  - 1c
+  role:
+  - '2511'
+  - '2512'
+price:
+  currency: RUB
+  tax: included
+  units:
+  - unit: once
+    retail: '0.00'
+connections: []
+jurisdictions:
+- RU
+regulated: none
+complaints: crew@1yes.pro
+versions:
+- version: 0.4.3
+  date: '2026-12-01'
+  changes: Подпись автора и формат пакета.
+  rights_wider: false
+package:
+  url: https://github.com/norouting/1c-skills/releases/download/v0.4.3/1c-config-index-0.4.3.tar.gz
+  sha256: sha256:cb2943e98fb23debb752d194e44c6ce8a05a1fe06d976fa0acacf74c28b40e96

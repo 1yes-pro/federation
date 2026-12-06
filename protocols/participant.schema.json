@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/1yes-pro/federation/protocols/participant.schema.json",
+  "title": "Участник реестра (закон 1.2, 3.2)",
+  "type": "object",
+  "required": [
+    "v",
+    "id",
+    "name",
+    "kind",
+    "roles",
+    "jurisdictions",
+    "keys",
+    "offer",
+    "complaints"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,38}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "organization",
+        "sole-proprietor",
+        "self-employed",
+        "person"
+      ]
+    },
+    "legal": {
+      "type": "object",
+      "description": "Реквизиты по праву юрисдикции; у человека без статуса – не заполняются",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "registration": {
+          "type": "string",
+          "description": "ОГРН, ОГРНИП, ИНН или аналог юрисдикции"
+        },
+        "jurisdiction": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        }
+      }
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "vendor",
+          "implementer",
+          "cloud",
+          "registry-operator",
+          "journal-operator",
+          "seller-agent",
+          "community-operator",
+          "payment-operator",
+          "model-provider"
+        ]
+      }
+    },
+    "jurisdictions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      }
+    },
+    "keys": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "sign",
+          "since"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "sign": {
+            "type": "string",
+            "pattern": "^ssh-ed25519 [A-Za-z0-9+/=]+( .*)?$"
+          },
+          "encrypt": {
+            "type": "string",
+            "pattern": "^age1[0-9a-z]+$"
+          },
+          "since": {
+            "type": "string",
+            "format": "date"
+          },
+          "until": {
+            "type": "string",
+            "format": "date"
+          },
+          "use": {
+            "const": "edition",
+            "description": "Ключ оператора реестра для смены редакции (закон 3.6): подписывает только слияние заявки, которая меняет в записи участника отпечаток редакции оферты; для заявок и одобрений не годится"
+          }
+        }
+      }
+    },
+    "offer": {
+      "type": "object",
+      "required": [
+        "url",
+        "edition"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "edition": {
+          "type": "string",
+          "pattern": "^edition:sha256:[0-9a-f]{64}$"
+        }
+      }
+    },
+    "complaints": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Адрес для жалоб: почта или URL"
+    },
+    "affiliated": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Связанные участники – для пункта 3.7 закона 3"
+    },
+    "domain": {
+      "type": "string",
+      "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$",
+      "description": "Домен с /.well-known/oaf.json (protocols/identity.md)"
+    },
+    "representatives": {
+      "type": "array",
+      "description": "Представители организации (protocols/identity.md)",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "github",
+          "may"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "github": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]+$"
+          },
+          "may": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "apply",
+                "approve"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "support": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*@[a-z0-9.-]+\\.[a-z]{2,}$",
+      "description": "Адрес аватара поддержки (закон 8.6, protocols/avatar.md)"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "organization"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "domain",
+          "representatives",
+          "legal"
+        ]
+      }
+    }
+  ]
+}

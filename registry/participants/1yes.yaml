@@ -1,0 +1,25 @@
+v: 1
+id: 1yes
+name: 1Yes
+kind: organization
+legal:
+  name: ООО «Старшип.про»
+  registration: ОГРН 1251600000651
+  jurisdiction: RU
+domain: 1yes.pro
+representatives:
+  - name: Артём Спорыхин
+    github: artemsporykhin
+    may: [apply, approve]
+  - name: Элвин Рахманкулов
+    github: liimur
+    may: [apply, approve]
+roles: [vendor, cloud, registry-operator, journal-operator, seller-agent]
+jurisdictions: [RU]
+keys:
+  - sign: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICVoq88Ufy0H2O3tx/pLGi+58MyTvTMWZQWbxY0m/iSb 1yes
+    since: 2026-11-16
+offer:
+  url: https://1yes.pro/federation/offer
+  edition: edition:sha256:76e41fd36e30bb7d7258c468e41f7c71fb717ce501f7ad709b5787cc23ab4df9
+complaints: crew@1yes.pro

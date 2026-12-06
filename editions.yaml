@@ -1,0 +1,32 @@
+# Действовавшие редакции конституции и законов (protocols/edition.md). Ведёт Фонд, до его учреждения – Совет основателей через оператора реестра.
+editions:
+  - name: "0.2"
+    edition: edition:sha256:dd6c059c76a0d530015fe282c8936a0c309eaae4524e5b8e7193e576fb5420b8
+    since: 2026-11-16
+  - name: "0.3"
+    edition: edition:sha256:76e41fd36e30bb7d7258c468e41f7c71fb717ce501f7ad709b5787cc23ab4df9
+    since: 2026-11-16
+  - name: "0.4"
+    edition: edition:sha256:d64e59a224ea8cb565a909487613119dfe10487586e8620defae9d32b7f4e4ab
+    since: 2026-11-16
+  - name: "0.5"
+    edition: edition:sha256:6e1c947c0b598a771f2a33beda43660ef8a4692f82eafa676b5f3d083289616b
+    since: 2026-11-16
+  - name: "0.6"
+    edition: edition:sha256:5db746ddf684e8377977e418c2165cc95700d8f331f6059bb441977e30362081
+    since: 2026-11-16
+  - name: "0.7"
+    edition: edition:sha256:15c5efab6db3bb95391e676ac18edbe2b8a9e946e8c5ca993462da57e370b8e2
+    since: 2026-11-16
+  - name: "0.8"
+    edition: edition:sha256:277cf6644c5518b96d3c369cbc4e3a876be0e5cda54510748f6879d1ba2c0b25
+    since: 2026-11-16
+  - name: "0.9"
+    edition: edition:sha256:aad3e850f61e19cca844af8f4cddaca85ff9e1144c4e101b390f76e2173086a3
+    since: 2026-11-16
+  - name: "1.0"
+    edition: edition:sha256:20c571d6d0e58553cec9ea7b607d35594b0e818bd83b0978424b4733e06f471a
+    since: 2026-11-19
+  - name: "1.1"
+    edition: edition:sha256:04feb97e536e0f0e4c1db6d57fa7196a812bd3653e68567229b4c4f032492a07
+    since: 2026-12-06

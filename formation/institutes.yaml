@@ -1,0 +1,71 @@
+# Основные институты (статья 22.5 конституции) по юрисдикциям. Форма – README.md, порядок изменения – закон 14.1.
+# Код в общем репозитории открывается вместе с репозиторием.
+- id: registry
+  title: Реестр
+  jurisdictions:
+    ru: {founder: 1yes, acting: false, default_operator: 1yes, first_combat: null, mature: null}
+  mechanism:
+    protocol: [laws/03-registry.md, registry/README.md, protocols/unit-card.schema.json, protocols/participant.schema.json]
+    code: tools/check_registry.py
+    license: null
+    closed: ""
+- id: journal
+  title: Журнал
+  jurisdictions:
+    ru: {founder: 1yes, acting: false, default_operator: 1yes, first_combat: null, mature: null}
+  mechanism:
+    protocol: [laws/02-journal.md, protocols/journal.md, protocols/signing.md]
+    code: null
+    license: null
+    closed: ""
+- id: identity
+  title: Сверка личности
+  jurisdictions:
+    ru: {founder: 1yes, acting: false, default_operator: 1yes, first_combat: null, mature: null}
+  mechanism:
+    protocol: [laws/08-avatars.md, protocols/identity.md]
+    code: null
+    license: null
+    closed: "ключ OPRF в аппаратном модуле"
+- id: cloud
+  title: Облако
+  jurisdictions:
+    ru: {founder: 1yes, acting: true, default_operator: 1yes, first_combat: null, mature: null}
+  mechanism:
+    protocol: [protocols/compute.md, protocols/cloud.schema.json, protocols/gateway.md]
+    code: null
+    license: null
+    closed: "учётные записи и ключи провайдера инфраструктуры"
+- id: settlements
+  title: Расчёты
+  jurisdictions:
+    ru: {founder: 1yes, acting: true, default_operator: 1yes, first_combat: null, mature: null}
+  mechanism:
+    protocol: [laws/05-payment.md, protocols/call-and-pay.md]
+    code: null
+    license: null
+    closed: "проводки, касса, банковская часть"
+- id: communities
+  title: Сообщества
+  jurisdictions:
+    ru: {founder: 1yes, acting: false, default_operator: 1yes, first_combat: null, mature: null}
+  mechanism:
+    protocol: [laws/11-communities.md, protocols/community.md, protocols/community.schema.json]
+    code: tools/community_server.py
+    license: null
+    closed: ""
+- id: market
+  title: Витрина
+  jurisdictions:
+    ru: {founder: null, acting: false, default_operator: null, first_combat: null, mature: null}
+  mechanism: {protocol: [], code: null, license: null, closed: ""}
+- id: exchange
+  title: Биржа поручений
+  jurisdictions:
+    ru: {founder: null, acting: false, default_operator: null, first_combat: null, mature: null}
+  mechanism: {protocol: [], code: null, license: null, closed: ""}
+- id: models
+  title: Доступ к моделям
+  jurisdictions:
+    ru: {founder: 1yes, acting: true, default_operator: 1yes, first_combat: null, mature: null}
+  mechanism: {protocol: [], code: null, license: null, closed: ""}
