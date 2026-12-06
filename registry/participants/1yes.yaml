@@ -21,5 +21,5 @@ keys:
     since: 2026-11-16
 offer:
   url: https://1yes.pro/federation/offer
-  edition: edition:sha256:76e41fd36e30bb7d7258c468e41f7c71fb717ce501f7ad709b5787cc23ab4df9
+  edition: edition:sha256:04feb97e536e0f0e4c1db6d57fa7196a812bd3653e68567229b4c4f032492a07
 complaints: crew@1yes.pro
