@@ -1,0 +1,24 @@
+v: 1
+id: starfish24
+name: Starfish24
+kind: organization
+legal:
+  name: ООО «СТАРФИШ24»
+  registration: ОГРН 1165047061112
+  jurisdiction: RU
+domain: oaf.starfish24.com
+representatives:
+  - name: Артём Спорыхин
+    github: artemsporykhin
+    may: [apply]
+roles: [vendor, implementer]
+jurisdictions: [RU]
+keys:
+  - sign: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC3gAj1nZdkiWLwVfapa7DOqfeZtwxGXKaO1kkvJSftg starfish24
+    since: 2026-12-06
+  - sign: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKzawgblzSAg4cvJ1oE7XTSgueVVEZGnVuiHStNdvwvq starfish24@registry
+    since: 2026-12-06
+offer:
+  url: https://oaf.starfish24.com/offer
+  edition: edition:sha256:04feb97e536e0f0e4c1db6d57fa7196a812bd3653e68567229b4c4f032492a07
+complaints: https://cloud.1yes.pro/g/starfish24/tracker/llms.txt
