@@ -357,6 +357,8 @@ def check_commits(rng):
         out = subprocess.run(["git", "-C", ROOT, "ls-tree", "-r", "--name-only", side, "registry/participants"],
                              capture_output=True, text=True).stdout.split()
         for path in out:
+            if not (path.endswith(".yaml") and path.count("/") == 2):
+                continue  # только записи участников: отчёты проверки (participants/checks/) – не записи
             pid = pathlib.Path(path).stem
             if side == head and pid in signers:
                 continue  # смена ключа – по прежнему ключу
