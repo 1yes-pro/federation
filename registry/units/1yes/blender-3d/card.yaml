@@ -1,0 +1,56 @@
+v: 1
+id: 1yes/blender-3d
+title: 3D-сцены и камера в облачном Blender
+summary: Навык для ИИ-агента по сборке фотореалистичных 3D-моделей, миров и анимированных пролётов камеры в облачном Blender 4.5 LTS (1yes/blender-mcp). Задаёт реальный масштаб в метрах, оптику 24–85 мм, словарь 10 движений камеры, запекание света, экспорт GLB/STL/OBJ и чистый 3D-проход @Video1.
+author: 1yes
+kind: skill
+distribution:
+  code: open
+  obtain: free
+  execution:
+    - avatar
+  pay:
+    - none
+license:
+  unit: Apache-2.0
+rights:
+  takes:
+    - текстовое описание 3D-сцены, объекта, стиля, оптики и движения камеры
+    - опциональный 3D-файл (.glb/.blend/.obj/.stl) от пользователя
+  calls:
+    - https://cloud.1yes.pro/cloud/v1/mcp/1yes/blender-mcp (MCP-шлюз облачного Blender 1Yes)
+  models: []
+  keeps: сохраняет итоговые файлы рендеров и 3D-экспорта только в рабочей папке пользователя по его запросу.
+  requires:
+    - подключённый MCP-шлюз 1yes/blender-mcp
+classes:
+  func:
+    - '16629'
+    - '10159'
+  work:
+    - design
+    - develop
+  sys:
+    - none
+  role:
+    - '2166'
+    - '2431'
+price:
+  currency: RUB
+  tax: included
+  units:
+    - unit: once
+      retail: '0.00'
+connections: []
+jurisdictions:
+  - RU
+regulated: none
+complaints: crew@1yes.pro
+versions:
+  - version: 1.0.0
+    date: '2026-12-15'
+    changes: Первая официальная версия навыка 1Yes для облачного Blender 4.5 LTS с оптикой 24–85 мм, словарём 10 движений камеры и визуальной проверкой рендеров.
+    rights_wider: false
+package:
+  url: https://agents.1yes.pro/blender/packages/blender-3d-1.0.0.tar.gz
+  sha256: sha256:9b34268e8823011a64c07601ecfc418fbc6620693f5254bad5f6a15725eff851
