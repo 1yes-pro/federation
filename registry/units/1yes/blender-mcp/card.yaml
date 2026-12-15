@@ -1,0 +1,80 @@
+v: 1
+id: 1yes/blender-mcp
+title: Облачный Blender 4.5 LTS (MCP-шлюз)
+summary: Бесплатный облачный MCP-шлюз 1Yes поверх Blender 4.5 LTS (Cycles CPU + ffmpeg). Выполняет Python bpy-скрипты в изолированной песочнице, рендерит контрольные ракурсы PNG, собирает анимированные пролёты камеры @Video1 (MP4 до 144 кадров, 16:9/9:16/1:1, с временной ссылкой media_url) и экспортирует 3D-модели в GLB/STL/OBJ/FBX/BLEND.
+author: 1yes
+kind: connector
+distribution:
+  code: open
+  obtain: free
+  execution:
+    - cloud:any
+    - contour
+  pay:
+    - none
+license:
+  unit: Apache-2.0
+  behind:
+    - name: Blender 4.5 LTS
+      owner: Blender Foundation
+      license: GPL-3.0-or-later
+      url: https://www.blender.org/about/license/
+      delivery: gateway
+rights:
+  takes:
+    - Python bpy-скрипт сборки 3D-сцены и камеры от агента
+    - опциональный 3D-файл (.blend/.glb/.gltf/.obj/.stl/.fbx) в base64
+    - параметры рендера (разрешение, сэмплы, соотношение сторон, кадры, форматы экспорта)
+  calls:
+    - исходящих сетевых обращений из песочницы Blender нет (работает полностью локально внутри контейнера)
+  models: []
+  keeps: временные рендеры и MP4-проходы хранятся в памяти/tmp контейнера 30 минут для выдачи по /media/<token>, после чего автоматически удаляются.
+  requires:
+    - подключение по MCP (Streamable HTTP) на https://cloud.1yes.pro/cloud/v1/mcp/1yes/blender-mcp
+classes:
+  func:
+    - '16629'
+    - '10159'
+  work:
+    - design
+    - develop
+  sys:
+    - none
+  role:
+    - '2166'
+    - '2431'
+price:
+  currency: RUB
+  tax: included
+  units:
+    - unit: once
+      retail: '0.00'
+gateway:
+  url: https://cloud.1yes.pro/cloud/v1/mcp/1yes/blender-mcp/llms.txt
+  protocol: mcp
+ops:
+  - op: run_script
+    unit: run
+    estimate: fixed
+    class: serverless
+    cores: 4
+    ram_gb: 4
+    timeout: 180s
+    free_ops:
+      - blender_info
+      - inspect_model
+      - convert_model
+      - render_preview
+      - render_animation
+package:
+  url: https://agents.1yes.pro/blender/packages/blender-mcp-1.0.0.tar.gz
+  sha256: sha256:19616b614300464933fa861e6525824d3fe5c3fbaec2c3c7ad9e30bcc0f940c1
+jurisdictions:
+  - RU
+regulated: none
+complaints: crew@1yes.pro
+versions:
+  - version: 1.0.0
+    date: '2026-12-15'
+    changes: Первая официальная версия облачного MCP-шлюза Blender 4.5 LTS от 1Yes (песочница bpy, Cycles CPU, MP4 @Video1 с 16:9/9:16 и media_url, экспорт GLB/STL/OBJ/FBX).
+    rights_wider: false
