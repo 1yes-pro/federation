@@ -1,0 +1,60 @@
+v: 1
+id: 1yes/blender-ai-cinema
+title: Режиссёр ИИ-кино (3D → 1080p MP4 со звуком)
+summary: Пошаговый сценарий-навык 1Yes от одной фразы-идеи до готового 1080p MP4-ролика со звуком. Агент раскладывает идею на шоты, считает прозрачную смету в рублях до старта, собирает 3D-блокинг и точный пролёт камеры @Video1 (включая бесшовные 3D-порталы) в бесплатном 1yes/blender-mcp, генерирует кадры-якоря, черновики 480p и финальные кино-шоты 1080p в 1yes/media-mcp и монтирует ролик через ffmpeg.
+author: 1yes
+kind: skill
+distribution:
+  code: open
+  obtain: free
+  execution:
+    - avatar
+  pay:
+    - none
+license:
+  unit: Apache-2.0
+rights:
+  takes:
+    - текстовая идея ролика, стиль, формат (16:9 или 9:16) и бюджет пользователя
+    - опциональные референсы и 3D-сцены из рабочей папки пользователя
+  calls:
+    - https://cloud.1yes.pro/cloud/v1/mcp/1yes/blender-mcp (бесплатный 3D-блокинг и рендер @Video1)
+    - https://cloud.1yes.pro/cloud/v1/mcp/1yes/media-mcp (расчёт сметы в ₽, кадры-якоря @Image1 и генерация видео)
+  models: []
+  keeps: сохраняет промежуточные кадры, черновики и итоговый MP4 только в рабочей папке пользователя.
+  requires:
+    - подключённый MCP-шлюз 1yes/blender-mcp
+    - подключённый MCP-шлюз 1yes/media-mcp
+    - локальный ffmpeg для финального монтажа и нормализации звука
+classes:
+  func:
+    - '16629'
+    - '19970'
+    - '10159'
+  work:
+    - design
+    - develop
+  sys:
+    - none
+  role:
+    - '2166'
+    - '2431'
+price:
+  currency: RUB
+  tax: included
+  units:
+    - unit: once
+      retail: '0.00'
+connections: []
+jurisdictions:
+  - RU
+regulated: none
+complaints: crew@1yes.pro
+versions:
+  - version: 1.0.0
+    date: '2026-12-15'
+    changes: Первая официальная версия навыка «Режиссёр ИИ-кино» от 1Yes с пошаговым контролем бюджета в ₽, правилом >=480p для @Video1 и бесшовными 3D-порталами.
+    rights_wider: false
+package:
+  url: https://agents.1yes.pro/blender/packages/blender-ai-cinema-1.0.0.tar.gz
+  sha256: sha256:ddb168884cac1a3a71b35ea2fd0e4a2122c2a2169aa809850704a095aea2d664
