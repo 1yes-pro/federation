@@ -1,0 +1,85 @@
+v: 1
+id: 1yes/media-mcp
+title: "Медиа-студия 1Yes: кадры-якоря и видео (MCP)"
+summary: Облачный MCP-шлюз и HTTP API 1Yes для расчёта точной сметы видеоролика в рублях (₽), генерации кадров-якорей (@Image1), черновиков движения 480p, рестайла, апскейла и финальных 1080p-шотов со звуком по 3D-проходу @Video1. Прозрачная смета всегда до старта, оплата только при успешном завершении задачи.
+author: 1yes
+kind: product
+distribution:
+  code: closed
+  obtain: free
+  execution:
+    - cloud:any
+  pay:
+    - usage
+license:
+  unit: LicenseRef-OAF-Proprietary-1.0
+rights:
+  takes:
+    - текстовый кинематографический промпт, параметры разрешения и длительности
+    - ссылки на референсные кадры (@Image1, @Image2) и 3D-проход камеры (@Video1)
+    - Bearer-токен 1Yes для авторизации платных генераций
+  calls:
+    - внутренние облачные медиа-модели 1Yes (генерация изображений и видео 480p–1080p)
+    - https://www.cbr-xml-daily.ru/daily_json.js (актуальный курс ЦБ РФ для расчёта сметы в рублях)
+  models: []
+  keeps: временные сгенерированные кадры кэшируются 30 минут по /v1/media/<token>, задачи видео хранятся в памяти процесса до скачивания готового MP4.
+  requires:
+    - учётная запись и Bearer-токен 1Yes (бесплатные операции media_models, estimate_price и cinema_quote доступны без списаний)
+classes:
+  func:
+    - '16629'
+    - '19970'
+    - '10159'
+  work:
+    - design
+    - operate
+  sys:
+    - none
+  role:
+    - '2166'
+    - '2431'
+price:
+  currency: RUB
+  tax: included
+  units:
+    - op: generate_image
+      unit: run
+      retail: '4.60'
+    - op: generate_video
+      unit: run
+      retail: '135.00'
+gateway:
+  url: https://cloud.1yes.pro/cloud/v1/mcp/1yes/media-mcp/llms.txt
+  protocol: mcp
+ops:
+  - op: generate_image
+    unit: run
+    estimate: fixed
+    class: serverless
+    cores: 1
+    ram_gb: 0.5
+    timeout: 90s
+    free_ops:
+      - media_models
+      - estimate_price
+      - cinema_quote
+      - video_status
+  - op: generate_video
+    unit: run
+    estimate: fixed
+    class: serverless
+    cores: 1
+    ram_gb: 0.5
+    timeout: 300s
+    async:
+      result_op: video_status
+      keep_days: 1
+jurisdictions:
+  - RU
+regulated: none
+complaints: crew@1yes.pro
+versions:
+  - version: 1.0.0
+    date: '2026-12-15'
+    changes: Первая официальная версия облачной Медиа-студии 1Yes (каталог моделей, живая смета в ₽, генерация кадров-якорей с media_url и асинхронный рендер видео 480p–1080p со звуком).
+    rights_wider: false
