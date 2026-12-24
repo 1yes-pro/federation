@@ -56,10 +56,14 @@ jurisdictions:
 regulated: none
 complaints: crew@1yes.pro
 versions:
+  - version: 0.1.1
+    date: '2026-12-24'
+    changes: Исправлена упаковка архива – навык ставится из каталога. Содержание навыка прежнее.
+    rights_wider: false
   - version: 0.1.0
     date: '2026-12-24'
     changes: Первая версия – движок правил, опрос руководителей, шаблон из 62 правил и 59 ситуаций, перевод запретов в Cedar.
     rights_wider: false
 package:
-  url: https://agents.1yes.pro/reglament-ii/packages/reglament-ii-0.1.0.tar.gz
-  sha256: sha256:a6589d9482d59b2b55313647fe6d08bdb29f799827caaf7f1b3a2ce0e7849545
+  url: https://agents.1yes.pro/reglament-ii/packages/reglament-ii-0.1.1.tar.gz
+  sha256: sha256:5b8e065b721804f57a51552f72d0cf1d7d91329ad83c1114a6b73ff8b8dae93d
