@@ -1,0 +1,65 @@
+v: 1
+id: 1yes/reglament-ii
+title: Регламент по ИИ как код
+summary: Регламент по ИИ, который соблюдают и люди, и агенты. Опрашивает руководителей по ролям, находит разногласия, собирает правила в Markdown и отвечает агенту «можно, спросить или нельзя». Правила живут в Git, правки идут через MR с проверкой последствий, запреты переводятся в Cedar. Первая версия, на живых участниках опрос не проверен. Юридической консультации не заменяет.
+author: 1yes
+kind: skill
+distribution:
+  code: open
+  obtain: free
+  execution:
+    - avatar
+  pay:
+    - none
+license:
+  unit: Apache-2.0
+  components:
+    - name: agentic-enterprise, spec/policy (cedar/baseline.cedar, cedar/schema.cedarschema)
+      license: CC-BY-4.0
+      note: автор 1Yes, https://github.com/1yes-pro/agentic-enterprise; файлы изменены
+rights:
+  takes:
+    - название компании, должности и ответы руководителей и сотрудников на вопросы об ИИ
+    - действующий регламент компании (.docx или Markdown), если человек его дал
+    - признаки действия, о котором спрашивает агент
+  calls: []
+  models: []
+  keeps: регламент, ответы опроса и отчёты – в папках, которые указал человек; журнал вердиктов хука без текста команд – в папке проекта. Наружу ничего не отправляет.
+  requires:
+    - запуск python3 3.9+
+    - чтение и запись в папках регламента и опроса
+    - запуск git (сравнение версий регламента)
+    - правка AGENTS.md, CLAUDE.md и .claude/settings.json проекта при подключении регламента
+    - пакет cedarpy, только для проверки правил движком Cedar (необязательно)
+classes:
+  func:
+    - '16439'
+    - '20707'
+  work:
+    - design
+    - operate
+  sys:
+    - none
+  role:
+    - '112'
+    - '1213'
+    - '2422'
+price:
+  currency: RUB
+  tax: included
+  units:
+    - unit: once
+      retail: '0.00'
+connections: []
+jurisdictions:
+  - RU
+regulated: none
+complaints: crew@1yes.pro
+versions:
+  - version: 0.1.0
+    date: '2026-12-24'
+    changes: Первая версия – движок правил, опрос руководителей, шаблон из 62 правил и 59 ситуаций, перевод запретов в Cedar.
+    rights_wider: false
+package:
+  url: https://agents.1yes.pro/reglament-ii/packages/reglament-ii-0.1.0.tar.gz
+  sha256: sha256:a6589d9482d59b2b55313647fe6d08bdb29f799827caaf7f1b3a2ce0e7849545
