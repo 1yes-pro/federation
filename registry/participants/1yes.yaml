@@ -19,6 +19,8 @@ jurisdictions: [RU]
 keys:
   - sign: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICVoq88Ufy0H2O3tx/pLGi+58MyTvTMWZQWbxY0m/iSb 1yes
     since: 2026-11-16
+  - sign: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGwBftzg4GHIeEnrjHKhP/ty0l2rRDMXbiDMDPTIuvEu 1yes-elvin
+    since: 2026-12-24
 offer:
   url: https://1yes.pro/federation/offer
   edition: edition:sha256:04feb97e536e0f0e4c1db6d57fa7196a812bd3653e68567229b4c4f032492a07
