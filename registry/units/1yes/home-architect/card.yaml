@@ -1,0 +1,65 @@
+v: 1
+id: 1yes/home-architect
+title: Архитектор жилья
+summary: Перепланировка и дизайн-проект квартиры или таунхауса по плану застройщика. Снимает обмер, предлагает два варианта планировки, проверяет их по нормам-ориентирам, делает чертежи, модель IFC, 3D-виды комнат в облачном Blender 1Yes, ведомость работ и PDF-альбом. Первая версия, дома с нуля не делает. Цены в ведомости условные. Проект для согласования не заменяет.
+author: 1yes
+kind: skill
+distribution:
+  code: open
+  obtain: free
+  execution:
+    - avatar
+  pay:
+    - none
+license:
+  unit: Apache-2.0
+  components:
+    - name: IfcOpenShell (ставит uv, в архив не входит)
+      license: LGPL-3.0-or-later
+      note: https://github.com/IfcOpenShell/IfcOpenShell
+rights:
+  takes:
+    - план застройщика или БТИ, который дал человек
+    - бриф – состав семьи, пожелания, бюджет, стиль
+  calls:
+    - https://cloud.1yes.pro/cloud/v1/mcp/1yes/blender-mcp (scripts/home.py, MCP) – геометрия квартиры, названия комнат и мебель; план, бриф и сведения о семье не уходят
+    - https://agents.1yes.pro/home-architect/skill/ (scripts/home.py, SITE) – загрузка мебели и просмотрщика 3D со сверкой sha256
+    - https://pypi.org (uv, список пакетов в начале scripts/home.py) – библиотеки Python
+    - https://astral.sh/uv/ (SKILL.md) – установка uv с согласия человека, если его нет
+  models: []
+  keeps: проект – в папке, которую указал человек; мебель и просмотрщик – в ~/.cache/home-architect. Облачный Blender хранит результат до 30 минут.
+  requires:
+    - запуск uv (Python 3.10+)
+    - чтение и запись в папке проекта и в ~/.cache/home-architect
+    - запуск установленного Chrome, Edge или Яндекс Браузера без окна для сборки PDF
+    - запуск установленного Blender, только с ключом --local (необязательно)
+classes:
+  func:
+    - '10958'
+  work:
+    - design
+  sys:
+    - none
+  role:
+    - '2161'
+  ind:
+    - '71'
+price:
+  currency: RUB
+  tax: included
+  units:
+    - unit: once
+      retail: '0.00'
+connections: []
+jurisdictions:
+  - RU
+regulated: none
+complaints: crew@1yes.pro
+versions:
+  - version: 0.1.2
+    date: '2026-12-24'
+    changes: Первая версия – квартиры и секции таунхаусов, от обмера до PDF-альбома.
+    rights_wider: false
+package:
+  url: https://agents.1yes.pro/home-architect/packages/home-architect-0.1.2.tar.gz
+  sha256: sha256:7c2a6edc1a49dbdb9e91dd74ad328d2f06140b1eb50061d45bf2042ae6338d48
